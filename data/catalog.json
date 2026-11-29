@@ -8208,6 +8208,11 @@
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/sDAAAeSwSARn5uL1/s-l1600.webp",
+        "retrievedAt": "2026-11-29T20:12:49.821Z"
       }
     },
     "officialTax": "included",
@@ -8293,11 +8298,17 @@
       "imageSource": "static.wikia.nocookie.net",
       "imageUpdatedAt": "2026-11-29T19:04:18.686Z"
     },
-    "imageUrl": "https://static.wikia.nocookie.net/gunplabuilders/images/a/af/FM-Gundam-Aerial-%28Permet-Score-Six%29-box.jpg/revision/latest?cb=20240523130611",
+    "imageUrl": "https://i.ebayimg.com/images/g/sDAAAeSwSARn5uL1/s-l1600.webp",
     "imageType": "external",
-    "imageSource": "static.wikia.nocookie.net",
-    "imageUpdatedAt": "2026-11-29T19:04:18.686Z",
-    "catalogNumber": 48
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T20:12:49.821Z",
+    "catalogNumber": 48,
+    "publicImage": {
+      "path": "assets/models/fm/fm-aerial/public-43b560b02bba7f34.webp",
+      "hash": "43b560b02bba7f349fb2a75bdcfbc3e4e71c12b6420dd850bbfc5efe428d5173",
+      "publishedAt": "2026-11-29T20:12:49.821Z",
+      "sourceUrl": "https://i.ebayimg.com/images/g/sDAAAeSwSARn5uL1/s-l1600.webp"
+    }
   },
   {
     "id": "fm-lupus-rex",
@@ -9853,6 +9864,11 @@
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/DMYAAOSweCNoXUUW/s-l1600.webp",
+        "retrievedAt": "2026-11-29T20:12:50.932Z"
       }
     },
     "officialTax": "included",
@@ -9922,7 +9938,17 @@
       "compiledAt": "2026-11-29",
       "stableId": "hg-gquuuuuux"
     },
-    "catalogNumber": 59
+    "catalogNumber": 59,
+    "publicImage": {
+      "path": "assets/models/hg/hg-gquuuuuux/public-e295d76bc87e5dc1.webp",
+      "hash": "e295d76bc87e5dc1712892e787c5068a1581e5ca913204c9ad65cf4cf9d30660",
+      "publishedAt": "2026-11-29T20:12:50.932Z",
+      "sourceUrl": "https://i.ebayimg.com/images/g/DMYAAOSweCNoXUUW/s-l1600.webp"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/DMYAAOSweCNoXUUW/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T20:12:50.932Z"
   },
   {
     "id": "hg-gusion-rebake-full-city",
@@ -9988,8 +10014,8 @@
       },
       "imageUrl": {
         "sourceType": "user_imported",
-        "sourceUrl": "https://www.super-hobby.se/zdjecia/8/3/8/32136_rd.jpg",
-        "retrievedAt": "2026-11-29T19:11:41.646Z"
+        "sourceUrl": "https://www.bigrobots.co.uk/cdn/shop/files/Big_Robots_Rock_HG_Gundam_Gusion_Rebake_Full_City_1-144_1.webp?v=1774107975&width=3840",
+        "retrievedAt": "2026-11-29T20:12:51.782Z"
       }
     },
     "officialTax": "included",
@@ -10054,11 +10080,17 @@
       "compiledAt": "2026-11-29",
       "stableId": "hg-gusion-rebake-full-city"
     },
-    "imageUrl": "https://www.super-hobby.se/zdjecia/8/3/8/32136_rd.jpg",
+    "imageUrl": "https://www.bigrobots.co.uk/cdn/shop/files/Big_Robots_Rock_HG_Gundam_Gusion_Rebake_Full_City_1-144_1.webp?v=1774107975&width=3840",
     "imageType": "external",
-    "imageSource": "www.super-hobby.se",
-    "imageUpdatedAt": "2026-11-29T19:11:41.646Z",
-    "catalogNumber": 60
+    "imageSource": "www.bigrobots.co.uk",
+    "imageUpdatedAt": "2026-11-29T20:12:51.782Z",
+    "catalogNumber": 60,
+    "publicImage": {
+      "path": "assets/models/hg/hg-gusion-rebake-full-city/public-604e20c5685bee57.webp",
+      "hash": "604e20c5685bee57a810147dbea2be91ed0e0cfbdc8d6648336a3bb689678f45",
+      "publishedAt": "2026-11-29T20:12:51.782Z",
+      "sourceUrl": "https://www.bigrobots.co.uk/cdn/shop/files/Big_Robots_Rock_HG_Gundam_Gusion_Rebake_Full_City_1-144_1.webp?v=1774107975&width=3840"
+    }
   },
   {
     "id": "hg-griepe-2025",
