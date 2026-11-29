@@ -14,7 +14,7 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 .muted,small{color:#687e89}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.space{justify-content:space-between}.pill{display:inline-flex;align-items:center;padding:2px 9px;border-radius:100px;background:#e8f4f3;color:#167b72;font-size:12px}
 .pill.private{background:#fff0da;color:#a26416}.topic{border-bottom:1px solid #edf1f2;padding:14px 0}.topic:last-child{border:0}.topic button.link{background:none;color:#173044;padding:0;text-align:left;font-weight:700;border:0;cursor:pointer}.topic button.link:hover{text-decoration:underline}
 .reply{border:1px solid #e5eff1;background:#fbfcfd;border-radius:10px;padding:12px;margin:8px 0}.sep{border:0;border-top:1px solid #e5eaed;margin:18px 0}
-.formrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.notice{background:#edf7f5;padding:10px 13px;border-radius:9px;margin-bottom:16px}
+.formrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.notice{background:#edf7f5;padding:10px 13px;border-radius:9px;margin-bottom:16px}.forum-photo{display:block;width:auto;max-width:100%;max-height:520px;object-fit:contain;border-radius:10px;margin:14px 0;border:1px solid #dce6e8}.photo-input{padding:10px;background:#f4faf9;border-radius:9px;margin:12px 0}.photo-input input{width:100%}
 .hidden{display:none!important}#message{margin:0 0 16px;min-height:20px;color:#0b736c}#authForm{display:grid;gap:4px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.tabs button{background:#e5eeef;color:#24535e}.tabs button.active{background:#137d77;color:white}.counter{font-weight:bold;font-size:22px}
 @media(max-width:740px){main{grid-template-columns:1fr;margin:12px auto}header{padding:20px}section,aside{padding:15px}.formrow{grid-template-columns:1fr}}
 </style></head>
@@ -37,13 +37,66 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 <div id="adminMembers" style="overflow-x:auto"><p class="muted">加载中…</p></div>
 </div>
 <div id="listView"><div class="notice" id="guestNotice">游客只能查看公开话题标题。注册并验证邮箱、输入邀请码加入论坛后，可以阅读完整内容并参与讨论。</div><div class="row space"><h2>讨论话题</h2><button id="newTopic">＋ 发起话题</button></div><div class="tabs" id="filters"><button class="active" data-category="">全部</button><button data-category="模型相关">模型相关</button><button data-category="闲聊">闲聊</button></div><div id="topicList"><p class="muted">正在加载话题…</p></div></div>
-<div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型相关</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label for="body">想说的话</label><textarea id="body" rows="7" maxlength="3000" placeholder="写下你的想法……普通用户至少10个字"></textarea><p id="bodyHint" class="muted">普通用户至少10个字；管理员不受最低字数限制。</p><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><button id="submitTopic">提交话题</button></div>
-<div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><h3>回复</h3><div id="replyList"></div><label for="replyBody">写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点……普通用户至少5个字"></textarea><p id="replyHint" class="muted">普通用户回复至少5个字；管理员不受最低字数限制。</p><button id="submitReply">发布回复</button></div>
+<div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型相关</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label for="body">想说的话</label><textarea id="body" rows="7" maxlength="3000" placeholder="写下你的想法……普通用户至少10个字"></textarea><p id="bodyHint" class="muted">普通用户至少10个字；管理员不受最低字数限制。</p><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><div id="topicImageBox" class="photo-input hidden"><label for="topicImage">附加图片（Lv.3 / 管理员专属）</label><input id="topicImage" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif"><p id="topicImageHint" class="muted">每个新话题最多1张；自动压缩为 WebP，最长边≤1280像素，大小≤300KB。图片仅限会员按话题权限查看。</p></div><button id="submitTopic">提交话题</button></div>
+<div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><div id="topicImageDisplay"></div><h3>回复</h3><div id="replyList"></div><label for="replyBody">写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点……普通用户至少5个字"></textarea><p id="replyHint" class="muted">普通用户回复至少5个字；管理员不受最低字数限制。</p><button id="submitReply">发布回复</button></div>
 </section></main>
 <script>
 const BASE='https://hmambzewodzejdbxarjv.supabase.co',KEY='sb_publishable__eZdp_5bHPMr3-X3SGD0HQ_28llzva2';
-const $=id=>document.getElementById(id);const state={session:null,profile:null,profiles:{},topic:null,category:''};let topics=[];
+const $=id=>document.getElementById(id);const state={session:null,profile:null,profiles:{},topic:null,category:''};let topics=[];let activePhotoUrl=null;
 function showMessage(t){$('message').textContent=t||''}
+function canUploadImage(){return !!state.profile&&!state.profile.is_banned&&(state.profile.is_admin||state.profile.level===3)}
+function updatePhotoPermission(){
+ const permitted=canUploadImage();$('topicImageBox').classList.toggle('hidden',!permitted);
+ if(!permitted)$('topicImage').value='';
+}
+function clearActivePhoto(){if(activePhotoUrl){URL.revokeObjectURL(activePhotoUrl);activePhotoUrl=null}$('topicImageDisplay').replaceChildren()}
+function compressTopicPhoto(file){
+ return new Promise(async (resolve,reject)=>{
+  if(!/^image\/(jpeg|png|webp|heic|heif)$/i.test(file.type))return reject(Error('只接受照片格式（JPEG、PNG、WebP；HEIC 取决于浏览器支持）'));
+  if(file.size>15*1024*1024)return reject(Error('原始照片不得超过15MB'));
+  let source;
+  try{source=await createImageBitmap(file)}catch{return reject(Error('浏览器无法读取这种图片，请转换成 JPEG 或 PNG'))}
+  try{
+   let scale=Math.min(1,1280/Math.max(source.width,source.height)),blob=null;
+   for(let attempt=0;attempt<9;attempt++){
+    const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(source.width*scale));canvas.height=Math.max(1,Math.round(source.height*scale));
+    const ctx=canvas.getContext('2d');if(!ctx)throw Error('浏览器无法处理照片');
+    ctx.drawImage(source,0,0,canvas.width,canvas.height);
+    const quality=Math.max(.42,.82-attempt*.05);
+    blob=await new Promise(ok=>canvas.toBlob(ok,'image/webp',quality));
+    if(!blob||blob.type!=='image/webp')throw Error('浏览器不支持 WebP 图片压缩');
+    if(blob.size<=300*1024)return resolve(blob);
+    scale*=.83;
+   }
+   throw Error('图片过于复杂，无法压缩到300KB；请先裁剪后重试');
+  }catch(e){reject(e)}finally{source.close?.()}
+ });
+}
+async function uploadTopicPhoto(topic,blob){
+ const name=crypto.randomUUID()+'.webp',path=topic.id+'/'+state.profile.user_id+'/'+name;
+ await request('/rest/v1/forum_topic_images',{method:'POST',body:JSON.stringify({topic_id:topic.id,uploader_id:state.profile.user_id,object_path:path}),headers:{Prefer:'return=minimal'}});
+ try{
+  const res=await fetch(BASE+'/storage/v1/object/forum-images/'+path,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+state.session.access_token,'Content-Type':'image/webp','x-upsert':'false'},body:blob});
+  if(!res.ok){let d=await res.json().catch(()=>({}));throw Error(d.message||d.error||'图片上传失败 '+res.status)}
+ }catch(e){
+  try{await request('/rest/v1/forum_topic_images?topic_id=eq.'+topic.id,{method:'DELETE'})}catch{}
+  throw e
+ }
+}
+async function showTopicPhoto(topicId){
+ clearActivePhoto();
+ if(!state.profile)return;
+ try{
+  const rows=await request('/rest/v1/forum_topic_images?select=object_path&topic_id=eq.'+topicId+'&limit=1');
+  if(!rows?.length||state.topic?.id!==topicId)return;
+  const res=await fetch(BASE+'/storage/v1/object/authenticated/forum-images/'+rows[0].object_path,{headers:{apikey:KEY,Authorization:'Bearer '+state.session.access_token}});
+  if(!res.ok)throw Error('无法读取图片');
+  const blob=await res.blob();if(state.topic?.id!==topicId)return;
+  activePhotoUrl=URL.createObjectURL(blob);
+  const img=el('img');img.className='forum-photo';img.alt='话题附图';img.src=activePhotoUrl;img.loading='lazy';$('topicImageDisplay').append(img);
+ }catch(e){if(state.topic?.id===topicId)$('topicImageDisplay').append(el('p','附图暂时无法显示：'+e.message,'muted'))}
+}
+
 function loadSession(){try{state.session=JSON.parse(localStorage.getItem('gunplalab-forum-session')||'null')}catch{state.session=null}}
 function saveSession(v){state.session=v;if(v)localStorage.setItem('gunplalab-forum-session',JSON.stringify(v));else localStorage.removeItem('gunplalab-forum-session')}
 async function request(path,options={}){const token=state.session?.access_token;const headers={'apikey':KEY,'Content-Type':'application/json',...(token?{'Authorization':'Bearer '+token}:{}),...(options.headers||{})};const res=await fetch(BASE+path,{...options,headers});const raw=await res.text();let data;try{data=raw?JSON.parse(raw):null}catch{data=raw}if(!res.ok){throw Error(data?.msg||data?.error_description||data?.message||'请求失败 '+res.status)}return data}
@@ -65,7 +118,7 @@ function updateLengthHints(){
  }
 }
 
-function accountView(){updateLengthHints();
+function accountView(){updateLengthHints();updatePhotoPermission();
  const admin=!!state.profile?.is_admin&&!state.profile?.is_banned;
  $('adminPanel').classList.toggle('hidden',!admin);
  if(!admin)$('adminMembers').replaceChildren();
@@ -106,7 +159,7 @@ showMessage('密码已更新，请把新密码保存在你的密码管理器中�
 }
 async function refresh(){const u=await currentUser();if(u&&state.session){state.session.user=u;saveSession(state.session)}else if(!u)saveSession(null);await getProfiles();accountView();await Promise.all([loadTopics(),loadMemberCount(),...(state.profile?.is_admin?[loadAdminMembers()]:[])])}
 async function createProfile(){const name=$('username').value.trim(),invite=$('profileInvite').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]{2,19}$/.test(name))return showMessage('论坛 ID：3–20 位，以英文字母开头，只使用字母、数字、下划线');if(!invite)return showMessage('请输入论坛邀请码才能加入');try{await request('/rest/v1/rpc/forum_join',{method:'POST',body:JSON.stringify({p_username:name,p_invite:invite})});$('profileInvite').value='';await getProfiles();accountView();await loadTopics();showMessage('邀请码有效，论坛 ID 已建立，欢迎加入！')}catch(e){showMessage('加入失败（请检查邀请码、邮箱验证或用户名是否重名）：'+e.message)}}
-function view(mode){for(const n of ['list','compose','detail'])$(n+'View').classList.toggle('hidden',n!==mode);window.scrollTo?.(0,0)}
+function view(mode){if(mode!=='detail')clearActivePhoto();for(const n of ['list','compose','detail'])$(n+'View').classList.toggle('hidden',n!==mode);window.scrollTo?.(0,0)}
 function buttonsFor(t,root){if(!state.profile?.is_admin)return;const actions=el('div',null,'actions');for(const [name,action] of [[t.is_hidden?'恢复':'隐藏',t.is_hidden?'unhide':'hide'],[t.is_locked?'解锁':'锁定',t.is_locked?'unlock':'lock'],[t.is_pinned?'取消置顶':'置顶',t.is_pinned?'unpin':'pin']]){const b=el('button',name,'secondary');b.onclick=async()=>{try{await manage('topic',t.id,action);await loadTopics();if(state.topic?.id===t.id)await showTopic(t.id)}catch(e){showMessage(e.message)}};actions.append(b)}root.append(actions)}
 async function manage(kind,id,action){return request('/rest/v1/rpc/forum_manage',{method:'POST',body:JSON.stringify({p_kind:kind,p_id:id,p_action:action})})}
 async function loadAdminMembers(){
@@ -154,15 +207,26 @@ async function loadAdminMembers(){
 async function loadMemberCount(){try{const d=await request('/rest/v1/rpc/forum_member_count',{method:'POST',body:'{}'});$('memberCount').textContent=Number.isInteger(d)?String(d):'—'}catch{$('memberCount').textContent='—'}}
 async function loadTopics(){topics=[];state.topic=null;const member=!!state.profile&&!state.profile.is_banned;$('guestNotice').classList.toggle('hidden',member);try{topics=member?await request('/rest/v1/forum_topics?select=*&order=is_pinned.desc,created_at.desc&limit=100'):await request('/rest/v1/rpc/forum_public_titles',{method:'POST',body:'{}'});renderTopics()}catch(e){showMessage('无法加载讨论：'+e.message)}}
 function renderTopics(){const root=$('topicList');root.replaceChildren();const items=categoryFilter();if(!items.length)root.append(el('p','暂无话题，欢迎发起第一个讨论。','muted'));for(const t of items){const box=el('div',null,'topic'),r=el('div',null,'row');r.append(el('span',t.category,'pill'));if(t.visibility==='admin_only')r.append(el('span','🔒 私密','pill private'));if(t.is_pinned)r.append(el('span','📌 置顶','pill'));if(t.is_locked)r.append(el('span','已锁定','pill'));box.append(r);const btn=el('button',t.title,'link');btn.onclick=()=>showTopic(t.id);box.append(btn);box.append(el('div',state.profile?labelFor(t.author_id)+' · '+dt(t.created_at):'公开话题 · '+dt(t.created_at),'muted'));buttonsFor(t,box);root.append(box)}}
-async function showTopic(id){if(!state.profile){showMessage('游客只能浏览公开话题标题。请验证邮箱并凭邀请码加入论坛后查看完整内容。');return}const t=topics.find(q=>q.id===id);if(!t)return showMessage('找不到该话题');state.topic=t;view('detail');const d=$('topicDetail');d.replaceChildren();d.append(el('h2',t.title));d.append(el('div',labelFor(t.author_id)+' · '+dt(t.created_at)+' · '+t.category+' · '+(t.visibility==='admin_only'?'仅作者和管理员可见':'公开话题'),'muted'));d.append(el('p',t.body));buttonsFor(t,d);await loadReplies()}
+async function showTopic(id){if(!state.profile){showMessage('游客只能浏览公开话题标题。请验证邮箱并凭邀请码加入论坛后查看完整内容。');return}const t=topics.find(q=>q.id===id);if(!t)return showMessage('找不到该话题');state.topic=t;view('detail');const d=$('topicDetail');d.replaceChildren();d.append(el('h2',t.title));d.append(el('div',labelFor(t.author_id)+' · '+dt(t.created_at)+' · '+t.category+' · '+(t.visibility==='admin_only'?'仅作者和管理员可见':'公开话题'),'muted'));d.append(el('p',t.body));buttonsFor(t,d);await Promise.all([loadReplies(),showTopicPhoto(t.id)])}
 async function loadReplies(){const t=state.topic;if(!t)return;const root=$('replyList');root.replaceChildren();try{const rs=await request('/rest/v1/forum_replies?select=*&topic_id=eq.'+t.id+'&order=created_at.asc&limit=200');for(const r of rs){const row=el('div',null,'reply');row.append(el('div',labelFor(r.author_id)+' · '+dt(r.created_at),'muted'));row.append(el('p',r.body));if(state.profile?.is_admin){const b=el('button',r.is_hidden?'恢复回复':'隐藏回复','secondary');b.onclick=async()=>{try{await manage('reply',r.id,r.is_hidden?'unhide':'hide');await loadReplies()}catch(e){showMessage(e.message)}};row.append(b)}root.append(row)}if(!rs.length)root.append(el('p','还没有回复。','muted'))}catch(e){showMessage('回复加载失败：'+e.message)}
  $('replyBody').disabled=!state.profile||t.is_locked||state.profile.is_banned;
  $('submitReply').disabled=$('replyBody').disabled;
 }
 function requireAccount(){if(!state.profile){showMessage('请先完成邮箱登录并创建论坛 ID');return false}if(state.profile.is_banned){showMessage('当前账号已限制发言');return false}return true}
-async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3)return showMessage('话题标题至少3个字符');const min=minimumChars(false),count=visibleChars(body);if(count<min)return showMessage('想说的话不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少10个字')+'（目前 '+count+' 字）');const btn=$('submitTopic');btn.disabled=true;try{await request('/rest/v1/forum_topics',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=minimal'}});$('title').value='';$('body').value='';showMessage('话题已发布');await loadTopics();view('list')}catch(e){showMessage('发布失败：'+e.message)}finally{btn.disabled=false}}
+async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3)return showMessage('话题标题至少3个字符');const min=minimumChars(false),count=visibleChars(body);if(count<min)return showMessage('想说的话不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少10个字')+'（目前 '+count+' 字）');
+ const file=$('topicImage').files?.[0];if(file&&!canUploadImage())return showMessage('只有Lv.3或管理员可以附加图片');
+ const btn=$('submitTopic');btn.disabled=true;let topicCreated=false;
+ try{
+  let blob=null;if(file){showMessage('正在浏览器中压缩图片…');blob=await compressTopicPhoto(file)}
+  const result=await request('/rest/v1/forum_topics?select=id',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=representation'}});
+  const topic=result?.[0];if(!topic?.id)throw Error('话题已提交，但无法取得新话题编号');topicCreated=true;
+  let photoMessage='';if(blob){try{showMessage('话题已创建，正在上传压缩图片…');await uploadTopicPhoto(topic,blob);photoMessage='，附图已上传'}catch(e){photoMessage='；附图上传失败：'+e.message}}
+  $('title').value='';$('body').value='';$('topicImage').value='';updateLengthHints();
+  await loadTopics();view('list');showMessage('话题已发布'+photoMessage);
+ }catch(e){showMessage((topicCreated?'话题已创建但后续操作失败：':'发布失败：')+e.message)}finally{btn.disabled=false}
+}
 async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();const min=minimumChars(true),count=visibleChars(body);if(count<min)return showMessage('回复不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少5个字')+'（目前 '+count+' 字）');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
-$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('forgotPassword').onclick=forgotPassword;$('savePassword').onclick=saveNewPassword;$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
+$('topicImage').addEventListener('change',()=>{const f=$('topicImage').files?.[0];$('topicImageHint').textContent=f?'已选择：'+f.name+'（原图 '+Math.round(f.size/1024)+' KB），发布时自动压缩至≤300KB':'每个新话题最多1张；自动压缩为 WebP，最长边≤1280像素，大小≤300KB。'});$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('forgotPassword').onclick=forgotPassword;$('savePassword').onclick=saveNewPassword;$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
 $('newTopic').onclick=()=>{if(requireAccount()){showMessage('');view('compose')}};
 $('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
 $('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
