@@ -25,8 +25,8 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 <hr class="sep"><p class="muted">发言额度：Lv.1 每日 5 条；Lv.2 每日 20 条；Lv.3 每日 100 条。主题与回复共用总额度，另有发主题上限。每日按 UTC 重置。</p><p class="muted">管理员身份与普通等级独立，等级由管理员调整。</p></aside>
 <section><p id="message" role="status"></p>
 <div id="listView"><div class="row space"><h2>讨论话题</h2><button id="newTopic">＋ 发起话题</button></div><div class="tabs" id="filters"><button class="active" data-category="">全部</button><button data-category="模型比较建议">模型比较建议</button><button data-category="拼装交流">拼装交流</button><button data-category="价格讨论">价格讨论</button><button data-category="闲聊">闲聊</button></div><div id="topicList"><p class="muted">正在加载话题…</p></div></div>
-<div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型比较建议</option><option>拼装交流</option><option>价格讨论</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label>想说的话</label><textarea id="body" rows="7" maxlength="3000"></textarea><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><button id="submitTopic">提交话题</button></div>
-<div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><h3>回复</h3><div id="replyList"></div><label>写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点"></textarea><button id="submitReply">发布回复</button></div>
+<div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型比较建议</option><option>拼装交流</option><option>价格讨论</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label for="body">想说的话</label><textarea id="body" rows="7" maxlength="3000" placeholder="写下你的想法……普通用户至少10个字"></textarea><p id="bodyHint" class="muted">普通用户至少10个字；管理员不受最低字数限制。</p><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><button id="submitTopic">提交话题</button></div>
+<div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><h3>回复</h3><div id="replyList"></div><label for="replyBody">写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点……普通用户至少5个字"></textarea><p id="replyHint" class="muted">普通用户回复至少5个字；管理员不受最低字数限制。</p><button id="submitReply">发布回复</button></div>
 </section></main>
 <script>
 const BASE='https://hmambzewodzejdbxarjv.supabase.co',KEY='sb_publishable__eZdp_5bHPMr3-X3SGD0HQ_28llzva2';
@@ -43,7 +43,17 @@ function labelFor(id){return state.profiles[id]?.username||'同好'}
 function categoryFilter(){return topics.filter(t=>!state.category||t.category===state.category)}
 async function getProfiles(){let d=await request('/rest/v1/forum_profiles?select=user_id,username,level,is_admin,is_banned&limit=1000');state.profiles=Object.fromEntries((d||[]).map(x=>[x.user_id,x]));state.profile=state.session?.user?.id?state.profiles[state.session.user.id]||null:null}
 function quota(){let n=0,m=0,now=new Date(),start=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());for(const t of topics)if(t.author_id===state.profile?.user_id&&new Date(t.created_at).getTime()>=start){n++;m++}return {n,m}}
-function accountView(){
+function visibleChars(value){return Array.from(value.trim()).length}
+function minimumChars(isReply){return state.profile?.is_admin?1:isReply?5:10}
+function updateLengthHints(){
+ for(const [field,hint,isReply] of [['body','bodyHint',false],['replyBody','replyHint',true]]){
+  const count=visibleChars($(field).value),minimum=minimumChars(isReply),admin=!!state.profile?.is_admin;
+  $(hint).textContent=admin?'已输入 '+count+' 字 · 管理员无最低字数限制（内容不能为空）':'已输入 '+count+' 字 · 最少 '+minimum+' 字'+(count>0&&count<minimum?'（还差 '+(minimum-count)+' 字）':'');
+  $(hint).style.color=count>0&&count<minimum?'#b45309':'#687e89';
+ }
+}
+
+function accountView(){updateLengthHints();
  const box=$('account');box.replaceChildren();const logged=!!state.session?.user?.id;
  $('authForm').classList.toggle('hidden',logged);$('profileForm').classList.toggle('hidden',!logged||!!state.profile);
  if(!logged){box.append(el('p','访客可以查看公开话题。请使用邮箱验证注册或登录后参与讨论。'));return}
@@ -67,9 +77,9 @@ async function loadReplies(){const t=state.topic;if(!t)return;const root=$('repl
  $('submitReply').disabled=$('replyBody').disabled;
 }
 function requireAccount(){if(!state.profile){showMessage('请先完成邮箱登录并创建论坛 ID');return false}if(state.profile.is_banned){showMessage('当前账号已限制发言');return false}return true}
-async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3||body.length<1)return showMessage('标题至少3个字符，内容不能为空');const btn=$('submitTopic');btn.disabled=true;try{await request('/rest/v1/forum_topics',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=minimal'}});$('title').value='';$('body').value='';showMessage('话题已发布');await loadTopics();view('list')}catch(e){showMessage('发布失败：'+e.message)}finally{btn.disabled=false}}
-async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();if(!body)return showMessage('请输入回复内容');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
-$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
+async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3)return showMessage('话题标题至少3个字符');const min=minimumChars(false),count=visibleChars(body);if(count<min)return showMessage('想说的话不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少10个字')+'（目前 '+count+' 字）');const btn=$('submitTopic');btn.disabled=true;try{await request('/rest/v1/forum_topics',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=minimal'}});$('title').value='';$('body').value='';showMessage('话题已发布');await loadTopics();view('list')}catch(e){showMessage('发布失败：'+e.message)}finally{btn.disabled=false}}
+async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();const min=minimumChars(true),count=visibleChars(body);if(count<min)return showMessage('回复不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少5个字')+'（目前 '+count+' 字）');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
+$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
 $('newTopic').onclick=()=>{if(requireAccount()){showMessage('');view('compose')}};
 $('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
 $('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
