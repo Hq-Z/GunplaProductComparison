@@ -1093,8 +1093,8 @@
     "year": 2010,
     "score": 7.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": 1650,
-    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
+    "officialJPY": 1870,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -1129,7 +1129,7 @@
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8195.jpeg",
     "officialTax": "included",
-    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=16&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
     "officialPriceHistory": [
       {
         "amount": 1650,
@@ -1138,6 +1138,14 @@
         "type": "official",
         "date": "2026-11-29",
         "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000"
+      },
+      {
+        "amount": 1870,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=16&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
     ]
   },
@@ -1318,7 +1326,7 @@
     "en": "Strike Freedom",
     "year": 2006,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 5720,
     "images": [],
     "assessment": "金色内构；翼部及龙骑兵机构",
     "assessmentStatus": "初步结构印象，待核实",
@@ -1354,7 +1362,20 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8221.jpeg"
+    "imageReference": "IMG_8221.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
+    "officialPriceHistory": [
+      {
+        "amount": 5720,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "mg-sf-burst",
@@ -1412,7 +1433,7 @@
     "en": "Strike IWSP",
     "year": 2006,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 4620,
     "images": [],
     "assessment": "旧版强袭骨架；背包负载影响站姿",
     "assessmentStatus": "初步结构印象，待核实",
@@ -1448,7 +1469,20 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8219.jpeg"
+    "imageReference": "IMG_8219.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
+    "officialPriceHistory": [
+      {
+        "amount": 4620,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "mgex-sf",
@@ -2058,8 +2092,8 @@
     "year": 2012,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4400,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -2085,7 +2119,19 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Buster%20Gundam",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8217.jpeg"
+    "imageReference": "IMG_8217.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 4400,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "mg-x",
@@ -2096,7 +2142,7 @@
     "yearStatus": "初步资料，待核实",
     "score": null,
     "officialJPY": 4950,
-    "officialStatus": "此前对话记录的日本含税定价，原始来源待复核",
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -2130,8 +2176,17 @@
         "currency": "JPY",
         "tax": "included",
         "type": "此前对话记录，待复核"
+      },
+      {
+        "amount": 4950,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
   },
   {
     "id": "mg-dx",
@@ -2142,7 +2197,7 @@
     "yearStatus": "初步资料，待核实",
     "score": null,
     "officialJPY": 5390,
-    "officialStatus": "此前对话记录的日本含税定价，原始来源待复核",
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -2184,8 +2239,17 @@
         "currency": "JPY",
         "tax": "included",
         "type": "此前对话记录，待复核"
+      },
+      {
+        "amount": 5390,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
   },
   {
     "id": "hg-griepe-new",
@@ -2429,8 +2493,8 @@
     "en": "00 Qan[T] Full Saber",
     "year": null,
     "score": null,
-    "officialJPY": 5500,
-    "officialStatus": "万代历史产品目录未税价，现价待核实",
+    "officialJPY": 6490,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2447,8 +2511,8 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%2000%20Qan%5BT%5D%20Full%20Saber",
     "imageStatus": "待上传或核实；目录已规划",
-    "officialTax": "excluded",
-    "officialSource": "https://satellite.bandai-hobby.net/characters/gundam_mg.php",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
     "officialPriceHistory": [
       {
         "amount": 5500,
@@ -2457,6 +2521,14 @@
         "type": "official",
         "date": "2026-11-29",
         "source": "https://satellite.bandai-hobby.net/characters/gundam_mg.php"
+      },
+      {
+        "amount": 6490,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
     ]
   },
@@ -2467,8 +2539,8 @@
     "en": "Gundam Exia",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4620,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2484,7 +2556,19 @@
       "box": "assets/models/mg/mg-exia/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Exia",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 4620,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "hg-xi",
