@@ -12629,5 +12629,106 @@
       "maxDimension": 100
     },
     "imageStatus": "用户截图裁剪已归档"
+  },
+  {
+    "id": "other-phantom-labor-1-60",
+    "catalogNumber": 79,
+    "name": "幻影幽灵试作机",
+    "en": "Phantom Labor",
+    "grade": "Other",
+    "scale": "1/60",
+    "year": 1990,
+    "score": null,
+    "officialJPY": 1870,
+    "officialTax": "included",
+    "officialSource": "https://www.amiami.jp/top/detail/detail?gcode=TOY-RBT-9280",
+    "officialStatus": "经销商列出的2026年8月再版含税参考价",
+    "referencePricing": {
+      "amount": 1870,
+      "tax": "included",
+      "sourceUrl": "https://www.amiami.jp/top/detail/detail?gcode=TOY-RBT-9280",
+      "retrievedAt": "2026-11-29",
+      "type": "retailer_list_price",
+      "status": "secondary_report"
+    },
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提交日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 64.3,
+        "displayedOriginal": 64.8,
+        "condition": "平台限时补贴后",
+        "source": "IMG_8169.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        }
+      }
+    ],
+    "identity": {
+      "stableId": "other-phantom-labor-1-60",
+      "manufacturer": "Bandai",
+      "fullNameEN": "1/60 Phantom Labor",
+      "fullNameJA": "1/60 ファントムレイバー",
+      "fullNameZH": "机动警察 1/60 幻影幽灵试作机",
+      "productLine": "Patlabor",
+      "scale": "1/60",
+      "modelCode": "TYPE-R13EX",
+      "edition": "standard reissue",
+      "jan": "4573102619648",
+      "identityStatus": "screenshot_and_retailer",
+      "sourceUrl": "https://www.amiami.jp/top/detail/detail?gcode=TOY-RBT-9280",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1870,
+        "currency": "JPY",
+        "tax": "included",
+        "source": "https://www.amiami.jp/top/detail/detail?gcode=TOY-RBT-9280",
+        "retrievedAt": "2026-11-29",
+        "type": "retailer_list_price"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-08",
+        "amount": 1870,
+        "currency": "JPY",
+        "tax": "included",
+        "status": "retailer_released_in_stock",
+        "sourceUrl": "https://www.amiami.jp/top/detail/detail?gcode=TOY-RBT-9280",
+        "retrievedAt": "2026-11-29"
+      },
+      {
+        "period": "2014-09-29",
+        "status": "retailer_catalog_release_date",
+        "sourceUrl": "https://www.hlj.co.jp/product/BAN992892",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/other/other-phantom-labor-1-60/",
+    "imageSlots": {
+      "box": "assets/models/other/other-phantom-labor-1-60/public-e4fd759c027cd3694.webp",
+      "preview": "assets/models/other/other-phantom-labor-1-60/public-e4fd759c027cd3694.webp"
+    },
+    "publicImage": {
+      "path": "assets/models/other/other-phantom-labor-1-60/public-e4fd759c027cd3694.webp",
+      "hash": "e4fd759c027cd3694ec7b38c1e137c3a67fe75e6839f3b7643192cd64350c8e6",
+      "gitBlobSha": "e1558eab62f7d2b15eacfb79973cf84bad043092",
+      "publishedAt": "2026-11-29",
+      "sourceFile": "IMG_8169.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "maxDimension": 100
+    },
+    "userScreenshotSources": [
+      "IMG_8169.jpeg"
+    ],
+    "imageStatus": "用户截图裁剪已归档",
+    "reviews": []
   }
 ]
