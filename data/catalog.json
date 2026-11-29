@@ -7115,13 +7115,19 @@
         "source": "Dalong.net",
         "url": "https://www.dalong.net/reviews/ib/fm03/fm03_p_e.htm",
         "retrievedAt": "2026-11-29",
-        "summary": "已找到2017年1/100 FM对应实物评测，索引未提供足够优缺点。",
-        "evidence": "review located; no substantive findings retrieved"
+        "summary": "前臂隐藏副手、巨锤伸缩与后裙挂载、金属丝尾刃机构均获得评测肯定。 Newtype购买者反馈手臂偏松、巨锤难以单手举起；属于个体经验。",
+        "evidence": "indexed review text"
+      },
+      {
+        "source": "Newtype 购买者反馈",
+        "url": "https://newtype.us/p/a8L5LRxDkrwy1keGp3NT/h/full-mechanics-gundam-barbatos-lupus-rex",
+        "retrievedAt": "2026-11-29",
+        "summary": "购买者报告手臂偏松或巨锤支撑困难，个体经验，不代表普遍缺陷。"
       }
     ],
     "detailResearch": {
-      "status": "review_link_only",
-      "note": "找到对应评测，未取得足够实测结论"
+      "status": "review_excerpt_collected",
+      "note": "依据可取得的评测索引正文；购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7133,12 +7139,12 @@
       "status": "existing_catalog_record"
     },
     "reviewDigest": {
-      "pros": null,
-      "cons": null,
-      "verdict": "已找到2017年1/100 FM对应实物评测，索引未提供足够优缺点。",
+      "pros": "前臂隐藏副手、巨锤伸缩与后裙挂载、金属丝尾刃机构均获得评测肯定。",
+      "cons": "Newtype购买者反馈手臂偏松、巨锤难以单手举起；属于个体经验。",
+      "verdict": "喜欢尾刃与机械展开可选，巨锤展示建议辅助支撑。",
       "sourceUrl": "https://www.dalong.net/reviews/ib/fm03/fm03_p_e.htm",
       "retrievedAt": "2026-11-29",
-      "evidence": "review located; no substantive findings retrieved"
+      "evidence": "indexed review text; individual reviewer experience"
     }
   },
   {
@@ -7750,13 +7756,13 @@
         "source": "Dalong.net",
         "url": "https://www.dalong.net/reviews/hg/h229/h229_p_e.htm",
         "retrievedAt": "2026-11-29",
-        "summary": "找到对应HGUC实物评测；索引没有足够关节与把玩结论。",
-        "evidence": "review located; no substantive findings retrieved"
+        "summary": "卸下FF外甲的奥德修斯本体四肢可动优秀，肩甲有避让机构，附支架。 大型外甲限制动作，重心后移，前裙甲频繁把玩容易掉落。",
+        "evidence": "indexed review text"
       }
     ],
     "detailResearch": {
-      "status": "review_link_only",
-      "note": "找到对应评测，未取得足够实测结论"
+      "status": "review_excerpt_collected",
+      "note": "依据可取得的评测索引正文；购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7768,12 +7774,12 @@
       "status": "existing_catalog_record"
     },
     "reviewDigest": {
-      "pros": null,
-      "cons": null,
-      "verdict": "找到对应HGUC实物评测；索引没有足够关节与把玩结论。",
+      "pros": "卸下FF外甲的奥德修斯本体四肢可动优秀，肩甲有避让机构，附支架。",
+      "cons": "大型外甲限制动作，重心后移，前裙甲频繁把玩容易掉落。",
+      "verdict": "适合大型飞行展示，不宜期待穿甲状态的极限可动。",
       "sourceUrl": "https://www.dalong.net/reviews/hg/h229/h229_p_e.htm",
       "retrievedAt": "2026-11-29",
-      "evidence": "review located; no substantive findings retrieved"
+      "evidence": "indexed review text; individual reviewer experience"
     }
   },
   {
@@ -8524,13 +8530,13 @@
         "source": "Dalong.net",
         "url": "https://www.dalong.net/reviews/cg/cgh371/cgh371_p_e.htm",
         "retrievedAt": "2026-11-29",
-        "summary": "找到新版独立实拼页面及与1997旧版对比；未取得具体结构结论。",
-        "evidence": "review located; no substantive findings retrieved"
+        "summary": "新版明显增大，四肢可动与关节保持力优秀，附Action Base 7，双手持长枪自然。 变形需要拆卸并替换头部及整个上半身，腰部可动并非特别灵活。",
+        "evidence": "indexed review text"
       }
     ],
     "detailResearch": {
-      "status": "review_link_only",
-      "note": "找到对应评测，未取得足够实测结论"
+      "status": "review_excerpt_collected",
+      "note": "依据可取得的评测索引正文；购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -8542,12 +8548,12 @@
       "status": "existing_catalog_record"
     },
     "reviewDigest": {
-      "pros": null,
-      "cons": null,
-      "verdict": "找到新版独立实拼页面及与1997旧版对比；未取得具体结构结论。",
+      "pros": "新版明显增大，四肢可动与关节保持力优秀，附Action Base 7，双手持长枪自然。",
+      "cons": "变形需要拆卸并替换头部及整个上半身，腰部可动并非特别灵活。",
+      "verdict": "重视现代结构和多形态展示时优先新版。",
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgh371/cgh371_p_e.htm",
       "retrievedAt": "2026-11-29",
-      "evidence": "review located; no substantive findings retrieved"
+      "evidence": "indexed review text; individual reviewer experience"
     }
   },
   {
@@ -8641,13 +8647,13 @@
         "source": "Dalong.net",
         "url": "https://www.dalong.net/reviews/old/wg5/wg5_e.htm",
         "retrievedAt": "2026-11-29",
-        "summary": "找到1997年1/144旧版实拼页面；索引仅支持产品身份。",
-        "evidence": "review located; no substantive findings retrieved"
+        "summary": "机翼包裹双臂的MA变形设计巧妙，变形后连接稳定。 四肢可动普通，大翼使下半身支撑略显不稳；变形须拆头。",
+        "evidence": "indexed review text"
       }
     ],
     "detailResearch": {
-      "status": "review_link_only",
-      "note": "找到对应评测，未取得足够实测结论"
+      "status": "review_excerpt_collected",
+      "note": "依据可取得的评测索引正文；购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -8659,12 +8665,12 @@
       "status": "existing_catalog_record"
     },
     "reviewDigest": {
-      "pros": null,
-      "cons": null,
-      "verdict": "找到1997年1/144旧版实拼页面；索引仅支持产品身份。",
+      "pros": "机翼包裹双臂的MA变形设计巧妙，变形后连接稳定。",
+      "cons": "四肢可动普通，大翼使下半身支撑略显不稳；变形须拆头。",
+      "verdict": "适合怀旧及旧版变形机构收藏，重视把玩比较新版。",
       "sourceUrl": "https://www.dalong.net/reviews/old/wg5/wg5_e.htm",
       "retrievedAt": "2026-11-29",
-      "evidence": "review located; no substantive findings retrieved"
+      "evidence": "indexed review text; individual reviewer experience"
     }
   },
   {
@@ -8764,11 +8770,11 @@
     "reissues": [],
     "reviews": [
       {
-        "source": "hayamimi-gunpla.com",
-        "url": "https://hayamimi-gunpla.com/blog-entry-30897.html",
+        "source": "ガンダムブログはじめました",
+        "url": "https://gundamsblog.jp/blog-entry-628.html",
         "retrievedAt": "2026-11-29",
-        "summary": "2026年11月新款已有实拼视频索引，未取得视频正文或可核实优缺点。",
-        "evidence": "review located; no substantive findings retrieved"
+        "summary": "KPS关节无需PC件，保持力不错，四面脸可切换，MA形态还原良好，素组分色充足。 腰转约45度，肘膝受装甲干涉，侧裙甲在大幅劈腿时易脱落，跪姿困难。",
+        "evidence": "indexed review text"
       },
       {
         "source": "Plaban 视频索引",
@@ -8778,8 +8784,8 @@
       }
     ],
     "detailResearch": {
-      "status": "review_link_only",
-      "note": "找到对应评测，未取得足够实测结论"
+      "status": "review_excerpt_collected",
+      "note": "依据可取得的评测索引正文；购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -8791,12 +8797,12 @@
       "status": "existing_catalog_record"
     },
     "reviewDigest": {
-      "pros": null,
-      "cons": null,
-      "verdict": "2026年11月新款已有实拼视频索引，未取得视频正文或可核实优缺点。",
-      "sourceUrl": "https://hayamimi-gunpla.com/blog-entry-30897.html",
+      "pros": "KPS关节无需PC件，保持力不错，四面脸可切换，MA形态还原良好，素组分色充足。",
+      "cons": "腰转约45度，肘膝受装甲干涉，侧裙甲在大幅劈腿时易脱落，跪姿困难。",
+      "verdict": "适合重视G-UNIT独特造型及变形的玩家；调整侧甲后再大幅摆腿。",
+      "sourceUrl": "https://gundamsblog.jp/blog-entry-628.html",
       "retrievedAt": "2026-11-29",
-      "evidence": "review located; no substantive findings retrieved"
+      "evidence": "indexed review text; individual reviewer experience"
     }
   },
   {
@@ -9022,13 +9028,13 @@
         "source": "Dalong.net",
         "url": "https://www.dalong.net/reviews/ib/ibh40/ibh40_p_e.htm",
         "retrievedAt": "2026-11-29",
-        "summary": "找到实物评测，索引仅有四肢可动展示标题，无法确认表现。",
-        "evidence": "review located; no substantive findings retrieved"
+        "summary": "四个大型挂架各藏一把短剑，巨剑刀鞘可当锤使用，前臂甲可切换。 可动一般，站姿需反复调整，展开挂架的短剑连接偏松，侧挂架炮盖机构不够明确。",
+        "evidence": "indexed review text"
       }
     ],
     "detailResearch": {
-      "status": "review_link_only",
-      "note": "找到对应评测，未取得足够实测结论"
+      "status": "review_excerpt_collected",
+      "note": "依据可取得的评测索引正文；购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -9040,12 +9046,12 @@
       "status": "existing_catalog_record"
     },
     "reviewDigest": {
-      "pros": null,
-      "cons": null,
-      "verdict": "找到实物评测，索引仅有四肢可动展示标题，无法确认表现。",
+      "pros": "四个大型挂架各藏一把短剑，巨剑刀鞘可当锤使用，前臂甲可切换。",
+      "cons": "可动一般，站姿需反复调整，展开挂架的短剑连接偏松，侧挂架炮盖机构不够明确。",
+      "verdict": "适合武装展示，不优先推荐给追求反复把玩的玩家。",
       "sourceUrl": "https://www.dalong.net/reviews/ib/ibh40/ibh40_p_e.htm",
       "retrievedAt": "2026-11-29",
-      "evidence": "review located; no substantive findings retrieved"
+      "evidence": "indexed review text; individual reviewer experience"
     }
   },
   {
