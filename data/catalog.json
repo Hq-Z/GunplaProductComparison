@@ -804,8 +804,8 @@
     "year": 2014,
     "score": 6.5,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 3300,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -848,30 +848,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+    "officialPriceHistory": [
+      {
+        "amount": 3300,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2014-03-08"
   },
   {
     "id": "hg-x-maoh",
@@ -1960,7 +1984,7 @@
     "en": "Zaku II",
     "year": 2011,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 2750,
     "images": [],
     "assessment": "早期预组装骨架；外甲小件及关节保持力需关注",
     "assessmentStatus": "初步结构印象，待核实",
@@ -1997,30 +2021,55 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
+    "officialPriceHistory": [
+      {
+        "amount": 2750,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2011-07-23"
   },
   {
     "id": "rg-tallgeese",
@@ -2111,7 +2160,7 @@
     "en": "Tallgeese III",
     "year": 2019,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 3410,
     "images": [],
     "assessment": "沿用 RG 托鲁基斯结构；大型武器负载",
     "assessmentStatus": "初步结构印象，待核实",
@@ -2148,30 +2197,55 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
+    "officialPriceHistory": [
+      {
+        "amount": 3410,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2019-07"
   },
   {
     "id": "mg-sf",
@@ -2545,7 +2619,7 @@
     "en": "Altron EW",
     "year": 2015,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 4950,
     "images": [],
     "assessment": "龙爪伸展机构；展开时注意支撑",
     "assessmentStatus": "初步结构印象，待核实",
@@ -2597,30 +2671,55 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
+    "officialPriceHistory": [
+      {
+        "amount": 4950,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2015-10"
   },
   {
     "id": "mg-tallgeese-3",
@@ -2629,7 +2728,7 @@
     "en": "Tallgeese III",
     "year": 2015,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 4950,
     "images": [],
     "assessment": "推进器与大型武器；背部负载",
     "assessmentStatus": "初步结构印象，待核实",
@@ -2667,30 +2766,55 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
+    "officialPriceHistory": [
+      {
+        "amount": 4950,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2015-01"
   },
   {
     "id": "mg-flugel",
@@ -2699,7 +2823,7 @@
     "en": "Tallgeese Flügel",
     "year": 2021,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 7040,
     "images": [],
     "assessment": "大型翼部；需关注背部平衡",
     "assessmentStatus": "初步结构印象，待核实",
@@ -2751,30 +2875,55 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
+    "officialPriceHistory": [
+      {
+        "amount": 7040,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2021-10"
   },
   {
     "id": "mg-roussette",
@@ -3214,8 +3363,8 @@
     "year": 2004,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4620,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -3265,41 +3414,65 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+    "officialPriceHistory": [
+      {
+        "amount": 4620,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2004-10"
   },
   {
     "id": "mg-heavyarms-custom",
     "grade": "MG",
     "name": "重炮手改 EW",
     "en": "Heavyarms Custom EW",
-    "year": null,
+    "year": 2016,
     "yearStatus": "初步资料，待核实",
     "score": null,
     "officialJPY": 5720,
-    "officialStatus": "此前对话记录的日本含税定价，原始来源待复核",
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -3353,35 +3526,56 @@
         "currency": "JPY",
         "tax": "included",
         "type": "此前对话记录，待复核"
+      },
+      {
+        "amount": 5720,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+        "retrievedAt": "2026-11-29"
       }
     ],
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "legacy_not_reverified"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       }
-    }
+    },
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+    "releaseDate": "2016-10"
   },
   {
     "id": "mg-wing-ew",
@@ -3391,8 +3585,8 @@
     "year": 2011,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4290,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -3428,30 +3622,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+    "officialPriceHistory": [
+      {
+        "amount": 4290,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2011-03-26"
   },
   {
     "id": "mg-tallgeese",
@@ -3882,9 +4100,14 @@
         "retrievedAt": null
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "status": "edition_unresolved",
+        "retrievedAt": "2026-11-29",
+        "attemptedSources": [
+          "https://manual.bandai-hobby.net/menus/detail/5710",
+          "https://www.bandaispirits.co.jp/products/calendar/?month_frm=08&year_frm=1996",
+          "https://online.bandai-hobby.net/products/202612_shipping/?page=1"
+        ],
+        "reason": "2026 HG 1/144 3190 JPY and 1996 1/100 1980 JPY are distinct kits; existing screenshots need identity confirmation before assigning price"
       },
       "score": {
         "sourceType": "subjective_assessment",
@@ -3953,9 +4176,14 @@
         "retrievedAt": null
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "status": "edition_unresolved",
+        "retrievedAt": "2026-11-29",
+        "attemptedSources": [
+          "https://manual.bandai-hobby.net/menus/detail/5710",
+          "https://www.bandaispirits.co.jp/products/calendar/?month_frm=08&year_frm=1996",
+          "https://online.bandai-hobby.net/products/202612_shipping/?page=1"
+        ],
+        "reason": "2026 HG 1/144 3190 JPY and 1996 1/100 1980 JPY are distinct kits; existing screenshots need identity confirmation before assigning price"
       },
       "score": {
         "sourceType": "subjective_assessment",
@@ -4152,8 +4380,8 @@
     "en": "Gundam Aerial",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4180,
+    "officialStatus": "官方商店标价（含税），库存未确认",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -4173,40 +4401,55 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=7&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=7&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
         "sourceType": "legacy_catalog",
         "retrievedAt": null
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=7&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_shop"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=7&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 4180,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_shop",
+        "source": "https://online.bandai-hobby.net/products/search?page=7&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "fm-lupus-rex",
     "grade": "FM",
     "name": "巴巴托斯天狼座帝王",
     "en": "Barbatos Lupus Rex",
-    "year": null,
+    "year": 2017,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 3520,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -4226,30 +4469,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+    "officialPriceHistory": [
+      {
+        "amount": 3520,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2017-02-18"
   },
   {
     "id": "mg-turn-a",
@@ -4459,10 +4726,10 @@
     "grade": "HG",
     "name": "Ξ高达",
     "en": "Xi Gundam",
-    "year": null,
+    "year": 2021,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 6600,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -4499,30 +4766,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+    "officialPriceHistory": [
+      {
+        "amount": 6600,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2021-04-24"
   },
   {
     "id": "hg-penelope",
@@ -4531,8 +4822,8 @@
     "en": "Penelope",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 7700,
+    "officialStatus": "官方商店标价（含税），库存未确认",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -4552,30 +4843,45 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=45&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=45&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
         "sourceType": "legacy_catalog",
         "retrievedAt": null
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=45&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_shop"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search/?page=45&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 7700,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_shop",
+        "source": "https://online.bandai-hobby.net/products/search/?page=45&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "hg-calibarn",
@@ -4802,10 +5108,10 @@
     "grade": "HG",
     "name": "G-Self 完美背包",
     "en": "G-Self Perfect Pack",
-    "year": null,
+    "year": 2015,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 2750,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -4825,30 +5131,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+    "officialPriceHistory": [
+      {
+        "amount": 2750,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2015-08-22"
   },
   {
     "id": "hg-gquuuuuux",
@@ -4923,10 +5253,10 @@
     "grade": "HG",
     "name": "古辛重锻型全城",
     "en": "Gusion Rebake Full City",
-    "year": null,
+    "year": 2016,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1320,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -4946,30 +5276,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+    "officialPriceHistory": [
+      {
+        "amount": 1320,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2016-10-22"
   },
   {
     "id": "hg-griepe-2025",
@@ -5171,11 +5525,11 @@
     "grade": "HG",
     "name": "海德拉高达",
     "en": "Gundam Hydra",
-    "year": null,
+    "year": 2026,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 5500,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -5212,30 +5566,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_catalog"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "planned"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+    "officialPriceHistory": [
+      {
+        "amount": 5500,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_catalog",
+        "source": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2026-11"
   },
   {
     "id": "mg-dynames",
@@ -5605,8 +5983,8 @@
     "year": 2006,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1980,
+    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -5643,30 +6021,54 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": null,
-        "retrievedAt": null,
-        "status": "missing"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+    "officialPriceHistory": [
+      {
+        "amount": 1980,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2006-06-30"
   },
   {
     "id": "rg-epyon",
