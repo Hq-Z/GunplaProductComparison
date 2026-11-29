@@ -1333,6 +1333,21 @@
           "observedAt": "2026-11-29",
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 141.3,
+        "condition": "补贴价",
+        "source": "IMG_8237.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        },
+        "displayedOriginal": 225
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1472,7 +1487,10 @@
       "publishedAt": "2026-11-29T19:55:09.877Z",
       "sourceUrl": null
     },
-    "catalogNumber": 8
+    "catalogNumber": 8,
+    "userScreenshotSources": [
+      "IMG_8237.jpeg"
+    ]
   },
   {
     "id": "hg-miss-sazabi",
@@ -4176,6 +4194,20 @@
           "observedAt": null,
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 155,
+        "condition": "现货报价",
+        "source": "IMG_8242.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -4320,7 +4352,10 @@
       "publishedAt": "2026-11-29T19:55:21.873Z",
       "sourceUrl": null
     },
-    "catalogNumber": 25
+    "catalogNumber": 25,
+    "userScreenshotSources": [
+      "IMG_8242.jpeg"
+    ]
   },
   {
     "id": "mg-sf-burst",
@@ -10133,6 +10168,21 @@
           "observedAt": null,
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 285,
+        "condition": "券后",
+        "source": "IMG_8239.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        },
+        "displayedOriginal": 290
       }
     ],
     "assessment": "待核实",
@@ -10147,7 +10197,7 @@
       "frame": "assets/models/hg/hg-griepe-2025/frame.webp",
       "box": "assets/models/hg/hg-griepe-2025/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%201%2F144%20Gundam%20Griepe%20OZX-GU03CA%202025%20new%20tooling",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGAC%201%2F144%20OZ-19MASX%20Gundam%20Griepe%202025",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8133.jpeg",
     "provenance": {
@@ -10234,20 +10284,21 @@
     "scale": "1/144",
     "identity": {
       "manufacturer": "Bandai / Bandai Spirits",
-      "fullNameEN": "HG 1/144 Gundam Griepe",
-      "fullNameJA": "HG 1/144 ガンダムグリープ",
+      "fullNameEN": "HGAC 1/144 OZ-19MASX Gundam Griepe",
+      "fullNameJA": "HGAC 1/144 ガンダムグリープ",
       "fullNameZH": "HG 1/144 格里普高达 新版",
-      "modelCode": "OZX-GU03CA",
-      "productLine": "HG",
+      "modelCode": "OZ-19MASX",
+      "productLine": "HGAC",
       "scale": "1/144",
       "edition": "2025 new tooling",
       "seriesNumber": null,
       "jan": null,
       "janCandidate": null,
-      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "identityStatus": "box marking from user screenshot",
       "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
       "compiledAt": "2026-11-29",
-      "stableId": "hg-griepe-2025"
+      "stableId": "hg-griepe-2025",
+      "sourceScreenshot": "IMG_8239.jpeg"
     },
     "publicImage": {
       "path": "assets/models/hg/hg-griepe-2025/public-912fef51338ee6c2.webp",
@@ -10255,7 +10306,10 @@
       "publishedAt": "2026-11-29T19:55:45.441Z",
       "sourceUrl": null
     },
-    "catalogNumber": 61
+    "catalogNumber": 61,
+    "userScreenshotSources": [
+      "IMG_8239.jpeg"
+    ]
   },
   {
     "id": "hg-griepe-1997",
@@ -11450,5 +11504,348 @@
       "sourceUrl": null
     },
     "catalogNumber": 69
+  },
+  {
+    "id": "hg-astaroth",
+    "catalogNumber": 70,
+    "name": "亚斯塔禄高达",
+    "en": "Gundam Astaroth",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2016,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "截图没有日本参考价；本次未检索",
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 53.6,
+        "condition": "券后",
+        "source": "IMG_8244.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        },
+        "displayedOriginal": 65
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-astaroth/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-astaroth/thumbnail.webp",
+      "box": "assets/models/hg/hg-astaroth/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Iron-Blooded%20Orphans%201%2F144%20Gundam%20Astaroth%20ASW-G-29%20%E6%99%AE%E9%80%9A%E7%89%88",
+    "identity": {
+      "stableId": "hg-astaroth",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HG Iron-Blooded Orphans 1/144 Gundam Astaroth",
+      "fullNameJA": "HG Iron-Blooded Orphans 1/144 ガンダムアスタロト",
+      "fullNameZH": "HG Iron-Blooded Orphans 1/144 亚斯塔禄高达",
+      "productLine": "HG Iron-Blooded Orphans",
+      "scale": "1/144",
+      "modelCode": "ASW-G-29",
+      "seriesNumber": 19,
+      "edition": "普通版",
+      "jan": null,
+      "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "identity": {
+        "sourceType": "user_screenshot",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "imageReference": "IMG_8244.jpeg",
+    "userScreenshotSources": [
+      "IMG_8244.jpeg"
+    ],
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+  },
+  {
+    "id": "hg-dx",
+    "catalogNumber": 71,
+    "name": "高达 DX",
+    "en": "Gundam Double X",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2013,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "截图没有日本参考价；本次未检索",
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 68,
+        "condition": "惊喜特价",
+        "source": "IMG_8243.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-dx/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-dx/thumbnail.webp",
+      "box": "assets/models/hg/hg-dx/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGAW%201%2F144%20Gundam%20Double%20X%20GX-9901-DX%201%2F144%20%E6%99%AE%E9%80%9A%E7%89%88",
+    "identity": {
+      "stableId": "hg-dx",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HGAW 1/144 Gundam Double X",
+      "fullNameJA": "HGAW 1/144 ガンダムダブルエックス",
+      "fullNameZH": "HGAW 1/144 高达 DX",
+      "productLine": "HGAW",
+      "scale": "1/144",
+      "modelCode": "GX-9901-DX",
+      "seriesNumber": null,
+      "edition": "1/144 普通版",
+      "jan": null,
+      "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "identity": {
+        "sourceType": "user_screenshot",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "imageReference": "IMG_8243.jpeg",
+    "userScreenshotSources": [
+      "IMG_8243.jpeg"
+    ],
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+  },
+  {
+    "id": "hg-cal-re-a",
+    "catalogNumber": 72,
+    "name": "迦楼罗",
+    "en": "Black Knight Squad Cal-re.A",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "截图没有日本参考价；本次未检索",
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 153,
+        "condition": "券后",
+        "source": "IMG_8241.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        },
+        "displayedOriginal": 158
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-cal-re-a/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-cal-re-a/thumbnail.webp",
+      "box": "assets/models/hg/hg-cal-re-a/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGCE%201%2F144%20Black%20Knight%20Squad%20Cal-re.A%20%20%E6%99%AE%E9%80%9A%E7%89%88",
+    "identity": {
+      "stableId": "hg-cal-re-a",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HGCE 1/144 Black Knight Squad Cal-re.A",
+      "fullNameJA": "HGCE 1/144 ブラックナイトスコード カルラ",
+      "fullNameZH": "HGCE 1/144 迦楼罗",
+      "productLine": "HGCE",
+      "scale": "1/144",
+      "modelCode": null,
+      "seriesNumber": 257,
+      "edition": "普通版",
+      "jan": null,
+      "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "identity": {
+        "sourceType": "user_screenshot",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "imageReference": "IMG_8241.jpeg",
+    "userScreenshotSources": [
+      "IMG_8241.jpeg"
+    ],
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+  },
+  {
+    "id": "hg-tekkadan-complete",
+    "catalogNumber": 73,
+    "name": "铁华团 Complete Set",
+    "en": "Tekkadan Complete Set",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "截图没有日本参考价；本次未检索",
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 288,
+        "condition": "券后",
+        "source": "IMG_8240.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        },
+        "displayedOriginal": 290
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-tekkadan-complete/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-tekkadan-complete/thumbnail.webp",
+      "box": "assets/models/hg/hg-tekkadan-complete/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Iron-Blooded%20Orphans%201%2F144%20Tekkadan%20Complete%20Set%20%20Premium%20Bandai%20%E5%A4%9A%E6%9C%BA%E5%A5%97%E8%A3%85",
+    "identity": {
+      "stableId": "hg-tekkadan-complete",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HG Iron-Blooded Orphans 1/144 Tekkadan Complete Set",
+      "fullNameJA": "HG Iron-Blooded Orphans 1/144 鉄華団コンプリートセット",
+      "fullNameZH": "HG Iron-Blooded Orphans 1/144 铁华团 Complete Set",
+      "productLine": "HG Iron-Blooded Orphans",
+      "scale": "1/144",
+      "modelCode": null,
+      "seriesNumber": null,
+      "edition": "Premium Bandai 多机套装",
+      "jan": null,
+      "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "identity": {
+        "sourceType": "user_screenshot",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "imageReference": "IMG_8240.jpeg",
+    "userScreenshotSources": [
+      "IMG_8240.jpeg"
+    ],
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+  },
+  {
+    "id": "hg-nemo-unicorn-desert",
+    "catalogNumber": 74,
+    "name": "雷姆（独角兽沙漠配色）",
+    "en": "Nemo (Unicorn Desert Color Ver.)",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "截图没有日本参考价；本次未检索",
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提供日期；截图未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 65.1,
+        "condition": "补贴价",
+        "source": "IMG_8238.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-nemo-unicorn-desert/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-nemo-unicorn-desert/thumbnail.webp",
+      "box": "assets/models/hg/hg-nemo-unicorn-desert/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Nemo%20(Unicorn%20Desert%20Color%20Ver.)%20MSA-003%20Unicorn%20Desert%20Color%20Ver.",
+    "identity": {
+      "stableId": "hg-nemo-unicorn-desert",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HGUC 1/144 Nemo (Unicorn Desert Color Ver.)",
+      "fullNameJA": "HGUC 1/144 ネモ（ユニコーンデザートカラーVer.）",
+      "fullNameZH": "HGUC 1/144 雷姆（独角兽沙漠配色）",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "modelCode": "MSA-003",
+      "seriesNumber": null,
+      "edition": "Unicorn Desert Color Ver.",
+      "jan": null,
+      "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "identity": {
+        "sourceType": "user_screenshot",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "imageReference": "IMG_8238.jpeg",
+    "userScreenshotSources": [
+      "IMG_8238.jpeg"
+    ],
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
   }
 ]
