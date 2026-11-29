@@ -1366,7 +1366,7 @@
       "front": "assets/models/mg/mg-heavyarms/front.webp",
       "rear": "assets/models/mg/mg-heavyarms/rear.webp",
       "frame": "assets/models/mg/mg-heavyarms/frame.webp",
-      "box": "assets/models/mg/mg-heavyarms/box.webp"
+      "box": "assets/models/mg/mg-heavyarms/public-a3979d707c3eff48.webp"
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
@@ -1490,6 +1490,17 @@
     "catalogNumber": 8,
     "userScreenshotSources": [
       "IMG_8237.jpeg"
+    ],
+    "screenshotImages": [
+      {
+        "path": "assets/models/mg/mg-heavyarms/public-a3979d707c3eff48.webp",
+        "hash": "a3979d707c3eff482e4451f0a523bd2e3e5b4bc1fcb676a9e67a11a71e733bb9",
+        "publishedAt": "2026-11-29",
+        "sourceUrl": null,
+        "sourceFile": "IMG_8237.jpeg",
+        "sourceType": "user_screenshot_crop",
+        "maxDimension": 100
+      }
     ]
   },
   {
@@ -4220,7 +4231,7 @@
       "front": "assets/models/mg/mg-sf/front.webp",
       "rear": "assets/models/mg/mg-sf/rear.webp",
       "frame": "assets/models/mg/mg-sf/frame.webp",
-      "box": "assets/models/mg/mg-sf/box.webp"
+      "box": "assets/models/mg/mg-sf/public-62a4791522b4a3aa.webp"
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
@@ -4355,6 +4366,17 @@
     "catalogNumber": 25,
     "userScreenshotSources": [
       "IMG_8242.jpeg"
+    ],
+    "screenshotImages": [
+      {
+        "path": "assets/models/mg/mg-sf/public-62a4791522b4a3aa.webp",
+        "hash": "62a4791522b4a3aa12d57d825dcada767070c5a94dcaf6ee44b6d891b8cd0787",
+        "publishedAt": "2026-11-29",
+        "sourceUrl": null,
+        "sourceFile": "IMG_8242.jpeg",
+        "sourceType": "user_screenshot_crop",
+        "maxDimension": 100
+      }
     ]
   },
   {
@@ -10195,7 +10217,7 @@
       "front": "assets/models/hg/hg-griepe-2025/front.webp",
       "rear": "assets/models/hg/hg-griepe-2025/rear.webp",
       "frame": "assets/models/hg/hg-griepe-2025/frame.webp",
-      "box": "assets/models/hg/hg-griepe-2025/box.webp"
+      "box": "assets/models/hg/hg-griepe-2025/public-97b08e4727f5a0bc.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HGAC%201%2F144%20OZ-19MASX%20Gundam%20Griepe%202025",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
@@ -10309,6 +10331,17 @@
     "catalogNumber": 61,
     "userScreenshotSources": [
       "IMG_8239.jpeg"
+    ],
+    "screenshotImages": [
+      {
+        "path": "assets/models/hg/hg-griepe-2025/public-97b08e4727f5a0bc.webp",
+        "hash": "97b08e4727f5a0bcf12811d2b31ea9ce2df62effd466c44d00b287c1091eb5d8",
+        "publishedAt": "2026-11-29",
+        "sourceUrl": null,
+        "sourceFile": "IMG_8239.jpeg",
+        "sourceType": "user_screenshot_crop",
+        "maxDimension": 100
+      }
     ]
   },
   {
@@ -11538,7 +11571,7 @@
     "assetFolder": "assets/models/hg/hg-astaroth/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-astaroth/thumbnail.webp",
-      "box": "assets/models/hg/hg-astaroth/box.webp"
+      "box": "assets/models/hg/hg-astaroth/public-0d9ef54983074a66.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Iron-Blooded%20Orphans%201%2F144%20Gundam%20Astaroth%20ASW-G-29%20%E6%99%AE%E9%80%9A%E7%89%88",
     "identity": {
@@ -11614,7 +11647,7 @@
     "userScreenshotSources": [
       "IMG_8244.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "imageStatus": "用户截图裁剪，已归档公共图库",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
     "referencePricing": {
       "amount": 1320,
@@ -11625,7 +11658,16 @@
       "status": "verified_official",
       "policy": "latest_known_effective_reissue_or_manufacturer_price"
     },
-    "releaseDate": "2016-05-13"
+    "releaseDate": "2016-05-13",
+    "publicImage": {
+      "path": "assets/models/hg/hg-astaroth/public-0d9ef54983074a66.webp",
+      "hash": "0d9ef54983074a666a2eb64cc19c64cb65c2d86a6d6a7fc9d773a63eefeb6de1",
+      "publishedAt": "2026-11-29",
+      "sourceUrl": null,
+      "sourceFile": "IMG_8244.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "maxDimension": 100
+    }
   },
   {
     "id": "hg-dx",
@@ -11659,7 +11701,7 @@
     "assetFolder": "assets/models/hg/hg-dx/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-dx/thumbnail.webp",
-      "box": "assets/models/hg/hg-dx/box.webp"
+      "box": "assets/models/hg/hg-dx/public-009e062fa3c6f7ce.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HGAW%201%2F144%20Gundam%20Double%20X%20GX-9901-DX%201%2F144%20%E6%99%AE%E9%80%9A%E7%89%88",
     "identity": {
@@ -11726,7 +11768,7 @@
     "userScreenshotSources": [
       "IMG_8243.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "imageStatus": "用户截图裁剪，已归档公共图库",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836649000",
     "referencePricing": {
       "amount": 2090,
@@ -11737,7 +11779,16 @@
       "status": "verified_official",
       "policy": "latest_known_effective_reissue_or_manufacturer_price"
     },
-    "releaseDate": "2013-10-11"
+    "releaseDate": "2013-10-11",
+    "publicImage": {
+      "path": "assets/models/hg/hg-dx/public-009e062fa3c6f7ce.webp",
+      "hash": "009e062fa3c6f7cedce67e464aeb538d69fc87f94ba5fd15ff9ecf6ab4506471",
+      "publishedAt": "2026-11-29",
+      "sourceUrl": null,
+      "sourceFile": "IMG_8243.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "maxDimension": 100
+    }
   },
   {
     "id": "hg-cal-re-a",
@@ -11772,7 +11823,7 @@
     "assetFolder": "assets/models/hg/hg-cal-re-a/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-cal-re-a/thumbnail.webp",
-      "box": "assets/models/hg/hg-cal-re-a/box.webp"
+      "box": "assets/models/hg/hg-cal-re-a/public-3411865feffe6699.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HGCE%201%2F144%20Black%20Knight%20Squad%20Cal-re.A%20%20%E6%99%AE%E9%80%9A%E7%89%88",
     "identity": {
@@ -11839,7 +11890,7 @@
     "userScreenshotSources": [
       "IMG_8241.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "imageStatus": "用户截图裁剪，已归档公共图库",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102674142000",
     "referencePricing": {
       "amount": 4070,
@@ -11850,7 +11901,16 @@
       "status": "verified_official",
       "policy": "latest_known_effective_reissue_or_manufacturer_price"
     },
-    "releaseDate": "2024-10-26"
+    "releaseDate": "2024-10-26",
+    "publicImage": {
+      "path": "assets/models/hg/hg-cal-re-a/public-3411865feffe6699.webp",
+      "hash": "3411865feffe6699537c35b9f6212cfea85daf6961e15623c851ae5c1cdcb3a6",
+      "publishedAt": "2026-11-29",
+      "sourceUrl": null,
+      "sourceFile": "IMG_8241.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "maxDimension": 100
+    }
   },
   {
     "id": "hg-tekkadan-complete",
@@ -11885,7 +11945,7 @@
     "assetFolder": "assets/models/hg/hg-tekkadan-complete/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-tekkadan-complete/thumbnail.webp",
-      "box": "assets/models/hg/hg-tekkadan-complete/box.webp"
+      "box": "assets/models/hg/hg-tekkadan-complete/public-537dc70f6e64df84.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Iron-Blooded%20Orphans%201%2F144%20Tekkadan%20Complete%20Set%20%20Premium%20Bandai%20%E5%A4%9A%E6%9C%BA%E5%A5%97%E8%A3%85",
     "identity": {
@@ -11947,7 +12007,7 @@
     "userScreenshotSources": [
       "IMG_8240.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "imageStatus": "用户截图裁剪，已归档公共图库",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102641410000",
     "referencePricing": {
       "amount": 7700,
@@ -11957,6 +12017,15 @@
       "type": "official_product_listing",
       "status": "verified_official",
       "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "publicImage": {
+      "path": "assets/models/hg/hg-tekkadan-complete/public-537dc70f6e64df84.webp",
+      "hash": "537dc70f6e64df842f6a9be58be1a115e98f661e86d01f3ccd2da48a9cca7a16",
+      "publishedAt": "2026-11-29",
+      "sourceUrl": null,
+      "sourceFile": "IMG_8240.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "maxDimension": 100
     }
   },
   {
@@ -11991,7 +12060,7 @@
     "assetFolder": "assets/models/hg/hg-nemo-unicorn-desert/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-nemo-unicorn-desert/thumbnail.webp",
-      "box": "assets/models/hg/hg-nemo-unicorn-desert/box.webp"
+      "box": "assets/models/hg/hg-nemo-unicorn-desert/public-afbfef9a860ee534.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Nemo%20(Unicorn%20Desert%20Color%20Ver.)%20MSA-003%20Unicorn%20Desert%20Color%20Ver.",
     "identity": {
@@ -12058,7 +12127,7 @@
     "userScreenshotSources": [
       "IMG_8238.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "imageStatus": "用户截图裁剪，已归档公共图库",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112757784000",
     "referencePricing": {
       "amount": 1870,
@@ -12069,6 +12138,15 @@
       "status": "verified_official",
       "policy": "latest_known_effective_reissue_or_manufacturer_price"
     },
-    "releaseDate": "2013-11-16"
+    "releaseDate": "2013-11-16",
+    "publicImage": {
+      "path": "assets/models/hg/hg-nemo-unicorn-desert/public-afbfef9a860ee534.webp",
+      "hash": "afbfef9a860ee534dc0609e7d942da408ea40b805dd493baa6d016395d00c6ed",
+      "publishedAt": "2026-11-29",
+      "sourceUrl": null,
+      "sourceFile": "IMG_8238.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "maxDimension": 100
+    }
   }
 ]
