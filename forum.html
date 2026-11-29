@@ -37,47 +37,85 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 <div id="adminMembers" style="overflow-x:auto"><p class="muted">加载中…</p></div>
 </div>
 <div id="listView"><div class="notice" id="guestNotice">游客只能查看公开话题标题。注册并验证邮箱、输入邀请码加入论坛后，可以阅读完整内容并参与讨论。</div><div class="row space"><h2>讨论话题</h2><button id="newTopic">＋ 发起话题</button></div><div class="tabs" id="filters"><button class="active" data-category="">全部</button><button data-category="模型相关">模型相关</button><button data-category="闲聊">闲聊</button></div><div id="topicList"><p class="muted">正在加载话题…</p></div></div>
-<div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型相关</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label for="body">想说的话</label><textarea id="body" rows="7" maxlength="3000" placeholder="写下你的想法……普通用户至少10个字"></textarea><p id="bodyHint" class="muted">普通用户至少10个字；管理员不受最低字数限制。</p><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><div id="topicImageBox" class="photo-input hidden"><label for="topicImage">附加图片（Lv.3 / 管理员专属）</label><input id="topicImage" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif"><p id="topicImageHint" class="muted">每个新话题最多1张；自动压缩为 WebP，最长边≤1280像素，大小≤300KB。图片仅限会员按话题权限查看。</p></div><button id="submitTopic">提交话题</button></div>
-<div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><div id="topicImageDisplay"></div><h3>回复</h3><div id="replyList"></div><label for="replyBody">写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点……普通用户至少5个字"></textarea><p id="replyHint" class="muted">普通用户回复至少5个字；管理员不受最低字数限制。</p><button id="submitReply">发布回复</button></div>
+<div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型相关</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label for="body">想说的话</label><textarea id="body" rows="7" maxlength="3000" placeholder="写下你的想法……普通用户至少10个字"></textarea><p id="bodyHint" class="muted">普通用户至少10个字；管理员不受最低字数限制。</p><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><div id="topicImageBox" class="photo-input hidden"><label for="topicImage">附加图片（Lv.3 / 管理员专属）</label><input id="topicImage" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif"><p id="topicImageHint" class="muted">每个新话题最多1张；自动压缩为 WebP，最长边≤1280像素，大小≤300KB。图片仅限会员按话题权限查看。</p><div id="topicImagePreview"></div></div><button id="submitTopic">提交话题</button><p id="composeStatus" role="status" aria-live="polite" style="margin:12px 0 0;padding:12px;border-radius:9px;background:#edf7f5;white-space:pre-wrap">填写标题和内容后点击「提交话题」。如附图，请先等待压缩完成。</p></div>
+<div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><p id="publishResult" role="status" aria-live="polite" class="notice hidden"></p><div id="topicImageDisplay"></div><h3>回复</h3><div id="replyList"></div><label for="replyBody">写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点……普通用户至少5个字"></textarea><p id="replyHint" class="muted">普通用户回复至少5个字；管理员不受最低字数限制。</p><button id="submitReply">发布回复</button></div>
 </section></main>
 <script>
 const BASE='https://hmambzewodzejdbxarjv.supabase.co',KEY='sb_publishable__eZdp_5bHPMr3-X3SGD0HQ_28llzva2';
-const $=id=>document.getElementById(id);const state={session:null,profile:null,profiles:{},topic:null,category:''};let topics=[];let activePhotoUrl=null;
+const $=id=>document.getElementById(id);const state={session:null,profile:null,profiles:{},topic:null,category:''};let topics=[];let activePhotoUrl=null;let preparedPhoto=null;let imagePreparation=null;let photoPreviewUrl=null;let photoGeneration=0;
 function showMessage(t){$('message').textContent=t||''}
+function composeStatus(message,isError=false){const target=$('composeStatus');target.textContent=message;target.style.background=isError?'#fff0ed':'#edf7f5';target.style.color=isError?'#a73e2b':'#155f56';showMessage(message)}
+function publishResult(message,isError=false){const target=$('publishResult');target.classList.remove('hidden');target.textContent=message;target.style.background=isError?'#fff0ed':'#edf7f5';target.style.color=isError?'#a73e2b':'#155f56';showMessage(message)}
+function formatKB(size){return Math.round(size/1024)+' KB'}
+function resetPhotoPreparation(){photoGeneration++;preparedPhoto=null;imagePreparation=null;if(photoPreviewUrl){URL.revokeObjectURL(photoPreviewUrl);photoPreviewUrl=null}$('topicImagePreview').replaceChildren()}
+function setPublishBusy(busy){$('submitTopic').disabled=busy;$('submitTopic').textContent=busy?'处理中，请勿重复提交…':'提交话题';$('topicImage').disabled=busy}
+function withTimeout(promise,ms,description){return Promise.race([promise,new Promise((_,reject)=>setTimeout(()=>reject(Error(description+'超时，请换一张较小的照片重试')),ms))])}
+async function prepareSelectedPhoto(){
+ resetPhotoPreparation();const file=$('topicImage').files?.[0];
+ if(!file){$('topicImageHint').textContent='每个新话题最多1张；自动压缩为 WebP，最长边≤1280像素，大小≤300KB。';composeStatus('未选择图片，发布的将是纯文字话题。');return}
+ if(!canUploadImage()){$('topicImage').value='';return composeStatus('当前等级无权上传图片，只有 Lv.3 或管理员可以上传。',true)}
+ const current=photoGeneration;
+ $('topicImageHint').textContent='原图：'+file.name+'（'+formatKB(file.size)+'），正在压缩…';
+ composeStatus('第 1 步：正在压缩图片。请等待显示压缩后的大小再提交。');
+ imagePreparation=(async()=>{
+  try{
+   const blob=await withTimeout(compressTopicPhoto(file),25000,'图片解码或压缩');
+   if(current!==photoGeneration)return null;
+   preparedPhoto={file,blob};
+   photoPreviewUrl=URL.createObjectURL(blob);
+   const img=el('img');img.src=photoPreviewUrl;img.alt='压缩后的图片预览';img.className='forum-photo';img.style.maxHeight='250px';
+   $('topicImagePreview').append(img);
+   const percent=Math.round((1-blob.size/file.size)*100);
+   $('topicImageHint').textContent='已压缩：'+file.name+' · '+formatKB(file.size)+' → '+formatKB(blob.size)+'（缩小约 '+Math.max(0,percent)+'%）';
+   composeStatus('✓ 图片压缩完成，已生成本地预览。尚未上传到服务器；点击「提交话题」后才会上传。');
+   return blob;
+  }catch(e){
+   if(current!==photoGeneration)return null;
+   preparedPhoto=null;
+   $('topicImageHint').textContent='图片压缩失败：'+e.message;
+   composeStatus('图片压缩失败：'+e.message+'。请更换图片或取消附图再发表。',true);
+   return null;
+  }
+ })();
+ await imagePreparation
+}
+
 function canUploadImage(){return !!state.profile&&!state.profile.is_banned&&(state.profile.is_admin||state.profile.level===3)}
 function updatePhotoPermission(){
  const permitted=canUploadImage();$('topicImageBox').classList.toggle('hidden',!permitted);
- if(!permitted)$('topicImage').value='';
+ if(!permitted){$('topicImage').value='';resetPhotoPreparation()}
 }
 function clearActivePhoto(){if(activePhotoUrl){URL.revokeObjectURL(activePhotoUrl);activePhotoUrl=null}$('topicImageDisplay').replaceChildren()}
-function compressTopicPhoto(file){
- return new Promise(async (resolve,reject)=>{
-  if(!/^image\/(jpeg|png|webp|heic|heif)$/i.test(file.type))return reject(Error('只接受照片格式（JPEG、PNG、WebP；HEIC 取决于浏览器支持）'));
-  if(file.size>15*1024*1024)return reject(Error('原始照片不得超过15MB'));
-  let source;
-  try{source=await createImageBitmap(file)}catch{return reject(Error('浏览器无法读取这种图片，请转换成 JPEG 或 PNG'))}
-  try{
-   let scale=Math.min(1,1280/Math.max(source.width,source.height)),blob=null;
-   for(let attempt=0;attempt<9;attempt++){
-    const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(source.width*scale));canvas.height=Math.max(1,Math.round(source.height*scale));
-    const ctx=canvas.getContext('2d');if(!ctx)throw Error('浏览器无法处理照片');
-    ctx.drawImage(source,0,0,canvas.width,canvas.height);
-    const quality=Math.max(.42,.82-attempt*.05);
-    blob=await new Promise(ok=>canvas.toBlob(ok,'image/webp',quality));
-    if(!blob||blob.type!=='image/webp')throw Error('浏览器不支持 WebP 图片压缩');
-    if(blob.size<=300*1024)return resolve(blob);
-    scale*=.83;
-   }
-   throw Error('图片过于复杂，无法压缩到300KB；请先裁剪后重试');
-  }catch(e){reject(e)}finally{source.close?.()}
- });
+async function compressTopicPhoto(file){
+ if(!/^image\/(jpeg|png|webp|heic|heif)$/i.test(file.type))throw Error('只支持 JPEG、PNG、WebP；HEIC 需要浏览器能解码');
+ if(file.size>15*1024*1024)throw Error('原始文件超过 15MB');
+ let source;
+ try{source=await createImageBitmap(file)}catch{throw Error('无法解码此图片，请尝试 JPEG 或 PNG')}
+ try{
+  let scale=Math.min(1,1280/Math.max(source.width,source.height));
+  for(let attempt=0;attempt<10;attempt++){
+   const canvas=document.createElement('canvas');
+   canvas.width=Math.max(1,Math.round(source.width*scale));
+   canvas.height=Math.max(1,Math.round(source.height*scale));
+   const ctx=canvas.getContext('2d');if(!ctx)throw Error('当前浏览器不支持图片处理');
+   ctx.drawImage(source,0,0,canvas.width,canvas.height);
+   const quality=Math.max(.36,.83-attempt*.055);
+   const blob=await new Promise((resolve,reject)=>{
+    canvas.toBlob(b=>b?resolve(b):reject(Error('图片转换失败')),'image/webp',quality)
+   });
+   if(blob.type!=='image/webp')throw Error('浏览器不支持 WebP 编码');
+   if(blob.size<=300*1024)return blob;
+   scale*=.82;
+  }
+  throw Error('图片无法压缩到300KB，请裁剪后重试');
+ }finally{source.close?.()}
 }
 async function uploadTopicPhoto(topic,blob){
  const name=crypto.randomUUID()+'.webp',path=topic.id+'/'+state.profile.user_id+'/'+name;
  await request('/rest/v1/forum_topic_images',{method:'POST',body:JSON.stringify({topic_id:topic.id,uploader_id:state.profile.user_id,object_path:path}),headers:{Prefer:'return=minimal'}});
  try{
-  const res=await fetch(BASE+'/storage/v1/object/forum-images/'+path,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+state.session.access_token,'Content-Type':'image/webp','x-upsert':'false'},body:blob});
-  if(!res.ok){let d=await res.json().catch(()=>({}));throw Error(d.message||d.error||'图片上传失败 '+res.status)}
+  const res=await withTimeout(fetch(BASE+'/storage/v1/object/forum-images/'+path,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+state.session.access_token,'Content-Type':'image/webp','x-upsert':'false'},body:blob}),20000,'图片上传');
+  if(!res.ok){let d=await res.json().catch(()=>({}));throw Error(d.message||d.error||d.msg||'图片上传失败 '+res.status)}
  }catch(e){
   try{await request('/rest/v1/forum_topic_images?topic_id=eq.'+topic.id,{method:'DELETE'})}catch{}
   throw e
@@ -89,11 +127,11 @@ async function showTopicPhoto(topicId){
  try{
   const rows=await request('/rest/v1/forum_topic_images?select=object_path&topic_id=eq.'+topicId+'&limit=1');
   if(!rows?.length||state.topic?.id!==topicId)return;
-  const res=await fetch(BASE+'/storage/v1/object/authenticated/forum-images/'+rows[0].object_path,{headers:{apikey:KEY,Authorization:'Bearer '+state.session.access_token}});
+  const res=await withTimeout(fetch(BASE+'/storage/v1/object/authenticated/forum-images/'+rows[0].object_path,{headers:{apikey:KEY,Authorization:'Bearer '+state.session.access_token}}),20000,'图片读取');
   if(!res.ok)throw Error('无法读取图片');
   const blob=await res.blob();if(state.topic?.id!==topicId)return;
   activePhotoUrl=URL.createObjectURL(blob);
-  const img=el('img');img.className='forum-photo';img.alt='话题附图';img.src=activePhotoUrl;img.loading='lazy';$('topicImageDisplay').append(img);
+  const img=el('img');img.className='forum-photo';img.alt='话题附图';img.src=activePhotoUrl;img.loading='lazy';$('topicImageDisplay').append(img);$('topicImageDisplay').append(el('p','✓ 附图已保存并从私有存储读取成功 · '+formatKB(blob.size),'muted'))
  }catch(e){if(state.topic?.id===topicId)$('topicImageDisplay').append(el('p','附图暂时无法显示：'+e.message,'muted'))}
 }
 
@@ -213,21 +251,61 @@ async function loadReplies(){const t=state.topic;if(!t)return;const root=$('repl
  $('submitReply').disabled=$('replyBody').disabled;
 }
 function requireAccount(){if(!state.profile){showMessage('请先完成邮箱登录并创建论坛 ID');return false}if(state.profile.is_banned){showMessage('当前账号已限制发言');return false}return true}
-async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3)return showMessage('话题标题至少3个字符');const min=minimumChars(false),count=visibleChars(body);if(count<min)return showMessage('想说的话不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少10个字')+'（目前 '+count+' 字）');
- const file=$('topicImage').files?.[0];if(file&&!canUploadImage())return showMessage('只有Lv.3或管理员可以附加图片');
- const btn=$('submitTopic');btn.disabled=true;let topicCreated=false;
+async function postTopic(){
+ if($('submitTopic').disabled)return;
+ if(!requireAccount())return composeStatus('请先登录论坛并确认账号有发帖权限。',true);
+ const title=$('title').value.trim(),body=$('body').value.trim();
+ if(title.length<3)return composeStatus('发布失败：话题标题至少3个字符。',true);
+ const min=minimumChars(false),count=visibleChars(body);
+ if(count<min)return composeStatus('发布失败：'+(state.profile?.is_admin?'正文不能为空':'正文至少10个字')+'，目前 '+count+' 字。',true);
+ const file=$('topicImage').files?.[0];
+ if(file&&!canUploadImage())return composeStatus('只有 Lv.3 或管理员可以添加图片。',true);
+ setPublishBusy(true);
+ let topic=null,blob=null,photoOk=false,photoError='';
  try{
-  let blob=null;if(file){showMessage('正在浏览器中压缩图片…');blob=await compressTopicPhoto(file)}
-  const result=await request('/rest/v1/forum_topics?select=id',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=representation'}});
-  const topic=result?.[0];if(!topic?.id)throw Error('话题已提交，但无法取得新话题编号');topicCreated=true;
-  let photoMessage='';if(blob){try{showMessage('话题已创建，正在上传压缩图片…');await uploadTopicPhoto(topic,blob);photoMessage='，附图已上传'}catch(e){photoMessage='；附图上传失败：'+e.message}}
-  $('title').value='';$('body').value='';$('topicImage').value='';updateLengthHints();
-  await loadTopics();view('list');showMessage('话题已发布'+photoMessage);
- }catch(e){showMessage((topicCreated?'话题已创建但后续操作失败：':'发布失败：')+e.message)}finally{btn.disabled=false}
+  if(file){
+   composeStatus('第 1/3 步：检查压缩后的图片…');
+   if(imagePreparation)await imagePreparation;
+   if(!preparedPhoto||preparedPhoto.file!==file)throw Error('图片未完成压缩。请重新选择照片，等待压缩成功后再发布');
+   blob=preparedPhoto.blob;
+   composeStatus('第 1/3 步完成：图片由 '+formatKB(file.size)+' 压缩至 '+formatKB(blob.size)+'。');
+  }
+  composeStatus('第 2/3 步：正在创建论坛话题…');
+  const data=await withTimeout(request('/rest/v1/forum_topics?select=id',{method:'POST',body:JSON.stringify({
+   author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value
+  }),headers:{Prefer:'return=representation'}}),20000,'创建话题');
+  topic=data?.[0];
+  if(!topic?.id)throw Error('数据库未返回新话题编号。请检查话题列表，避免重复发布');
+  composeStatus('✓ 文字话题创建成功（编号 '+topic.id+'）'+(blob?'，正在上传图片…':'。'));
+  if(blob){
+   try{
+    composeStatus('第 3/3 步：图片上传中，'+formatKB(blob.size)+'。请勿重复提交…');
+    await withTimeout(uploadTopicPhoto(topic,blob),30000,'图片上传');
+    photoOk=true;
+    composeStatus('✓ 图片上传完成，正在从服务器验证图片显示…');
+   }catch(e){photoError=e.message;composeStatus('文字话题已成功创建，但图片上传失败：'+photoError,true)}
+  }
+  $('title').value='';$('body').value='';$('topicImage').value='';resetPhotoPreparation();updateLengthHints();
+  try{
+   await loadTopics();
+   const posted=topics.find(t=>t.id===topic.id);
+   if(posted){
+    await showTopic(posted.id);
+    publishResult(photoOk?'✓ 话题及图片已发布。下方显示服务器返回的附图。':photoError?'⚠ 话题已发布（编号 '+topic.id+'），但图片没有上传成功：'+photoError+'。请勿重复发帖。':'✓ 话题已发布（编号 '+topic.id+'）。',!!photoError);
+   }else{
+    view('list');showMessage('✓ 话题 '+topic.id+' 已创建'+(photoOk?'且图片已上传':'')+'，但列表暂未刷新，请手动刷新查看。');
+   }
+  }catch(e){
+   view('list');showMessage('✓ 话题 '+topic.id+' 已创建，但打开话题时出错：'+e.message+'。请刷新列表，不要重复发帖。')
+  }
+ }catch(e){
+  const msg=(topic?.id?'话题已创建（编号 '+topic.id+'），后续操作出错：':'发布失败，未确认创建新话题：')+e.message;
+  composeStatus(msg,true);
+ }finally{setPublishBusy(false)}
 }
 async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();const min=minimumChars(true),count=visibleChars(body);if(count<min)return showMessage('回复不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少5个字')+'（目前 '+count+' 字）');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
-$('topicImage').addEventListener('change',()=>{const f=$('topicImage').files?.[0];$('topicImageHint').textContent=f?'已选择：'+f.name+'（原图 '+Math.round(f.size/1024)+' KB），发布时自动压缩至≤300KB':'每个新话题最多1张；自动压缩为 WebP，最长边≤1280像素，大小≤300KB。'});$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('forgotPassword').onclick=forgotPassword;$('savePassword').onclick=saveNewPassword;$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
-$('newTopic').onclick=()=>{if(requireAccount()){showMessage('');view('compose')}};
+$('topicImage').addEventListener('change',()=>{prepareSelectedPhoto().catch(e=>composeStatus('处理图片失败：'+e.message,true))});$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('forgotPassword').onclick=forgotPassword;$('savePassword').onclick=saveNewPassword;$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
+$('newTopic').onclick=()=>{if(requireAccount()){showMessage('');$('composeStatus').textContent='填写标题和内容后点击「提交话题」。如附图，请等待压缩完成。';view('compose')}};
 $('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
 $('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
 $('filters').addEventListener('click',e=>{const b=e.target.closest('button[data-category]');if(!b)return;state.category=b.dataset.category;for(const q of $('filters').querySelectorAll('button'))q.classList.toggle('active',q===b);renderTopics()});
