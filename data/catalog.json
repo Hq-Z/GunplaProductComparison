@@ -206,7 +206,8 @@
       "hash": "ad92c49fef4a4c13974092c9911102725bfab1688363efc29144777fde6b2b41",
       "publishedAt": "2026-11-29T19:55:04.681Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 1
   },
   {
     "id": "mg-wing-proto",
@@ -377,7 +378,8 @@
       "hash": "264e4166c7e14c969dffaae48ede5252e6be2ae21f5549fc7902ad5c6466e28c",
       "publishedAt": "2026-11-29T19:55:05.470Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 2
   },
   {
     "id": "mg-jegan",
@@ -560,7 +562,8 @@
       "hash": "079f274a8719e310c85b072a9995c7bbe78d437440f3de7a82c3a23237196b2b",
       "publishedAt": "2026-11-29T19:55:06.114Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 3
   },
   {
     "id": "mg-mkii",
@@ -725,7 +728,8 @@
       "hash": "a7ed4a624429142527f92a5e31bd6a0f26ad7b40e169321bb265d4a88d1b5cd1",
       "publishedAt": "2026-11-29T19:55:06.894Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 4
   },
   {
     "id": "mg-deathscythe",
@@ -912,7 +916,8 @@
       "hash": "fd410a53807c8ccef2f1a65038d6aa9ad368db99a547ef0faffc0c4c88732bf9",
       "publishedAt": "2026-11-29T19:55:07.737Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 5
   },
   {
     "id": "mg-deathscythe-hell",
@@ -1092,7 +1097,8 @@
       "hash": "0d05829b18080c76a5e69e895e4ed0d4b46aecd81d51f63978ddab5d3e890f58",
       "publishedAt": "2026-11-29T19:55:08.367Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 6
   },
   {
     "id": "mg-epyon",
@@ -1298,7 +1304,8 @@
       "hash": "5d023cf6e7d071971d32f9a30239c934c8f972a7fe82bfbc376eaff16e68d661",
       "publishedAt": "2026-11-29T19:55:09.076Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 7
   },
   {
     "id": "mg-heavyarms",
@@ -1464,7 +1471,8 @@
       "hash": "8bc49650532fd10468b1913d7dc96d5e57a69d280d42fc5edf6827204e933255",
       "publishedAt": "2026-11-29T19:55:09.877Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 8
   },
   {
     "id": "hg-miss-sazabi",
@@ -1620,7 +1628,8 @@
       "hash": "c79ea3cf850c3a914f560a262f4028ca1e70051ff25faf8fb14d9de5109f1474",
       "publishedAt": "2026-11-29T19:55:10.633Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 9
   },
   {
     "id": "hg-x-maoh",
@@ -1784,7 +1793,8 @@
       "hash": "bdbc272ffa15191e09dcdf75c9d6f1ac22623a32515c25a22e19d9cccc9b8435",
       "publishedAt": "2026-11-29T19:55:11.230Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 10
   },
   {
     "id": "hg-lightning-buster",
@@ -1948,7 +1958,8 @@
       "hash": "50cf56ad0b2fda51b05d1e8ed28321f446d3ac531cf34b23030574bf7a38581f",
       "publishedAt": "2026-11-29T19:55:11.893Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 11
   },
   {
     "id": "hg-gelgoog-marine",
@@ -2112,7 +2123,8 @@
       "hash": "be32420b467e06b5254369e21dec7678646ca8fd600375f9c54a4774bce24d8c",
       "publishedAt": "2026-11-29T19:55:12.624Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 12
   },
   {
     "id": "hg-jiyan",
@@ -2265,7 +2277,8 @@
       "hash": "9d0c83e379614005f23af4789440999e1b52b229b5b649e66baefa3aab4620c6",
       "publishedAt": "2026-11-29T19:55:13.395Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 13
   },
   {
     "id": "hg-gm-striker",
@@ -2429,7 +2442,8 @@
       "hash": "b0bf938af0bbb80ea222a4aef16faf3fa116dcfa9ad3d09166bcf48004377dcd",
       "publishedAt": "2026-11-29T19:55:14.186Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 14
   },
   {
     "id": "hg-stein",
@@ -2593,7 +2607,8 @@
       "hash": "9fba438f03fef9dbe8313a61a431922efe2d3c349d7626ee9ef7e3d12d67d006",
       "publishedAt": "2026-11-29T19:55:14.835Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 15
   },
   {
     "id": "hg-gm-command",
@@ -2760,7 +2775,8 @@
       "hash": "8f6af18f36703c8287b57d847d9b7123f94ac6a526d796e4e113d6155caf95e4",
       "publishedAt": "2026-11-29T19:55:15.520Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 16
   },
   {
     "id": "hg-gm-sniper",
@@ -2933,7 +2949,8 @@
       "hash": "21c4f261f3f742a6d77d7d3257e8944476a3d124070345deb07650a46b0afd02",
       "publishedAt": "2026-11-29T19:55:16.142Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 17
   },
   {
     "id": "hg-f91",
@@ -3105,7 +3122,8 @@
       "hash": "f1f4c7aae04e00acd2557ff82b4468e2393e549a60eb90d59fb7603450e0f993",
       "publishedAt": "2026-11-29T19:55:16.894Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 18
   },
   {
     "id": "hg-leo",
@@ -3284,7 +3302,8 @@
       "hash": "1c0d5dbe811ffa155a3040079a6532978aba69a961533d74fd079fac792480f3",
       "publishedAt": "2026-11-29T19:55:17.553Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 19
   },
   {
     "id": "hg-zaku-f2",
@@ -3457,7 +3476,8 @@
       "hash": "6e4592957e2a357849e481eccb637372e5d67ed1861cde9ef6d8a136e77b851b",
       "publishedAt": "2026-11-29T19:55:18.170Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 20
   },
   {
     "id": "rg-unicorn",
@@ -3623,7 +3643,8 @@
       "hash": "a48c184611bff50abbb44c2d3aab24df7d04ff73b56fc1c9be1276bffab6f162",
       "publishedAt": "2026-11-29T19:55:18.790Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/jPAAAOSwuLdinDN6/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 21
   },
   {
     "id": "rg-zaku",
@@ -3781,7 +3802,8 @@
       "hash": "a471fc32f65050775700cfa737e4f7ee3886334175114a2ea27512b21e9bd3c2",
       "publishedAt": "2026-11-29T19:55:19.358Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/vW4AAOSwKophW6bQ/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 22
   },
   {
     "id": "rg-tallgeese",
@@ -3953,7 +3975,8 @@
       "hash": "ddfa28b705e6e094780f877d512eaee9fff1541c6c642425ce66c7b15d06a086",
       "publishedAt": "2026-11-29T19:55:20.351Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/y7gAAOSwZela8uht/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 23
   },
   {
     "id": "rg-tallgeese-3",
@@ -4111,7 +4134,8 @@
       "hash": "e888c95f6813c6a05508d8e26f3a6fb9036e260660b387454f7bff17aa9c81fe",
       "publishedAt": "2026-11-29T19:55:21.156Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/vtUAAeSwvi1oNC9o/s-l960.webp"
-    }
+    },
+    "catalogNumber": 24
   },
   {
     "id": "mg-sf",
@@ -4295,7 +4319,8 @@
       "hash": "8e56ea904218f899dfa5e3545ae281adff729f6976d1adcf84915326955cb8b3",
       "publishedAt": "2026-11-29T19:55:21.873Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 25
   },
   {
     "id": "mg-sf-burst",
@@ -4463,7 +4488,8 @@
       "hash": "b1032f571161b618fb9044a5ed1f4965769f23e1cf78f0dda57bef5fc26e6c36",
       "publishedAt": "2026-11-29T19:55:22.493Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/swMAAOSwZ8ZW96Ao/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 26
   },
   {
     "id": "mg-strike-iwsp",
@@ -4637,7 +4663,8 @@
       "hash": "d6f6fe93a151dccd8aadd234693eac2b2fdac49cc61e9a4d82b081191c517548",
       "publishedAt": "2026-11-29T19:55:23.223Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 27
   },
   {
     "id": "mgex-sf",
@@ -4825,7 +4852,8 @@
       "hash": "1157bf74d1fb053375c69d0fdbd716dbcf941fbd0dafa120fa64d925b241dce1",
       "publishedAt": "2026-11-29T19:55:24.054Z",
       "sourceUrl": "https://cdn11.bigcommerce.com/s-gwt413yhqi/images/stencil/1280x1280/products/23283/37688/277444738__48780.1678929097.jpg?c=1"
-    }
+    },
+    "catalogNumber": 28
   },
   {
     "id": "mg-altron",
@@ -4989,7 +5017,8 @@
       "hash": "f806c0f2b3b431870b7ab515144759c6c5c17e05f3088e1c40a28df113d60948",
       "publishedAt": "2026-11-29T19:55:24.702Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 29
   },
   {
     "id": "mg-tallgeese-3",
@@ -5139,7 +5168,8 @@
       "hash": "644109ec54041b6b45da5b6bdaccc3992e6eb4878e274140cfb7bb4161e61abb",
       "publishedAt": "2026-11-29T19:55:25.300Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 30
   },
   {
     "id": "mg-flugel",
@@ -5309,7 +5339,8 @@
       "hash": "9cd84cc8372ec4401f71410f5dea85d5e596ba4a00c1455bf2db36b6bdfded8f",
       "publishedAt": "2026-11-29T19:55:25.889Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 31
   },
   {
     "id": "mg-roussette",
@@ -5472,7 +5503,8 @@
       "hash": "2757ceabdb6c84d9a1f67d1b6f2ba532490a54090168375f8a708ca46202be91",
       "publishedAt": "2026-11-29T19:55:26.497Z",
       "sourceUrl": "https://m.media-amazon.com/images/I/81B4X2jui-L._AC_SL1500_.jpg"
-    }
+    },
+    "catalogNumber": 32
   },
   {
     "id": "mg-sazabi-ka",
@@ -5654,7 +5686,8 @@
       "hash": "aff6bed01e79aa5dee0a3b778e17720033e4268a90a8ad0426c9672bc24818ff",
       "publishedAt": "2026-11-29T19:55:27.311Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 33
   },
   {
     "id": "mg-hinu-ka",
@@ -5830,7 +5863,8 @@
       "hash": "ec3eacd393bd07d1a35526bd9d907c40cdb7c66caa46282d46368387095d8118",
       "publishedAt": "2026-11-29T19:55:27.947Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 34
   },
   {
     "id": "mg-fa-unicorn-ka",
@@ -5995,7 +6029,8 @@
       "hash": "a0dc516cd90df59083b7c8a6f58639fdf6d452670a7f0745772a033b028a79c9",
       "publishedAt": "2026-11-29T19:55:29.066Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 35
   },
   {
     "id": "mg-wingzero-ka",
@@ -6191,7 +6226,8 @@
       "hash": "402d78db67f8a1788648b4c7bed5d0e9c3f8a0d35a3f2ceeb3287c052c4a15b3",
       "publishedAt": "2026-11-29T19:55:29.739Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 36
   },
   {
     "id": "mg-wingzero-old",
@@ -6374,7 +6410,8 @@
       "hash": "63a4abd6b1cedd14ba3240034e9890662a46acc24bfeb63cb50711d585e0e116",
       "publishedAt": "2026-11-29T19:55:30.412Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 37
   },
   {
     "id": "mg-heavyarms-custom",
@@ -6543,7 +6580,8 @@
       "hash": "9a825d7c75f4c13d103f741059937d0d25b72ee924fb567ae830beb1779d142c",
       "publishedAt": "2026-11-29T19:55:30.994Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 38
   },
   {
     "id": "mg-wing-ew",
@@ -6704,7 +6742,8 @@
       "hash": "2909888bb1eb724090c5034989f53fb2aa6a7f60b0a4f10603a0620926ef567d",
       "publishedAt": "2026-11-29T19:55:31.612Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 39
   },
   {
     "id": "mg-tallgeese",
@@ -6863,7 +6902,8 @@
       "hash": "14160662c550f0c72c0eafe4f90472b3268956274df798b79e98d52a7e329e6d",
       "publishedAt": "2026-11-29T19:55:32.384Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 40
   },
   {
     "id": "mg-buster",
@@ -7022,7 +7062,8 @@
       "hash": "1ca36229856f66909db2df683a65aa51351257721300f1186ba0cd4632ccc622",
       "publishedAt": "2026-11-29T19:55:33.003Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 41
   },
   {
     "id": "mg-x",
@@ -7199,7 +7240,8 @@
       "hash": "1e537d829cd9e2e1b190d11c3bdb15be5b6804bb71bb462f3dfceb5816c909f6",
       "publishedAt": "2026-11-29T19:55:33.657Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 42
   },
   {
     "id": "mg-dx",
@@ -7389,7 +7431,8 @@
       "hash": "1c8530b1f4f02b97587102d95be9dd831f4cc7add6a9ec39ff7c83ad8c490b29",
       "publishedAt": "2026-11-29T19:55:34.301Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 43
   },
   {
     "id": "hg-griepe-new",
@@ -7570,7 +7613,8 @@
       "hash": "7d54cdf11d454ac9da2474f62946b3be5fea817defe0cd0fecc91b552a45fdaa",
       "publishedAt": "2026-11-29T19:55:34.909Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 44
   },
   {
     "id": "hg-griepe-old",
@@ -7737,7 +7781,8 @@
       "hash": "73f8d77a08b16aad6a73c00645fbac4307a29fb914d9e92ed965b98b01d8e61b",
       "publishedAt": "2026-11-29T19:55:35.642Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 45
   },
   {
     "id": "mg-barbatos-lupus",
@@ -7947,7 +7992,8 @@
       "hash": "9540526cecd02f7d2b441873bbefa76a34eeb9707efbb36a8227a70f04eac3ad",
       "publishedAt": "2026-11-29T19:55:36.428Z",
       "sourceUrl": "https://m.media-amazon.com/images/I/718DI3d0yoL._AC_SL1080_.jpg"
-    }
+    },
+    "catalogNumber": 46
   },
   {
     "id": "mg-virtue",
@@ -8106,7 +8152,8 @@
       "hash": "1e7dac01673f2fa67c72689da2bc2af1535a6a2ed4241c85603afb0fc0669671",
       "publishedAt": "2026-11-29T19:55:37.209Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/dHwAAOSwAVtjYoeL/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 47
   },
   {
     "id": "fm-aerial",
@@ -8249,7 +8296,8 @@
     "imageUrl": "https://static.wikia.nocookie.net/gunplabuilders/images/a/af/FM-Gundam-Aerial-%28Permet-Score-Six%29-box.jpg/revision/latest?cb=20240523130611",
     "imageType": "external",
     "imageSource": "static.wikia.nocookie.net",
-    "imageUpdatedAt": "2026-11-29T19:04:18.686Z"
+    "imageUpdatedAt": "2026-11-29T19:04:18.686Z",
+    "catalogNumber": 48
   },
   {
     "id": "fm-lupus-rex",
@@ -8396,7 +8444,8 @@
       "hash": "90fabc0ef0bdc89d5c65488244cb63e9fb8a8ffe0a47713a142cee80c1655a94",
       "publishedAt": "2026-11-29T19:55:37.890Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/8rUAAeSwerBoyAuG/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 49
   },
   {
     "id": "mg-turn-a",
@@ -8569,7 +8618,8 @@
       "hash": "f500d012dc8f25e9b3c1111d8f5eae466f6a9ab9e7ff992f4918aec0937c924b",
       "publishedAt": "2026-11-29T19:55:38.732Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/j7kAAeSwFU1qOlyj/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 50
   },
   {
     "id": "mg-qant-full-saber",
@@ -8740,7 +8790,8 @@
       "hash": "6bcaba068f15b37def6facec625908620ad45777ca52423ad8222272e55ed46d",
       "publishedAt": "2026-11-29T19:55:39.495Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/dqIAAOSw~SJcZ77h/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 51
   },
   {
     "id": "mg-exia",
@@ -8903,7 +8954,8 @@
       "hash": "cf87beac911b3b0710d534fcc07276fd4de842a055f9fc111e2cad0e2ce8288b",
       "publishedAt": "2026-11-29T19:55:40.144Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/h~YAAOSw1lNmezYP/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 52
   },
   {
     "id": "hg-xi",
@@ -9055,7 +9107,8 @@
       "hash": "d841b8a71aaa82d41c8e2909e4b4fac9307a6214af1ef949f0579f19d5cb572f",
       "publishedAt": "2026-11-29T19:55:40.831Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 53
   },
   {
     "id": "hg-penelope",
@@ -9187,7 +9240,8 @@
       "hash": "6a96c65a45f8a92989b3b38df0d3c6dc4e4ed3372893e38c9fbd126c2439d513",
       "publishedAt": "2026-11-29T19:55:41.586Z",
       "sourceUrl": "https://www.robotto.se/cdn/shop/files/68075.jpg?v=1787003648&width=3840"
-    }
+    },
+    "catalogNumber": 54
   },
   {
     "id": "hg-calibarn",
@@ -9327,7 +9381,8 @@
       "hash": "792317ea36a8c3ae17174cd820ac567acef87db210577dd5a647a49615c42ece",
       "publishedAt": "2026-11-29T19:55:42.312Z",
       "sourceUrl": "https://www.robotto.se/cdn/shop/files/91390.jpg?v=1785360608&width=3840"
-    }
+    },
+    "catalogNumber": 55
   },
   {
     "id": "hg-aerial-rebuild",
@@ -9467,7 +9522,8 @@
       "hash": "135ce7494af720166ff11d644e980eeff081b9388cfa0b0a653eb2bd423500d0",
       "publishedAt": "2026-11-29T19:55:42.969Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/T70AAOSw2x1n5iL6/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 56
   },
   {
     "id": "hg-atlas",
@@ -9599,7 +9655,8 @@
       "hash": "0735f273759d68841f952d76da1343297ffc38a604b180c5e56174535320ca89",
       "publishedAt": "2026-11-29T19:55:43.591Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/jFYAAOSwef5jnXdl/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 57
   },
   {
     "id": "hg-gself-perfect",
@@ -9740,7 +9797,8 @@
       "hash": "c80824c35437735b0238da54203d096ff3c46bbc90c3796f1bfe9fd8f0b4f120",
       "publishedAt": "2026-11-29T19:55:44.548Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/~u0AAOSwkHtmvYVB/s-l1600.webp"
-    }
+    },
+    "catalogNumber": 58
   },
   {
     "id": "hg-gquuuuuux",
@@ -9863,7 +9921,8 @@
       "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102683175000",
       "compiledAt": "2026-11-29",
       "stableId": "hg-gquuuuuux"
-    }
+    },
+    "catalogNumber": 59
   },
   {
     "id": "hg-gusion-rebake-full-city",
@@ -9998,7 +10057,8 @@
     "imageUrl": "https://www.super-hobby.se/zdjecia/8/3/8/32136_rd.jpg",
     "imageType": "external",
     "imageSource": "www.super-hobby.se",
-    "imageUpdatedAt": "2026-11-29T19:11:41.646Z"
+    "imageUpdatedAt": "2026-11-29T19:11:41.646Z",
+    "catalogNumber": 60
   },
   {
     "id": "hg-griepe-2025",
@@ -10162,7 +10222,8 @@
       "hash": "912fef51338ee6c251410523b12c29abd758f66cdec9026df17d4968502f17cb",
       "publishedAt": "2026-11-29T19:55:45.441Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 61
   },
   {
     "id": "hg-griepe-1997",
@@ -10303,7 +10364,8 @@
       "hash": "4bb08929f25169de173b18374667014a187cbed4a98f6f0c901e43a62794cbaa",
       "publishedAt": "2026-11-29T19:55:46.147Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 62
   },
   {
     "id": "hg-hydra",
@@ -10459,7 +10521,8 @@
       "hash": "e334911c9c45297e033c614a43e231b477ccabb7edca5d7c4d756da1184ff026",
       "publishedAt": "2026-11-29T19:55:46.868Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 63
   },
   {
     "id": "mg-dynames",
@@ -10615,7 +10678,8 @@
       "hash": "c3c25849212a0b2375346d99d81f8f504151b03eb9deb0680dc2a12c9d4efeb6",
       "publishedAt": "2026-11-29T19:55:47.577Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 64
   },
   {
     "id": "hg-marchosias",
@@ -10756,7 +10820,8 @@
       "hash": "8799d6d77e1ec4b5ba667a0215267875ae946fbe929d310b1886d530a9d4f6ef",
       "publishedAt": "2026-11-29T19:55:48.275Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 65
   },
   {
     "id": "hg-aile-strike",
@@ -10905,7 +10970,8 @@
       "hash": "1192e3a3f8f71fcc6e4684e5e0c8548774f6f3376d856aa8b33469ba8fd1a2bb",
       "publishedAt": "2026-11-29T19:55:49.292Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 66
   },
   {
     "id": "hg-dagger-l",
@@ -11046,7 +11112,8 @@
       "hash": "690ee579bd1370e8e12a4ed1ecc3a525042909c7549baa27f3c49f1cbe0b76e5",
       "publishedAt": "2026-11-29T19:55:49.999Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 67
   },
   {
     "id": "hg-strike-noir",
@@ -11196,7 +11263,8 @@
       "hash": "615e8197accfccfa7e1e294ca0968efa3087d7a9ffe6d7438d0810a6846cdfbd",
       "publishedAt": "2026-11-29T19:55:50.810Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 68
   },
   {
     "id": "rg-epyon",
@@ -11348,6 +11416,7 @@
       "hash": "782a868440f1be4fd4ec53c06e70ba3e01fbc8524d51b15902a72ab07110898b",
       "publishedAt": "2026-11-29T19:55:51.730Z",
       "sourceUrl": null
-    }
+    },
+    "catalogNumber": 69
   }
 ]
