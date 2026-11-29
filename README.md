@@ -77,3 +77,10 @@
 - 话题由用户自由创建，支持公开或仅作者+管理员可见（包括标题正文及回复），其他用户不可访问私密话题。回复在话题之下。管理员可隐藏/恢复/锁定/置顶/隐藏回复；操作写入不可公开的审核日志。等级调整和封禁通过受保护的管理员 RPC。
 - 用户 Lv.1 5、Lv.2 20、Lv.3 100 条/UTC 日（主题+回复共用额度），每日发主题上限依次为 2/5/10，发言间隔 30 秒；防刷逻辑在 Postgres 插入触发器内校验，不能由浏览器自行绕过。等级仅管理员可调整。
 - 邮箱确认设置及 SMTP 发送限额需在 Supabase Dashboard 复核；论坛的 RLS/grants/触发器需要真实注册用户的浏览器端端到端测试后再对公众推广。论坛为纯文字，无付费外部验证。禁止 TinyFish 和任何额外收费的浏览服务/订阅。
+
+## 邮箱验证及 Admin 首次绑定修复（2026-11-29）
+
+- Supabase Auth → URL Configuration 的 Site URL 应设置为 `https://hq-z.github.io/GunplaProductComparison/forum.html`；Additional Redirect URLs 中添加完全一致的 URL。不得使用 localhost:3000 作为生产邮箱验证回调地址。
+- `forum.html` 注册接口明确附带 `redirect_to` 正式论坛页面；浏览器接收 Supabase 返回的邮箱确认登录 token 时保存会话并清理地址栏的 hash，错误回调展示可理解的提示；回调仍需要 Supabase 配置允许该地址。
+- 2026-11-29 数据库仅有一个已确认邮箱的 Auth 账号且没有 forum_profiles，故执行受条件限制的一次性初始化，将该现存账号绑定为预留 `Admin`（Lv.3 / is_admin）。普通注册仍禁止占用 Admin 名称或给自己赋予管理员权限。管理员关联的邮箱不写入公开仓库，也不在社区展示。
+- 如果出现 localhost 链接失效，首先检查是否已经成功确认邮箱（已确认账号可直接登录），不要反复点击过期的旧邮件。首次实际端到端邮件回调仍需要用户在 Supabase 仪表板修正 Site URL 后验证。

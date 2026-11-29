@@ -52,7 +52,7 @@ function accountView(){
  box.append(el('p','每日额度：'+(state.profile.level===1?5:state.profile.level===2?20:100)+' 条（含主题与回复）'));
  const btn=el('button','退出登录','secondary');btn.onclick=()=>{saveSession(null);state.profile=null;state.profiles={};accountView();showMessage('已退出论坛账号');renderTopics()};box.append(btn)
 }
-async function signup(){const email=$('email').value.trim(),password=$('password').value;if(!email||password.length<6)return showMessage('请输入有效邮箱及至少6位密码');try{await request('/auth/v1/signup',{method:'POST',body:JSON.stringify({email,password})});showMessage('注册请求已发送。请打开邮箱验证邮件中的链接，再返回登录。')}catch(e){showMessage('注册失败：'+e.message)}}
+async function signup(){const email=$('email').value.trim(),password=$('password').value;if(!email||password.length<6)return showMessage('请输入有效邮箱及至少6位密码');try{const redirectTo=location.origin+location.pathname;await request('/auth/v1/signup?redirect_to='+encodeURIComponent(redirectTo),{method:'POST',body:JSON.stringify({email,password})});showMessage('注册请求已发送。请打开最新的验证邮件；验证后会跳回论坛。若邮件仍跳 localhost，请在 Supabase Auth → URL Configuration 修改 Site URL 和 Redirect URLs。')}catch(e){showMessage('注册失败：'+e.message)}}
 async function login(){try{const d=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('email').value.trim(),password:$('password').value})});saveSession(d);await refresh();showMessage('登录成功')}catch(e){showMessage('登录失败：'+e.message)}}
 async function refresh(){const u=await currentUser();if(u&&state.session){state.session.user=u;saveSession(state.session)}else if(!u)saveSession(null);await getProfiles();accountView();await loadTopics()}
 async function createProfile(){const name=$('username').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]{2,19}$/.test(name))return showMessage('论坛 ID：3–20 位，以英文字母开头，只使用字母、数字、下划线');try{await request('/rest/v1/forum_profiles',{method:'POST',body:JSON.stringify({user_id:state.session.user.id,username:name}),headers:{Prefer:'return=minimal'}});await getProfiles();accountView();showMessage('论坛 ID 已建立，欢迎加入！')}catch(e){showMessage('建立 ID 失败（可能重名或邮箱未验证）：'+e.message)}}
@@ -74,5 +74,14 @@ $('newTopic').onclick=()=>{if(requireAccount()){showMessage('');view('compose')}
 $('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
 $('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
 $('filters').addEventListener('click',e=>{const b=e.target.closest('button[data-category]');if(!b)return;state.category=b.dataset.category;for(const q of $('filters').querySelectorAll('button'))q.classList.toggle('active',q===b);renderTopics()});
-loadSession();refresh().catch(e=>{showMessage('论坛暂时无法连接：'+e.message);accountView()});
+function readAuthCallback(){
+ const params=new URLSearchParams(location.hash.slice(1));
+ if(params.has('error')){const reason=params.get('error_description')||params.get('error_code')||'验证失败';history.replaceState(null,'',location.pathname);return '邮箱验证链接出现问题：'+reason+'。请先用原邮箱和密码尝试登录；如果提示未验证，请在修正 Supabase 回跳地址后重新发送最新验证邮件。'}
+ if(params.get('access_token')&&params.get('refresh_token')){
+  saveSession({access_token:params.get('access_token'),refresh_token:params.get('refresh_token'),token_type:params.get('token_type')||'bearer',expires_in:Number(params.get('expires_in')||3600)});
+  history.replaceState(null,'',location.pathname);return '邮箱验证已返回论坛，正在读取登录身份。';
+ }
+ return '';
+}
+const callbackMessage=readAuthCallback();loadSession();refresh().then(()=>{if(callbackMessage)showMessage(callbackMessage)}).catch(e=>{showMessage('论坛暂时无法连接：'+e.message);accountView()});
 </script></body></html>
