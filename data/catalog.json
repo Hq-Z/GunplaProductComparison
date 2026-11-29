@@ -18,7 +18,13 @@
         "currency": "CNY",
         "amount": 195,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -26,7 +32,13 @@
         "currency": "CNY",
         "amount": 214,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "officialSource": "https://online.bandai-hobby.net/products/search?page=19&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
@@ -78,7 +90,34 @@
       }
     ],
     "imageReference": "IMG_8214.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=19&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-wing-proto",
@@ -99,7 +138,13 @@
         "currency": "CNY",
         "amount": 194.9,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -134,7 +179,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-jegan",
@@ -155,7 +227,13 @@
         "currency": "CNY",
         "amount": 176.99,
         "condition": "盒压",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -190,7 +268,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=24&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=24&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-mkii",
@@ -200,8 +305,8 @@
     "year": 2005,
     "score": 8.5,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4840,
+    "officialStatus": "官方商店标价（含税），库存未确认",
     "images": [],
     "prices": [
       {
@@ -211,7 +316,13 @@
         "currency": "CNY",
         "amount": 178,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -234,7 +345,57 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8211.jpeg"
+    "imageReference": "IMG_8211.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=18&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=18&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://manual.bandai-hobby.net/menus/detail/537",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=18&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_shop"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://manual.bandai-hobby.net/menus/detail/537",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "day"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=18&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 4840,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_shop",
+        "source": "https://online.bandai-hobby.net/products/search?page=18&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2005-10-21"
   },
   {
     "id": "mg-deathscythe",
@@ -255,7 +416,13 @@
         "currency": "CNY",
         "amount": 124,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -290,7 +457,34 @@
         "date": "2026-11-29",
         "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112645647000"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112645647000",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-deathscythe-hell",
@@ -311,7 +505,13 @@
         "currency": "CNY",
         "amount": 199,
         "condition": "盒损",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -319,7 +519,13 @@
         "currency": "CNY",
         "amount": 200,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -354,7 +560,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=16&shop_code%5B0%5D=S0004"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=16&shop_code%5B0%5D=S0004",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-epyon",
@@ -375,7 +608,13 @@
         "currency": "CNY",
         "amount": 153.9,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -383,7 +622,13 @@
         "currency": "CNY",
         "amount": 153,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -392,7 +637,13 @@
         "currency": "CNY",
         "amount": 164,
         "condition": "未注明",
-        "source": "IMG_8142.jpeg"
+        "source": "IMG_8142.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -427,7 +678,34 @@
     ],
     "officialSource": "https://online.bandai-hobby.net/products/search?page=21&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
     "imageReference": "IMG_8208.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=21&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-heavyarms",
@@ -448,7 +726,13 @@
         "currency": "CNY",
         "amount": 141.3,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -483,7 +767,34 @@
     ],
     "officialSource": "https://online.bandai-hobby.net/products/search?page=21&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
     "imageReference": "IMG_8207.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=21&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-miss-sazabi",
@@ -504,7 +815,13 @@
         "currency": "CNY",
         "amount": 88,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -527,7 +844,34 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8206.jpeg"
+    "imageReference": "IMG_8206.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-x-maoh",
@@ -548,7 +892,13 @@
         "currency": "CNY",
         "amount": 75,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -583,7 +933,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=75&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=75&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-lightning-buster",
@@ -604,7 +981,13 @@
         "currency": "CNY",
         "amount": 65,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -639,7 +1022,34 @@
         "date": "2026-11-29",
         "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102671714000"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102671714000",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-gelgoog-marine",
@@ -660,7 +1070,13 @@
         "currency": "CNY",
         "amount": 47,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -695,7 +1111,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=75&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=75&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-jiyan",
@@ -705,8 +1148,8 @@
     "year": 2018,
     "score": 7.5,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1980,
+    "officialStatus": "官方商店标价（含税），库存未确认",
     "images": [],
     "prices": [
       {
@@ -716,7 +1159,13 @@
         "currency": "CNY",
         "amount": 77,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -739,7 +1188,49 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8202.jpeg"
+    "imageReference": "IMG_8202.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=63&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=63&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=63&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_shop"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=63&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 1980,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_shop",
+        "source": "https://online.bandai-hobby.net/products/search?page=63&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "hg-gm-striker",
@@ -760,7 +1251,13 @@
         "currency": "CNY",
         "amount": 58,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -795,7 +1292,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-stein",
@@ -816,7 +1340,13 @@
         "currency": "CNY",
         "amount": 93,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -851,7 +1381,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-gm-command",
@@ -872,7 +1429,13 @@
         "currency": "CNY",
         "amount": 44.5,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -907,7 +1470,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=65&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=65&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-gm-sniper",
@@ -928,7 +1518,13 @@
         "currency": "CNY",
         "amount": 66.5,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -963,7 +1559,34 @@
       }
     ],
     "imageReference": "IMG_8198.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=93&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-f91",
@@ -984,7 +1607,13 @@
         "currency": "CNY",
         "amount": 62,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1027,7 +1656,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-leo",
@@ -1048,7 +1704,13 @@
         "currency": "CNY",
         "amount": 53,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1083,7 +1745,34 @@
       }
     ],
     "imageReference": "IMG_8196.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=62&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-zaku-f2",
@@ -1104,7 +1793,13 @@
         "currency": "CNY",
         "amount": 68.8,
         "condition": "未注明",
-        "source": "此前录入记录，截图及具体日期待复核"
+        "source": "此前录入记录，截图及具体日期待复核",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1147,7 +1842,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=16&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=16&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "rg-unicorn",
@@ -1167,7 +1889,13 @@
         "currency": "CNY",
         "amount": 156.75,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1196,7 +1924,34 @@
         "date": "2026-11-29",
         "source": "https://plamodel-archive.com/kits/rg-unicorn"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://plamodel-archive.com/kits/rg-unicorn",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "rg-zaku",
@@ -1216,7 +1971,13 @@
         "currency": "CNY",
         "amount": 108,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1232,7 +1993,34 @@
       "box": "assets/models/rg/rg-zaku/box.webp"
     },
     "interest": "历史价格比较",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "rg-tallgeese",
@@ -1252,7 +2040,13 @@
         "currency": "CNY",
         "amount": 139.9,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1281,7 +2075,34 @@
         "date": "2026-11-29",
         "source": "https://gunpla.blog/restock/"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://gunpla.blog/restock/",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "rg-tallgeese-3",
@@ -1301,7 +2122,13 @@
         "currency": "CNY",
         "amount": 190,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1317,7 +2144,34 @@
       "box": "assets/models/rg/rg-tallgeese-3/box.webp"
     },
     "interest": "历史价格比较",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-sf",
@@ -1337,7 +2191,13 @@
         "currency": "CNY",
         "amount": 160,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -1345,7 +2205,13 @@
         "currency": "CNY",
         "amount": 167,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1375,7 +2241,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-sf-burst",
@@ -1395,7 +2288,13 @@
         "currency": "CNY",
         "amount": 245,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1424,7 +2323,34 @@
     ],
     "officialStatus": "Bandai 官方商店标价（含税，非首发价）；2026-11-29 查阅，库存未确认",
     "officialSource": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-strike-iwsp",
@@ -1444,7 +2370,13 @@
         "currency": "CNY",
         "amount": 170,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -1452,7 +2384,13 @@
         "currency": "CNY",
         "amount": 160,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1482,7 +2420,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=22&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mgex-sf",
@@ -1502,7 +2467,13 @@
         "currency": "CNY",
         "amount": 820,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1538,7 +2509,34 @@
         "source": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
     ],
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-altron",
@@ -1558,7 +2556,13 @@
         "currency": "CNY",
         "amount": 370,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -1566,7 +2570,13 @@
         "currency": "CNY",
         "amount": 364.8,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1583,7 +2593,34 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8223.jpeg"
+    "imageReference": "IMG_8223.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-tallgeese-3",
@@ -1603,7 +2640,13 @@
         "currency": "CNY",
         "amount": 230,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1620,7 +2663,34 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8229.jpeg"
+    "imageReference": "IMG_8229.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-flugel",
@@ -1640,7 +2710,13 @@
         "currency": "CNY",
         "amount": 264,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -1648,7 +2724,13 @@
         "currency": "CNY",
         "amount": 265,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1665,7 +2747,34 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8230.jpeg"
+    "imageReference": "IMG_8230.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-roussette",
@@ -1674,7 +2783,7 @@
     "en": "Deathscythe Roussette",
     "year": 2020,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 4950,
     "images": [],
     "assessment": "飞行装备增加背部负载",
     "assessmentStatus": "初步结构印象，待核实",
@@ -1685,7 +2794,13 @@
         "currency": "CNY",
         "amount": 309,
         "condition": "未注明",
-        "source": "此前讨论的报价，原始截图待核实"
+        "source": "此前讨论的报价，原始截图待核实",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1705,7 +2820,63 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81B4X2jui-L._AC_SL1500_.jpg",
     "imageType": "external",
     "imageSource": "m.media-amazon.com",
-    "imageUpdatedAt": "2026-11-29T17:48:55.431Z"
+    "imageUpdatedAt": "2026-11-29T17:48:55.431Z",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_launch"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "imageUrl": {
+        "sourceUrl": "https://m.media-amazon.com/images/I/81B4X2jui-L._AC_SL1500_.jpg",
+        "retrievedAt": "2026-11-29T17:48:55.431Z",
+        "sourceType": "user_imported"
+      },
+      "releaseDate": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "month"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+    "officialStatus": "官方首发定价（含税），不代表现行再版价",
+    "officialPriceHistory": [
+      {
+        "amount": 4950,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_launch",
+        "source": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2020-04"
   },
   {
     "id": "mg-sazabi-ka",
@@ -1725,7 +2896,13 @@
         "currency": "CNY",
         "amount": 373,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -1754,7 +2931,34 @@
       }
     ],
     "imageReference": "IMG_8224.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=17&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-hinu-ka",
@@ -1774,7 +2978,13 @@
         "currency": "CNY",
         "amount": 271,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -1803,7 +3013,34 @@
       }
     ],
     "imageReference": "IMG_8228.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=5&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-fa-unicorn-ka",
@@ -1823,7 +3060,13 @@
         "currency": "CNY",
         "amount": 289,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -1852,7 +3095,34 @@
       }
     ],
     "imageReference": "IMG_8231.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=11&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-wingzero-ka",
@@ -1872,7 +3142,13 @@
         "currency": "CNY",
         "amount": 228,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -1901,7 +3177,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=10&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=10&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-wingzero-old",
@@ -1921,7 +3224,13 @@
         "currency": "CNY",
         "amount": 144.99,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -1929,7 +3238,13 @@
         "currency": "CNY",
         "amount": 191,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -1946,7 +3261,34 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Zero%20EW",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8226.jpeg"
+    "imageReference": "IMG_8226.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-heavyarms-custom",
@@ -1966,7 +3308,13 @@
         "currency": "CNY",
         "amount": 289,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -1974,7 +3322,13 @@
         "currency": "CNY",
         "amount": 260,
         "source": "此前对话记录",
-        "condition": "未注明"
+        "condition": "未注明",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2000,7 +3354,34 @@
         "tax": "included",
         "type": "此前对话记录，待复核"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-wing-ew",
@@ -2020,7 +3401,13 @@
         "currency": "CNY",
         "amount": 123.5,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2037,7 +3424,34 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20EW",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8220.jpeg"
+    "imageReference": "IMG_8220.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-tallgeese",
@@ -2057,7 +3471,13 @@
         "currency": "CNY",
         "amount": 160,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2086,7 +3506,34 @@
       }
     ],
     "imageReference": "IMG_8218.jpeg",
-    "officialTax": "included"
+    "officialTax": "included",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-buster",
@@ -2106,7 +3553,13 @@
         "currency": "CNY",
         "amount": 200,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2135,7 +3588,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-x",
@@ -2155,7 +3635,13 @@
         "currency": "CNY",
         "amount": 168,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2190,7 +3676,34 @@
         "source": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
     ],
-    "officialSource": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=9&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-dx",
@@ -2210,7 +3723,13 @@
         "currency": "CNY",
         "amount": 160,
         "condition": "未核实",
-        "source": "此前对话中助手整理的历史报价，原图待核对"
+        "source": "此前对话中助手整理的历史报价，原图待核对",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -2218,7 +3737,13 @@
         "currency": "CNY",
         "amount": 175,
         "source": "此前对话记录",
-        "condition": "未注明"
+        "condition": "未注明",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2253,7 +3778,34 @@
         "source": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
     ],
-    "officialSource": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-griepe-new",
@@ -2273,7 +3825,13 @@
         "currency": "CNY",
         "amount": 138,
         "condition": "未核实",
-        "source": "IMG_8234.jpeg"
+        "source": "IMG_8234.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -2281,7 +3839,13 @@
         "currency": "CNY",
         "amount": 163,
         "condition": "未核实",
-        "source": "IMG_8232.jpeg"
+        "source": "IMG_8232.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2299,7 +3863,34 @@
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Virsago%20(edition%20unconfirmed)",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "identityNote": "保留原始ID以兼容图片路径；此前误标为Griepe",
-    "imageReference": "IMG_8232.jpeg"
+    "imageReference": "IMG_8232.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-griepe-old",
@@ -2319,7 +3910,13 @@
         "currency": "CNY",
         "amount": 100.9,
         "condition": "未核实",
-        "source": "IMG_8233.jpeg"
+        "source": "IMG_8233.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2337,17 +3934,44 @@
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Virsago%20(old%20box)",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "identityNote": "保留原始ID以兼容图片路径；此前误标为Griepe",
-    "imageReference": "IMG_8233.jpeg"
+    "imageReference": "IMG_8233.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-barbatos-lupus",
     "grade": "MG",
     "name": "巴巴托斯天狼座",
     "en": "Barbatos Lupus",
-    "year": null,
+    "year": 2025,
     "score": null,
     "officialJPY": 7150,
-    "officialStatus": "此前对话记录的日本含税定价，原始来源待复核",
+    "officialStatus": "官方首发定价（含税），不代表现行再版价",
     "images": [],
     "prices": [
       {
@@ -2356,7 +3980,13 @@
         "amount": 225,
         "platform": "平台未注明",
         "condition": "未注明",
-        "source": "用户提供的平台报价"
+        "source": "用户提供的平台报价",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": "2026-11-29",
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2380,22 +4010,74 @@
         "currency": "JPY",
         "tax": "included",
         "type": "此前对话记录，待复核"
+      },
+      {
+        "amount": 7150,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_launch",
+        "source": "https://www.gundam-base.net/staffblog/74432.html",
+        "retrievedAt": "2026-11-29"
       }
     ],
     "imageUrl": "https://m.media-amazon.com/images/I/718DI3d0yoL._AC_SL1080_.jpg",
     "imageType": "external",
     "imageSource": "m.media-amazon.com",
-    "imageUpdatedAt": "2026-11-29T18:11:52.961Z"
+    "imageUpdatedAt": "2026-11-29T18:11:52.961Z",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.gundam-base.net/staffblog/74432.html",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.gundam-base.net/staffblog/74432.html",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://manual.bandai-hobby.net/menus/detail/3994",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.gundam-base.net/staffblog/74432.html",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_launch"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "imageUrl": {
+        "sourceUrl": "https://m.media-amazon.com/images/I/718DI3d0yoL._AC_SL1080_.jpg",
+        "retrievedAt": "2026-11-29T18:11:52.961Z",
+        "sourceType": "user_imported"
+      },
+      "releaseDate": {
+        "sourceUrl": "https://manual.bandai-hobby.net/menus/detail/3994",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "day"
+      }
+    },
+    "officialSource": "https://www.gundam-base.net/staffblog/74432.html",
+    "releaseDate": "2025-11-22"
   },
   {
     "id": "mg-virtue",
     "grade": "MG",
     "name": "德天使",
     "en": "Gundam Virtue",
-    "year": null,
+    "year": 2021,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 8800,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2411,7 +4093,57 @@
       "box": "assets/models/mg/mg-virtue/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Virtue",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "day"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+    "officialPriceHistory": [
+      {
+        "amount": 8800,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2021-11-27"
   },
   {
     "id": "fm-aerial",
@@ -2437,7 +4169,34 @@
       "box": "assets/models/fm/fm-aerial/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20FM%20Gundam%20Aerial",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "fm-lupus-rex",
@@ -2463,7 +4222,34 @@
       "box": "assets/models/fm/fm-lupus-rex/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20FM%20Barbatos%20Lupus%20Rex",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-turn-a",
@@ -2501,7 +4287,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-qant-full-saber",
@@ -2547,7 +4360,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-exia",
@@ -2585,7 +4425,34 @@
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
-    ]
+    ],
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=27&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": null,
+        "status": "legacy_not_reverified"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-xi",
@@ -2605,7 +4472,13 @@
         "currency": "CNY",
         "amount": 239,
         "condition": "未注明",
-        "source": "IMG_8186.jpeg"
+        "source": "IMG_8186.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2622,7 +4495,34 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Xi%20Gundam",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8186.jpeg"
+    "imageReference": "IMG_8186.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-penelope",
@@ -2648,17 +4548,44 @@
       "box": "assets/models/hg/hg-penelope/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Penelope",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-calibarn",
     "grade": "HG",
     "name": "异灵",
     "en": "Gundam Calibarn",
-    "year": null,
+    "year": 2023,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 2200,
+    "officialStatus": "官方首发定价（含税），不代表现行再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2674,17 +4601,67 @@
       "box": "assets/models/hg/hg-calibarn/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Calibarn",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/118/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/118/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/118/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/118/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_launch"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/118/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "month"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://gundam-official.com/witch-from-mercury/product/118/",
+    "officialPriceHistory": [
+      {
+        "amount": 2200,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_launch",
+        "source": "https://gundam-official.com/witch-from-mercury/product/118/",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2023-07"
   },
   {
     "id": "hg-aerial-rebuild",
     "grade": "HG",
     "name": "风灵改修型",
     "en": "Aerial Rebuild",
-    "year": null,
+    "year": 2023,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1870,
+    "officialStatus": "官方首发定价（含税），不代表现行再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2700,7 +4677,57 @@
       "box": "assets/models/hg/hg-aerial-rebuild/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Aerial%20Rebuild",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/93/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/93/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/93/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/93/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_launch"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/93/",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "month"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://gundam-official.com/witch-from-mercury/product/93/",
+    "officialPriceHistory": [
+      {
+        "amount": 1870,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_launch",
+        "source": "https://gundam-official.com/witch-from-mercury/product/93/",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2023-03"
   },
   {
     "id": "hg-atlas",
@@ -2709,8 +4736,8 @@
     "en": "Atlas Gundam",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 2750,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2726,7 +4753,49 @@
       "box": "assets/models/hg/hg-atlas/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Atlas%20Gundam",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660156345000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660156345000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660156345000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660156345000",
+    "officialPriceHistory": [
+      {
+        "amount": 2750,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660156345000",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "hg-gself-perfect",
@@ -2752,7 +4821,34 @@
       "box": "assets/models/hg/hg-gself-perfect/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20G-Self%20Perfect%20Pack",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-gquuuuuux",
@@ -2761,8 +4857,8 @@
     "en": "GQuuuuuuX",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 2200,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2778,7 +4874,49 @@
       "box": "assets/models/hg/hg-gquuuuuux/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GQuuuuuuX",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102683175000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102683175000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102683175000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102683175000",
+    "officialPriceHistory": [
+      {
+        "amount": 2200,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102683175000",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "hg-gusion-rebake-full-city",
@@ -2804,7 +4942,34 @@
       "box": "assets/models/hg/hg-gusion-rebake-full-city/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gusion%20Rebake%20Full%20City",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "hg-griepe-2025",
@@ -2814,8 +4979,8 @@
     "year": 2025,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4510,
+    "officialStatus": "官方首发定价（含税），不代表现行再版价",
     "images": [],
     "prices": [
       {
@@ -2825,7 +4990,13 @@
         "currency": "CNY",
         "amount": 300,
         "condition": "未注明",
-        "source": "IMG_8133.jpeg"
+        "source": "IMG_8133.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       },
       {
         "date": null,
@@ -2834,7 +5005,13 @@
         "currency": "CNY",
         "amount": 301,
         "condition": "未注明",
-        "source": "IMG_8140.jpeg"
+        "source": "IMG_8140.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2851,7 +5028,57 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Griepe",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8133.jpeg"
+    "imageReference": "IMG_8133.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_launch"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "month"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+    "officialPriceHistory": [
+      {
+        "amount": 4510,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_launch",
+        "source": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2025-12"
   },
   {
     "id": "hg-griepe-1997",
@@ -2861,8 +5088,8 @@
     "year": 1997,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1100,
+    "officialStatus": "2024年官方再版定价（含税）",
     "images": [],
     "prices": [
       {
@@ -2872,7 +5099,13 @@
         "currency": "CNY",
         "amount": 191,
         "condition": "未注明",
-        "source": "IMG_8134.jpeg"
+        "source": "IMG_8134.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2889,7 +5122,49 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Griepe%20(1997)",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8134.jpeg"
+    "imageReference": "IMG_8134.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_14304",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_14304",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_14304",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_reissue_2024"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://gundam-official.com/news/i/news/gunpla/01_14304",
+    "officialPriceHistory": [
+      {
+        "amount": 1100,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_reissue_2024",
+        "source": "https://gundam-official.com/news/i/news/gunpla/01_14304",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "hg-hydra",
@@ -2910,7 +5185,13 @@
         "currency": "CNY",
         "amount": 310.4,
         "condition": "预售",
-        "source": "IMG_8139.png"
+        "source": "IMG_8139.png",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2927,7 +5208,34 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Hydra",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8139.png"
+    "imageReference": "IMG_8139.png",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "mg-dynames",
@@ -2937,8 +5245,8 @@
     "year": 2019,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4950,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -2948,7 +5256,13 @@
         "currency": "CNY",
         "amount": 329,
         "condition": "未注明",
-        "source": "IMG_8170.jpeg"
+        "source": "IMG_8170.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -2965,7 +5279,57 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Dynames",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8170.jpeg"
+    "imageReference": "IMG_8170.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "day"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+    "officialPriceHistory": [
+      {
+        "amount": 4950,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2019-03-22"
   },
   {
     "id": "hg-marchosias",
@@ -2975,8 +5339,8 @@
     "year": 2020,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 2420,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -2986,7 +5350,13 @@
         "currency": "CNY",
         "amount": 268,
         "condition": "未注明",
-        "source": "IMG_8185.jpeg"
+        "source": "IMG_8185.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -3003,7 +5373,49 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Marchosias",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8185.jpeg"
+    "imageReference": "IMG_8185.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567505000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567505000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567505000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567505000",
+    "officialPriceHistory": [
+      {
+        "amount": 2420,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567505000",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "hg-aile-strike",
@@ -3013,8 +5425,8 @@
     "year": 2014,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1650,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -3024,7 +5436,13 @@
         "currency": "CNY",
         "amount": 66.4,
         "condition": "未注明",
-        "source": "IMG_8191.jpeg"
+        "source": "IMG_8191.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -3041,7 +5459,57 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Aile%20Strike%20Gundam%20HGCE%20171",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8191.jpeg"
+    "imageReference": "IMG_8191.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "day"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+    "officialPriceHistory": [
+      {
+        "amount": 1650,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2014-02-08"
   },
   {
     "id": "hg-dagger-l",
@@ -3051,8 +5519,8 @@
     "year": 2021,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1320,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -3062,7 +5530,13 @@
         "currency": "CNY",
         "amount": 83,
         "condition": "未注明",
-        "source": "IMG_8192.jpeg"
+        "source": "IMG_8192.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -3079,7 +5553,49 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Dagger%20L",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8192.jpeg"
+    "imageReference": "IMG_8192.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102615466000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102615466000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102615466000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102615466000",
+    "officialPriceHistory": [
+      {
+        "amount": 1320,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102615466000",
+        "retrievedAt": "2026-11-29"
+      }
+    ]
   },
   {
     "id": "hg-strike-noir",
@@ -3100,7 +5616,13 @@
         "currency": "CNY",
         "amount": 58,
         "condition": "未注明",
-        "source": "IMG_8193.jpeg"
+        "source": "IMG_8193.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -3117,7 +5639,34 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Strike%20Noir%20Gundam",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8193.jpeg"
+    "imageReference": "IMG_8193.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "legacy_not_reverified"
+      },
+      "name": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "grade": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "year": {
+        "sourceType": "legacy_catalog",
+        "retrievedAt": null
+      },
+      "officialJPY": {
+        "sourceUrl": null,
+        "retrievedAt": null,
+        "status": "missing"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      }
+    }
   },
   {
     "id": "rg-epyon",
@@ -3127,8 +5676,8 @@
     "year": 2023,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4620,
+    "officialStatus": "官方产品页标价（含税），不保证为最新再版价",
     "images": [],
     "prices": [
       {
@@ -3138,7 +5687,13 @@
         "currency": "CNY",
         "amount": 212,
         "condition": "未注明",
-        "source": "IMG_8143.jpeg"
+        "source": "IMG_8143.jpeg",
+        "provenance": {
+          "sourceType": "user_or_legacy_record",
+          "sourceUrl": null,
+          "observedAt": null,
+          "retrievedAt": null
+        }
       }
     ],
     "assessment": "待核实",
@@ -3155,6 +5710,56 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Gundam%20Epyon",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8143.jpeg"
+    "imageReference": "IMG_8143.jpeg",
+    "provenance": {
+      "audit": {
+        "reviewedAt": "2026-11-29",
+        "status": "price_verified_official"
+      },
+      "name": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "grade": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "year": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_page"
+      },
+      "score": {
+        "sourceType": "subjective_assessment",
+        "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "precision": "day"
+      }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+    "officialPriceHistory": [
+      {
+        "amount": 4620,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2023-09-30"
   }
 ]
