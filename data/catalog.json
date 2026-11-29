@@ -88,8 +88,8 @@
     "year": 2013,
     "score": 8.2,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 5280,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -122,7 +122,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8213.jpeg"
+    "imageReference": "IMG_8213.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 5280,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "mg-jegan",
@@ -220,8 +232,8 @@
     "year": 2010,
     "score": 7.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4620,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -254,7 +266,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8210.jpeg"
+    "imageReference": "IMG_8210.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112645647000",
+    "officialPriceHistory": [
+      {
+        "amount": 4620,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112645647000"
+      }
+    ]
   },
   {
     "id": "mg-deathscythe-hell",
@@ -264,8 +288,8 @@
     "year": 2011,
     "score": 7.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 5390,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -306,7 +330,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8209.jpeg"
+    "imageReference": "IMG_8209.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=16&shop_code%5B0%5D=S0004",
+    "officialPriceHistory": [
+      {
+        "amount": 5390,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=16&shop_code%5B0%5D=S0004"
+      }
+    ]
   },
   {
     "id": "mg-epyon",
@@ -489,8 +525,8 @@
     "year": 2013,
     "score": 7,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1980,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -523,7 +559,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8205.jpeg"
+    "imageReference": "IMG_8205.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=75&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 1980,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=75&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "hg-lightning-buster",
@@ -533,8 +581,8 @@
     "year": 2024,
     "score": 8.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 2860,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -567,7 +615,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8204.jpeg"
+    "imageReference": "IMG_8204.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102671714000",
+    "officialPriceHistory": [
+      {
+        "amount": 2860,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102671714000"
+      }
+    ]
   },
   {
     "id": "hg-gelgoog-marine",
@@ -577,8 +637,8 @@
     "year": 2000,
     "score": 5.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1320,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -611,7 +671,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8203.jpeg"
+    "imageReference": "IMG_8203.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=75&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 1320,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=75&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "hg-jiyan",
@@ -853,8 +925,8 @@
     "year": 2013,
     "score": 7.3,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1320,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -887,7 +959,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8197.jpeg"
+    "imageReference": "IMG_8197.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851420000",
+    "officialPriceHistory": [
+      {
+        "amount": 1320,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851420000"
+      }
+    ]
   },
   {
     "id": "hg-leo",
@@ -953,8 +1037,8 @@
     "year": 2010,
     "score": 7.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1650,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -987,7 +1071,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8195.jpeg"
+    "imageReference": "IMG_8195.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
+    "officialPriceHistory": [
+      {
+        "amount": 1650,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000"
+      }
+    ]
   },
   {
     "id": "rg-unicorn",
@@ -996,7 +1092,7 @@
     "en": "Unicorn Gundam",
     "year": 2017,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 4510,
     "images": [],
     "assessment": "变形骨架；肩臂预组装关节需谨慎活动",
     "assessmentStatus": "初步结构印象，待核实",
@@ -1023,7 +1119,20 @@
       "box": "assets/models/rg/rg-unicorn/box.webp"
     },
     "interest": "历史价格比较",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "officialTax": "included",
+    "officialSource": "https://plamodel-archive.com/kits/rg-unicorn",
+    "officialStatus": "第三方记录的日本定价，官方原页待复核",
+    "officialPriceHistory": [
+      {
+        "amount": 4510,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "secondary",
+        "date": "2026-11-29",
+        "source": "https://plamodel-archive.com/kits/rg-unicorn"
+      }
+    ]
   },
   {
     "id": "rg-zaku",
@@ -1068,7 +1177,7 @@
     "en": "Tallgeese EW",
     "year": 2018,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 3080,
     "images": [],
     "assessment": "背部推进器展开；混合式骨架",
     "assessmentStatus": "初步结构印象，待核实",
@@ -1095,7 +1204,20 @@
       "box": "assets/models/rg/rg-tallgeese/box.webp"
     },
     "interest": "历史价格比较",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "officialTax": "included",
+    "officialSource": "https://gunpla.blog/restock/",
+    "officialStatus": "第三方记录的日本定价，官方原页待复核",
+    "officialPriceHistory": [
+      {
+        "amount": 3080,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "secondary",
+        "date": "2026-11-29",
+        "source": "https://gunpla.blog/restock/"
+      }
+    ]
   },
   {
     "id": "rg-tallgeese-3",
@@ -1646,8 +1768,8 @@
     "year": 2020,
     "yearStatus": "初步资料，待核实",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 6050,
+    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
     "images": [],
     "prices": [
       {
@@ -1673,7 +1795,19 @@
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Zero%20EW%20Ver.Ka",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8227.jpeg"
+    "imageReference": "IMG_8227.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=10&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 6050,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=10&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "mg-wingzero-old",
@@ -2227,8 +2361,8 @@
     "en": "00 Qan[T] Full Saber",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 5500,
+    "officialStatus": "万代历史产品目录未税价，现价待核实",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2244,7 +2378,19 @@
       "box": "assets/models/mg/mg-qant-full-saber/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%2000%20Qan%5BT%5D%20Full%20Saber",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "officialTax": "excluded",
+    "officialSource": "https://satellite.bandai-hobby.net/characters/gundam_mg.php",
+    "officialPriceHistory": [
+      {
+        "amount": 5500,
+        "currency": "JPY",
+        "tax": "excluded",
+        "type": "official",
+        "date": "2026-11-29",
+        "source": "https://satellite.bandai-hobby.net/characters/gundam_mg.php"
+      }
+    ]
   },
   {
     "id": "mg-exia",
