@@ -19,6 +19,14 @@
         "amount": 195,
         "condition": "未注明",
         "source": "此前录入记录，截图及具体日期待复核"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 214,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
       }
     ],
     "officialSource": "https://bandai-hobby.net/site/schedule_images/2021_apr.pdf",
@@ -40,7 +48,18 @@
         "label": "Gundam Planet 实物图",
         "url": "https://www.gundamplanet.com/products/mg-zgmf-x10a-freedom-gundam-ver-2-0"
       }
-    ]
+    ],
+    "assetFolder": "assets/models/mg/mg-freedom-2/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-freedom-2/thumbnail.webp",
+      "preview": "assets/models/mg/mg-freedom-2/preview.webp",
+      "front": "assets/models/mg/mg-freedom-2/front.webp",
+      "rear": "assets/models/mg/mg-freedom-2/rear.webp",
+      "frame": "assets/models/mg/mg-freedom-2/frame.webp",
+      "box": "assets/models/mg/mg-freedom-2/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-wing-proto",
@@ -72,7 +91,18 @@
       "handling": "Transformation compromises handling versus fixed-mode kits"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Wing%20Gundam%20Proto%20Zero%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Proto%20Zero%20EW%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Proto%20Zero%20EW%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-wing-proto/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-wing-proto/thumbnail.webp",
+      "preview": "assets/models/mg/mg-wing-proto/preview.webp",
+      "front": "assets/models/mg/mg-wing-proto/front.webp",
+      "rear": "assets/models/mg/mg-wing-proto/rear.webp",
+      "frame": "assets/models/mg/mg-wing-proto/frame.webp",
+      "box": "assets/models/mg/mg-wing-proto/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-jegan",
@@ -104,7 +134,18 @@
       "handling": "Compact backpack and modest weapon load favor standing poses"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Jegan",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Jegan%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Jegan%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-jegan/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-jegan/thumbnail.webp",
+      "preview": "assets/models/mg/mg-jegan/preview.webp",
+      "front": "assets/models/mg/mg-jegan/front.webp",
+      "rear": "assets/models/mg/mg-jegan/rear.webp",
+      "frame": "assets/models/mg/mg-jegan/frame.webp",
+      "box": "assets/models/mg/mg-jegan/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-mkii",
@@ -136,7 +177,18 @@
       "handling": "Check older joint fit and fabric-covered cable assembly"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20Mk-II%20AEUG",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Mk-II%20AEUG%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Mk-II%20AEUG%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-mkii/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-mkii/thumbnail.webp",
+      "preview": "assets/models/mg/mg-mkii/preview.webp",
+      "front": "assets/models/mg/mg-mkii/front.webp",
+      "rear": "assets/models/mg/mg-mkii/rear.webp",
+      "frame": "assets/models/mg/mg-mkii/frame.webp",
+      "box": "assets/models/mg/mg-mkii/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-deathscythe",
@@ -168,7 +220,18 @@
       "handling": "Long scythe adds wrist leverage"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20EW%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20EW%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-deathscythe/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-deathscythe/thumbnail.webp",
+      "preview": "assets/models/mg/mg-deathscythe/preview.webp",
+      "front": "assets/models/mg/mg-deathscythe/front.webp",
+      "rear": "assets/models/mg/mg-deathscythe/rear.webp",
+      "frame": "assets/models/mg/mg-deathscythe/frame.webp",
+      "box": "assets/models/mg/mg-deathscythe/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-deathscythe-hell",
@@ -190,6 +253,14 @@
         "amount": 199,
         "condition": "盒损",
         "source": "此前录入记录，截图及具体日期待复核"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 200,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -200,7 +271,18 @@
       "handling": "Large cloak limits shoulder clearance and balance"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20Hell%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Hell%20EW%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Hell%20EW%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-deathscythe-hell/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-deathscythe-hell/thumbnail.webp",
+      "preview": "assets/models/mg/mg-deathscythe-hell/preview.webp",
+      "front": "assets/models/mg/mg-deathscythe-hell/front.webp",
+      "rear": "assets/models/mg/mg-deathscythe-hell/rear.webp",
+      "frame": "assets/models/mg/mg-deathscythe-hell/frame.webp",
+      "box": "assets/models/mg/mg-deathscythe-hell/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-epyon",
@@ -222,6 +304,14 @@
         "amount": 153.9,
         "condition": "未注明",
         "source": "此前录入记录，截图及具体日期待复核"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 153,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -232,7 +322,18 @@
       "handling": "Large wings and sword benefit from support"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Epyon%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Epyon%20EW%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Epyon%20EW%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-epyon/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-epyon/thumbnail.webp",
+      "preview": "assets/models/mg/mg-epyon/preview.webp",
+      "front": "assets/models/mg/mg-epyon/front.webp",
+      "rear": "assets/models/mg/mg-epyon/rear.webp",
+      "frame": "assets/models/mg/mg-epyon/frame.webp",
+      "box": "assets/models/mg/mg-epyon/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-heavyarms",
@@ -264,7 +365,18 @@
       "handling": "Front armor and weapons can limit extreme posing"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Heavyarms%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Heavyarms%20EW%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Heavyarms%20EW%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-heavyarms/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-heavyarms/thumbnail.webp",
+      "preview": "assets/models/mg/mg-heavyarms/preview.webp",
+      "front": "assets/models/mg/mg-heavyarms/front.webp",
+      "rear": "assets/models/mg/mg-heavyarms/rear.webp",
+      "frame": "assets/models/mg/mg-heavyarms/frame.webp",
+      "box": "assets/models/mg/mg-heavyarms/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-miss-sazabi",
@@ -296,7 +408,18 @@
       "handling": "Check ankle balance and armor interference"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Miss%20Sazabi",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Miss%20Sazabi%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Miss%20Sazabi%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-miss-sazabi/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-miss-sazabi/thumbnail.webp",
+      "preview": "assets/models/hg/hg-miss-sazabi/preview.webp",
+      "front": "assets/models/hg/hg-miss-sazabi/front.webp",
+      "rear": "assets/models/hg/hg-miss-sazabi/rear.webp",
+      "frame": "assets/models/hg/hg-miss-sazabi/frame.webp",
+      "box": "assets/models/hg/hg-miss-sazabi/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-x-maoh",
@@ -328,7 +451,18 @@
       "handling": "Extended cannon adds leverage"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20X%20Maoh",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20X%20Maoh%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20X%20Maoh%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-x-maoh/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-x-maoh/thumbnail.webp",
+      "preview": "assets/models/hg/hg-x-maoh/preview.webp",
+      "front": "assets/models/hg/hg-x-maoh/front.webp",
+      "rear": "assets/models/hg/hg-x-maoh/rear.webp",
+      "frame": "assets/models/hg/hg-x-maoh/frame.webp",
+      "box": "assets/models/hg/hg-x-maoh/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-lightning-buster",
@@ -360,7 +494,18 @@
       "handling": "Check shoulder clearance when positioning cannons"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Lightning%20Buster",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Lightning%20Buster%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Lightning%20Buster%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-lightning-buster/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-lightning-buster/thumbnail.webp",
+      "preview": "assets/models/hg/hg-lightning-buster/preview.webp",
+      "front": "assets/models/hg/hg-lightning-buster/front.webp",
+      "rear": "assets/models/hg/hg-lightning-buster/rear.webp",
+      "frame": "assets/models/hg/hg-lightning-buster/frame.webp",
+      "box": "assets/models/hg/hg-lightning-buster/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-gelgoog-marine",
@@ -392,7 +537,18 @@
       "handling": "Expect simpler joint range than modern HG"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gelgoog%20Marine",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gelgoog%20Marine%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gelgoog%20Marine%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-gelgoog-marine/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gelgoog-marine/thumbnail.webp",
+      "preview": "assets/models/hg/hg-gelgoog-marine/preview.webp",
+      "front": "assets/models/hg/hg-gelgoog-marine/front.webp",
+      "rear": "assets/models/hg/hg-gelgoog-marine/rear.webp",
+      "frame": "assets/models/hg/hg-gelgoog-marine/frame.webp",
+      "box": "assets/models/hg/hg-gelgoog-marine/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-jiyan",
@@ -424,7 +580,18 @@
       "handling": "Large shoulder and arm parts may interfere"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Jiyan%20Altron",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Jiyan%20Altron%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Jiyan%20Altron%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-jiyan/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-jiyan/thumbnail.webp",
+      "preview": "assets/models/hg/hg-jiyan/preview.webp",
+      "front": "assets/models/hg/hg-jiyan/front.webp",
+      "rear": "assets/models/hg/hg-jiyan/rear.webp",
+      "frame": "assets/models/hg/hg-jiyan/frame.webp",
+      "box": "assets/models/hg/hg-jiyan/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-gm-striker",
@@ -456,7 +623,18 @@
       "handling": "Long spear may require two-handed support"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Striker",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Striker%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Striker%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-gm-striker/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gm-striker/thumbnail.webp",
+      "preview": "assets/models/hg/hg-gm-striker/preview.webp",
+      "front": "assets/models/hg/hg-gm-striker/front.webp",
+      "rear": "assets/models/hg/hg-gm-striker/rear.webp",
+      "frame": "assets/models/hg/hg-gm-striker/frame.webp",
+      "box": "assets/models/hg/hg-gm-striker/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-stein",
@@ -488,7 +666,18 @@
       "handling": "Check wrist support and hip clearance"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Sinanju%20Stein%20Narrative",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Sinanju%20Stein%20Narrative%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Sinanju%20Stein%20Narrative%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-stein/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-stein/thumbnail.webp",
+      "preview": "assets/models/hg/hg-stein/preview.webp",
+      "front": "assets/models/hg/hg-stein/front.webp",
+      "rear": "assets/models/hg/hg-stein/rear.webp",
+      "frame": "assets/models/hg/hg-stein/frame.webp",
+      "box": "assets/models/hg/hg-stein/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-gm-command",
@@ -520,7 +709,18 @@
       "handling": "Simple articulation; modest equipment load"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Command",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Command%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Command%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-gm-command/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gm-command/thumbnail.webp",
+      "preview": "assets/models/hg/hg-gm-command/preview.webp",
+      "front": "assets/models/hg/hg-gm-command/front.webp",
+      "rear": "assets/models/hg/hg-gm-command/rear.webp",
+      "frame": "assets/models/hg/hg-gm-command/frame.webp",
+      "box": "assets/models/hg/hg-gm-command/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-gm-sniper",
@@ -552,7 +752,18 @@
       "handling": "Check shoulder and wrist alignment for two-handed grip"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Sniper%20II",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Sniper%20II%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Sniper%20II%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-gm-sniper/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gm-sniper/thumbnail.webp",
+      "preview": "assets/models/hg/hg-gm-sniper/preview.webp",
+      "front": "assets/models/hg/hg-gm-sniper/front.webp",
+      "rear": "assets/models/hg/hg-gm-sniper/rear.webp",
+      "frame": "assets/models/hg/hg-gm-sniper/frame.webp",
+      "box": "assets/models/hg/hg-gm-sniper/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-f91",
@@ -584,7 +795,18 @@
       "handling": "Small parts require careful handling"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20F91",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20F91%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20F91%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-f91/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-f91/thumbnail.webp",
+      "preview": "assets/models/hg/hg-f91/preview.webp",
+      "front": "assets/models/hg/hg-f91/front.webp",
+      "rear": "assets/models/hg/hg-f91/rear.webp",
+      "frame": "assets/models/hg/hg-f91/frame.webp",
+      "box": "assets/models/hg/hg-f91/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-leo",
@@ -616,7 +838,18 @@
       "handling": "Light equipment favors easy posing"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Leo",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Leo%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Leo%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-leo/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-leo/thumbnail.webp",
+      "preview": "assets/models/hg/hg-leo/preview.webp",
+      "front": "assets/models/hg/hg-leo/front.webp",
+      "rear": "assets/models/hg/hg-leo/rear.webp",
+      "frame": "assets/models/hg/hg-leo/frame.webp",
+      "box": "assets/models/hg/hg-leo/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "hg-zaku-f2",
@@ -648,7 +881,18 @@
       "handling": "Skirt armor may restrict extreme hip motion"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Zaku%20II%20F2",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Zaku%20II%20F2%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Zaku%20II%20F2%20model%20kit",
+    "assetFolder": "assets/models/hg/hg-zaku-f2/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-zaku-f2/thumbnail.webp",
+      "preview": "assets/models/hg/hg-zaku-f2/preview.webp",
+      "front": "assets/models/hg/hg-zaku-f2/front.webp",
+      "rear": "assets/models/hg/hg-zaku-f2/rear.webp",
+      "frame": "assets/models/hg/hg-zaku-f2/frame.webp",
+      "box": "assets/models/hg/hg-zaku-f2/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "rg-unicorn",
@@ -673,7 +917,18 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Unicorn%20Gundam",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Unicorn%20Gundam%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Unicorn%20Gundam%20model%20kit",
+    "assetFolder": "assets/models/rg/rg-unicorn/",
+    "imageSlots": {
+      "thumbnail": "assets/models/rg/rg-unicorn/thumbnail.webp",
+      "preview": "assets/models/rg/rg-unicorn/preview.webp",
+      "front": "assets/models/rg/rg-unicorn/front.webp",
+      "rear": "assets/models/rg/rg-unicorn/rear.webp",
+      "frame": "assets/models/rg/rg-unicorn/frame.webp",
+      "box": "assets/models/rg/rg-unicorn/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "rg-zaku",
@@ -698,7 +953,18 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Zaku%20II",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Zaku%20II%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Zaku%20II%20model%20kit",
+    "assetFolder": "assets/models/rg/rg-zaku/",
+    "imageSlots": {
+      "thumbnail": "assets/models/rg/rg-zaku/thumbnail.webp",
+      "preview": "assets/models/rg/rg-zaku/preview.webp",
+      "front": "assets/models/rg/rg-zaku/front.webp",
+      "rear": "assets/models/rg/rg-zaku/rear.webp",
+      "frame": "assets/models/rg/rg-zaku/frame.webp",
+      "box": "assets/models/rg/rg-zaku/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "rg-tallgeese",
@@ -723,7 +989,18 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20EW%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20EW%20model%20kit",
+    "assetFolder": "assets/models/rg/rg-tallgeese/",
+    "imageSlots": {
+      "thumbnail": "assets/models/rg/rg-tallgeese/thumbnail.webp",
+      "preview": "assets/models/rg/rg-tallgeese/preview.webp",
+      "front": "assets/models/rg/rg-tallgeese/front.webp",
+      "rear": "assets/models/rg/rg-tallgeese/rear.webp",
+      "frame": "assets/models/rg/rg-tallgeese/frame.webp",
+      "box": "assets/models/rg/rg-tallgeese/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "rg-tallgeese-3",
@@ -748,7 +1025,18 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20III",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20III%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20III%20model%20kit",
+    "assetFolder": "assets/models/rg/rg-tallgeese-3/",
+    "imageSlots": {
+      "thumbnail": "assets/models/rg/rg-tallgeese-3/thumbnail.webp",
+      "preview": "assets/models/rg/rg-tallgeese-3/preview.webp",
+      "front": "assets/models/rg/rg-tallgeese-3/front.webp",
+      "rear": "assets/models/rg/rg-tallgeese-3/rear.webp",
+      "frame": "assets/models/rg/rg-tallgeese-3/frame.webp",
+      "box": "assets/models/rg/rg-tallgeese-3/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-sf",
@@ -769,11 +1057,30 @@
         "amount": 160,
         "condition": "未注明",
         "source": "此前讨论的报价，原始截图待核实"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 167,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-sf/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-sf/thumbnail.webp",
+      "preview": "assets/models/mg/mg-sf/preview.webp",
+      "front": "assets/models/mg/mg-sf/front.webp",
+      "rear": "assets/models/mg/mg-sf/rear.webp",
+      "frame": "assets/models/mg/mg-sf/frame.webp",
+      "box": "assets/models/mg/mg-sf/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-sf-burst",
@@ -798,7 +1105,18 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom%20Full%20Burst",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20Full%20Burst%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20Full%20Burst%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-sf-burst/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-sf-burst/thumbnail.webp",
+      "preview": "assets/models/mg/mg-sf-burst/preview.webp",
+      "front": "assets/models/mg/mg-sf-burst/front.webp",
+      "rear": "assets/models/mg/mg-sf-burst/rear.webp",
+      "frame": "assets/models/mg/mg-sf-burst/frame.webp",
+      "box": "assets/models/mg/mg-sf-burst/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-strike-iwsp",
@@ -819,11 +1137,30 @@
         "amount": 170,
         "condition": "未注明",
         "source": "此前讨论的报价，原始截图待核实"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 160,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20IWSP",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20IWSP%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20IWSP%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-strike-iwsp/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-strike-iwsp/thumbnail.webp",
+      "preview": "assets/models/mg/mg-strike-iwsp/preview.webp",
+      "front": "assets/models/mg/mg-strike-iwsp/front.webp",
+      "rear": "assets/models/mg/mg-strike-iwsp/rear.webp",
+      "frame": "assets/models/mg/mg-strike-iwsp/frame.webp",
+      "box": "assets/models/mg/mg-strike-iwsp/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mgex-sf",
@@ -850,7 +1187,18 @@
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom%20MGEX",
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MGEX%20Strike%20Freedom%20MGEX%20model%20kit",
     "officialStatus": "Bandai historical listed price, tax excluded",
-    "officialSource": "https://satellite.bandai-hobby.net/characters/gundam_mgex.php"
+    "officialSource": "https://satellite.bandai-hobby.net/characters/gundam_mgex.php",
+    "assetFolder": "assets/models/mgex/mgex-sf/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mgex/mgex-sf/thumbnail.webp",
+      "preview": "assets/models/mgex/mgex-sf/preview.webp",
+      "front": "assets/models/mgex/mgex-sf/front.webp",
+      "rear": "assets/models/mgex/mgex-sf/rear.webp",
+      "frame": "assets/models/mgex/mgex-sf/frame.webp",
+      "box": "assets/models/mgex/mgex-sf/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-altron",
@@ -871,11 +1219,30 @@
         "amount": 370,
         "condition": "未注明",
         "source": "此前讨论的报价，原始截图待核实"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 364.8,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Altron%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Altron%20EW%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Altron%20EW%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-altron/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-altron/thumbnail.webp",
+      "preview": "assets/models/mg/mg-altron/preview.webp",
+      "front": "assets/models/mg/mg-altron/front.webp",
+      "rear": "assets/models/mg/mg-altron/rear.webp",
+      "frame": "assets/models/mg/mg-altron/frame.webp",
+      "box": "assets/models/mg/mg-altron/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-tallgeese-3",
@@ -900,7 +1267,18 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20III",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20III%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20III%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-tallgeese-3/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-tallgeese-3/thumbnail.webp",
+      "preview": "assets/models/mg/mg-tallgeese-3/preview.webp",
+      "front": "assets/models/mg/mg-tallgeese-3/front.webp",
+      "rear": "assets/models/mg/mg-tallgeese-3/rear.webp",
+      "frame": "assets/models/mg/mg-tallgeese-3/frame.webp",
+      "box": "assets/models/mg/mg-tallgeese-3/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-flugel",
@@ -921,11 +1299,30 @@
         "amount": 264,
         "condition": "未注明",
         "source": "此前讨论的报价，原始截图待核实"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 265,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20Fl%C3%BCgel",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20Fl%C3%BCgel%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20Fl%C3%BCgel%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-flugel/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-flugel/thumbnail.webp",
+      "preview": "assets/models/mg/mg-flugel/preview.webp",
+      "front": "assets/models/mg/mg-flugel/front.webp",
+      "rear": "assets/models/mg/mg-flugel/rear.webp",
+      "frame": "assets/models/mg/mg-flugel/frame.webp",
+      "box": "assets/models/mg/mg-flugel/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
   },
   {
     "id": "mg-roussette",
@@ -950,6 +1347,891 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20Roussette",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Roussette%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Roussette%20model%20kit",
+    "assetFolder": "assets/models/mg/mg-roussette/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-roussette/thumbnail.webp",
+      "preview": "assets/models/mg/mg-roussette/preview.webp",
+      "front": "assets/models/mg/mg-roussette/front.webp",
+      "rear": "assets/models/mg/mg-roussette/rear.webp",
+      "frame": "assets/models/mg/mg-roussette/frame.webp",
+      "box": "assets/models/mg/mg-roussette/box.webp"
+    },
+    "interest": "历史价格比较",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-sazabi-ka",
+    "grade": "MG",
+    "name": "沙扎比 Ver.Ka",
+    "en": "Sazabi Ver.Ka",
+    "year": 2013,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 373,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-sazabi-ka/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-sazabi-ka/thumbnail.webp",
+      "preview": "assets/models/mg/mg-sazabi-ka/preview.webp",
+      "front": "assets/models/mg/mg-sazabi-ka/front.webp",
+      "rear": "assets/models/mg/mg-sazabi-ka/rear.webp",
+      "frame": "assets/models/mg/mg-sazabi-ka/frame.webp",
+      "box": "assets/models/mg/mg-sazabi-ka/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Sazabi%20Ver.Ka",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-hinu-ka",
+    "grade": "MG",
+    "name": "海牛 Ver.Ka",
+    "en": "Hi-Nu Gundam Ver.Ka",
+    "year": 2014,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 271,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-hinu-ka/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-hinu-ka/thumbnail.webp",
+      "preview": "assets/models/mg/mg-hinu-ka/preview.webp",
+      "front": "assets/models/mg/mg-hinu-ka/front.webp",
+      "rear": "assets/models/mg/mg-hinu-ka/rear.webp",
+      "frame": "assets/models/mg/mg-hinu-ka/frame.webp",
+      "box": "assets/models/mg/mg-hinu-ka/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Hi-Nu%20Gundam%20Ver.Ka",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-fa-unicorn-ka",
+    "grade": "MG",
+    "name": "全武装独角兽 Ver.Ka",
+    "en": "Full Armor Unicorn Gundam Ver.Ka",
+    "year": 2011,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 289,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-fa-unicorn-ka/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-fa-unicorn-ka/thumbnail.webp",
+      "preview": "assets/models/mg/mg-fa-unicorn-ka/preview.webp",
+      "front": "assets/models/mg/mg-fa-unicorn-ka/front.webp",
+      "rear": "assets/models/mg/mg-fa-unicorn-ka/rear.webp",
+      "frame": "assets/models/mg/mg-fa-unicorn-ka/frame.webp",
+      "box": "assets/models/mg/mg-fa-unicorn-ka/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Full%20Armor%20Unicorn%20Gundam%20Ver.Ka",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-wingzero-ka",
+    "grade": "MG",
+    "name": "飞翼零式 EW Ver.Ka",
+    "en": "Wing Gundam Zero EW Ver.Ka",
+    "year": 2020,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 228,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-wingzero-ka/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-wingzero-ka/thumbnail.webp",
+      "preview": "assets/models/mg/mg-wingzero-ka/preview.webp",
+      "front": "assets/models/mg/mg-wingzero-ka/front.webp",
+      "rear": "assets/models/mg/mg-wingzero-ka/rear.webp",
+      "frame": "assets/models/mg/mg-wingzero-ka/frame.webp",
+      "box": "assets/models/mg/mg-wingzero-ka/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Zero%20EW%20Ver.Ka",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-wingzero-old",
+    "grade": "MG",
+    "name": "飞翼零式 EW 老版",
+    "en": "Wing Gundam Zero EW",
+    "year": 2004,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 144.99,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 191,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-wingzero-old/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-wingzero-old/thumbnail.webp",
+      "preview": "assets/models/mg/mg-wingzero-old/preview.webp",
+      "front": "assets/models/mg/mg-wingzero-old/front.webp",
+      "rear": "assets/models/mg/mg-wingzero-old/rear.webp",
+      "frame": "assets/models/mg/mg-wingzero-old/frame.webp",
+      "box": "assets/models/mg/mg-wingzero-old/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Zero%20EW",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-heavyarms-custom",
+    "grade": "MG",
+    "name": "重炮手改 EW",
+    "en": "Heavyarms Custom EW",
+    "year": null,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 289,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-heavyarms-custom/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-heavyarms-custom/thumbnail.webp",
+      "preview": "assets/models/mg/mg-heavyarms-custom/preview.webp",
+      "front": "assets/models/mg/mg-heavyarms-custom/front.webp",
+      "rear": "assets/models/mg/mg-heavyarms-custom/rear.webp",
+      "frame": "assets/models/mg/mg-heavyarms-custom/frame.webp",
+      "box": "assets/models/mg/mg-heavyarms-custom/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Heavyarms%20Custom%20EW",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-wing-ew",
+    "grade": "MG",
+    "name": "飞翼 EW",
+    "en": "Wing Gundam EW",
+    "year": 2011,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 123.5,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-wing-ew/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-wing-ew/thumbnail.webp",
+      "preview": "assets/models/mg/mg-wing-ew/preview.webp",
+      "front": "assets/models/mg/mg-wing-ew/front.webp",
+      "rear": "assets/models/mg/mg-wing-ew/rear.webp",
+      "frame": "assets/models/mg/mg-wing-ew/frame.webp",
+      "box": "assets/models/mg/mg-wing-ew/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20EW",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-tallgeese",
+    "grade": "MG",
+    "name": "托鲁基斯 I EW",
+    "en": "Tallgeese EW",
+    "year": 2013,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 160,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-tallgeese/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-tallgeese/thumbnail.webp",
+      "preview": "assets/models/mg/mg-tallgeese/preview.webp",
+      "front": "assets/models/mg/mg-tallgeese/front.webp",
+      "rear": "assets/models/mg/mg-tallgeese/rear.webp",
+      "frame": "assets/models/mg/mg-tallgeese/frame.webp",
+      "box": "assets/models/mg/mg-tallgeese/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20EW",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-buster",
+    "grade": "MG",
+    "name": "暴风高达",
+    "en": "Buster Gundam",
+    "year": 2012,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 200,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-buster/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-buster/thumbnail.webp",
+      "preview": "assets/models/mg/mg-buster/preview.webp",
+      "front": "assets/models/mg/mg-buster/front.webp",
+      "rear": "assets/models/mg/mg-buster/rear.webp",
+      "frame": "assets/models/mg/mg-buster/frame.webp",
+      "box": "assets/models/mg/mg-buster/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Buster%20Gundam",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-x",
+    "grade": "MG",
+    "name": "高达 X",
+    "en": "Gundam X",
+    "year": 2014,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 168,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-x/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-x/thumbnail.webp",
+      "preview": "assets/models/mg/mg-x/preview.webp",
+      "front": "assets/models/mg/mg-x/front.webp",
+      "rear": "assets/models/mg/mg-x/rear.webp",
+      "frame": "assets/models/mg/mg-x/frame.webp",
+      "box": "assets/models/mg/mg-x/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20X",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-dx",
+    "grade": "MG",
+    "name": "高达 DX",
+    "en": "Gundam Double X",
+    "year": 2015,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 160,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/mg/mg-dx/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-dx/thumbnail.webp",
+      "preview": "assets/models/mg/mg-dx/preview.webp",
+      "front": "assets/models/mg/mg-dx/front.webp",
+      "rear": "assets/models/mg/mg-dx/rear.webp",
+      "frame": "assets/models/mg/mg-dx/frame.webp",
+      "box": "assets/models/mg/mg-dx/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Double%20X",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-griepe-new",
+    "grade": "HG",
+    "name": "维萨戈／Griepe 新版（名称待确认）",
+    "en": "Gundam Griepe (new edition; identity pending)",
+    "year": 2025,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 138,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      },
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 163,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/hg/hg-griepe-new/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-griepe-new/thumbnail.webp",
+      "preview": "assets/models/hg/hg-griepe-new/preview.webp",
+      "front": "assets/models/hg/hg-griepe-new/front.webp",
+      "rear": "assets/models/hg/hg-griepe-new/rear.webp",
+      "frame": "assets/models/hg/hg-griepe-new/frame.webp",
+      "box": "assets/models/hg/hg-griepe-new/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Griepe%20(new%20edition%3B%20identity%20pending)",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-griepe-old",
+    "grade": "HG",
+    "name": "维萨戈／Griepe 老版（名称待确认）",
+    "en": "Gundam Griepe (old edition; identity pending)",
+    "year": 1997,
+    "yearStatus": "初步资料，待核实",
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 100.9,
+        "condition": "未核实",
+        "source": "此前对话中助手整理的历史报价，原图待核对"
+      }
+    ],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "历史价格比较",
+    "assetFolder": "assets/models/hg/hg-griepe-old/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-griepe-old/thumbnail.webp",
+      "preview": "assets/models/hg/hg-griepe-old/preview.webp",
+      "front": "assets/models/hg/hg-griepe-old/front.webp",
+      "rear": "assets/models/hg/hg-griepe-old/rear.webp",
+      "frame": "assets/models/hg/hg-griepe-old/frame.webp",
+      "box": "assets/models/hg/hg-griepe-old/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Griepe%20(old%20edition%3B%20identity%20pending)",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-barbatos-lupus",
+    "grade": "MG",
+    "name": "巴巴托斯天狼座",
+    "en": "Barbatos Lupus",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/mg/mg-barbatos-lupus/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-barbatos-lupus/thumbnail.webp",
+      "preview": "assets/models/mg/mg-barbatos-lupus/preview.webp",
+      "front": "assets/models/mg/mg-barbatos-lupus/front.webp",
+      "rear": "assets/models/mg/mg-barbatos-lupus/rear.webp",
+      "frame": "assets/models/mg/mg-barbatos-lupus/frame.webp",
+      "box": "assets/models/mg/mg-barbatos-lupus/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Barbatos%20Lupus",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-virtue",
+    "grade": "MG",
+    "name": "德天使",
+    "en": "Gundam Virtue",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/mg/mg-virtue/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-virtue/thumbnail.webp",
+      "preview": "assets/models/mg/mg-virtue/preview.webp",
+      "front": "assets/models/mg/mg-virtue/front.webp",
+      "rear": "assets/models/mg/mg-virtue/rear.webp",
+      "frame": "assets/models/mg/mg-virtue/frame.webp",
+      "box": "assets/models/mg/mg-virtue/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Virtue",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "fm-aerial",
+    "grade": "FM",
+    "name": "风灵",
+    "en": "Gundam Aerial",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/fm/fm-aerial/",
+    "imageSlots": {
+      "thumbnail": "assets/models/fm/fm-aerial/thumbnail.webp",
+      "preview": "assets/models/fm/fm-aerial/preview.webp",
+      "front": "assets/models/fm/fm-aerial/front.webp",
+      "rear": "assets/models/fm/fm-aerial/rear.webp",
+      "frame": "assets/models/fm/fm-aerial/frame.webp",
+      "box": "assets/models/fm/fm-aerial/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20FM%20Gundam%20Aerial",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "fm-lupus-rex",
+    "grade": "FM",
+    "name": "巴巴托斯天狼座帝王",
+    "en": "Barbatos Lupus Rex",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/fm/fm-lupus-rex/",
+    "imageSlots": {
+      "thumbnail": "assets/models/fm/fm-lupus-rex/thumbnail.webp",
+      "preview": "assets/models/fm/fm-lupus-rex/preview.webp",
+      "front": "assets/models/fm/fm-lupus-rex/front.webp",
+      "rear": "assets/models/fm/fm-lupus-rex/rear.webp",
+      "frame": "assets/models/fm/fm-lupus-rex/frame.webp",
+      "box": "assets/models/fm/fm-lupus-rex/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20FM%20Barbatos%20Lupus%20Rex",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-turn-a",
+    "grade": "MG",
+    "name": "倒 A",
+    "en": "Turn A Gundam",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/mg/mg-turn-a/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-turn-a/thumbnail.webp",
+      "preview": "assets/models/mg/mg-turn-a/preview.webp",
+      "front": "assets/models/mg/mg-turn-a/front.webp",
+      "rear": "assets/models/mg/mg-turn-a/rear.webp",
+      "frame": "assets/models/mg/mg-turn-a/frame.webp",
+      "box": "assets/models/mg/mg-turn-a/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Turn%20A%20Gundam",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-qant-full-saber",
+    "grade": "MG",
+    "name": "量子型00 全刃式",
+    "en": "00 Qan[T] Full Saber",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/mg/mg-qant-full-saber/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-qant-full-saber/thumbnail.webp",
+      "preview": "assets/models/mg/mg-qant-full-saber/preview.webp",
+      "front": "assets/models/mg/mg-qant-full-saber/front.webp",
+      "rear": "assets/models/mg/mg-qant-full-saber/rear.webp",
+      "frame": "assets/models/mg/mg-qant-full-saber/frame.webp",
+      "box": "assets/models/mg/mg-qant-full-saber/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%2000%20Qan%5BT%5D%20Full%20Saber",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "mg-exia",
+    "grade": "MG",
+    "name": "能天使",
+    "en": "Gundam Exia",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/mg/mg-exia/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-exia/thumbnail.webp",
+      "preview": "assets/models/mg/mg-exia/preview.webp",
+      "front": "assets/models/mg/mg-exia/front.webp",
+      "rear": "assets/models/mg/mg-exia/rear.webp",
+      "frame": "assets/models/mg/mg-exia/frame.webp",
+      "box": "assets/models/mg/mg-exia/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Exia",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-xi",
+    "grade": "HG",
+    "name": "Ξ高达",
+    "en": "Xi Gundam",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-xi/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-xi/thumbnail.webp",
+      "preview": "assets/models/hg/hg-xi/preview.webp",
+      "front": "assets/models/hg/hg-xi/front.webp",
+      "rear": "assets/models/hg/hg-xi/rear.webp",
+      "frame": "assets/models/hg/hg-xi/frame.webp",
+      "box": "assets/models/hg/hg-xi/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Xi%20Gundam",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-penelope",
+    "grade": "HG",
+    "name": "佩涅罗佩",
+    "en": "Penelope",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-penelope/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-penelope/thumbnail.webp",
+      "preview": "assets/models/hg/hg-penelope/preview.webp",
+      "front": "assets/models/hg/hg-penelope/front.webp",
+      "rear": "assets/models/hg/hg-penelope/rear.webp",
+      "frame": "assets/models/hg/hg-penelope/frame.webp",
+      "box": "assets/models/hg/hg-penelope/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Penelope",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-calibarn",
+    "grade": "HG",
+    "name": "异灵",
+    "en": "Gundam Calibarn",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-calibarn/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-calibarn/thumbnail.webp",
+      "preview": "assets/models/hg/hg-calibarn/preview.webp",
+      "front": "assets/models/hg/hg-calibarn/front.webp",
+      "rear": "assets/models/hg/hg-calibarn/rear.webp",
+      "frame": "assets/models/hg/hg-calibarn/frame.webp",
+      "box": "assets/models/hg/hg-calibarn/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Calibarn",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-aerial-rebuild",
+    "grade": "HG",
+    "name": "风灵改修型",
+    "en": "Aerial Rebuild",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-aerial-rebuild/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-aerial-rebuild/thumbnail.webp",
+      "preview": "assets/models/hg/hg-aerial-rebuild/preview.webp",
+      "front": "assets/models/hg/hg-aerial-rebuild/front.webp",
+      "rear": "assets/models/hg/hg-aerial-rebuild/rear.webp",
+      "frame": "assets/models/hg/hg-aerial-rebuild/frame.webp",
+      "box": "assets/models/hg/hg-aerial-rebuild/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Aerial%20Rebuild",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-atlas",
+    "grade": "HG",
+    "name": "阿特拉斯",
+    "en": "Atlas Gundam",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-atlas/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-atlas/thumbnail.webp",
+      "preview": "assets/models/hg/hg-atlas/preview.webp",
+      "front": "assets/models/hg/hg-atlas/front.webp",
+      "rear": "assets/models/hg/hg-atlas/rear.webp",
+      "frame": "assets/models/hg/hg-atlas/frame.webp",
+      "box": "assets/models/hg/hg-atlas/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Atlas%20Gundam",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-gself-perfect",
+    "grade": "HG",
+    "name": "G-Self 完美背包",
+    "en": "G-Self Perfect Pack",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-gself-perfect/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gself-perfect/thumbnail.webp",
+      "preview": "assets/models/hg/hg-gself-perfect/preview.webp",
+      "front": "assets/models/hg/hg-gself-perfect/front.webp",
+      "rear": "assets/models/hg/hg-gself-perfect/rear.webp",
+      "frame": "assets/models/hg/hg-gself-perfect/frame.webp",
+      "box": "assets/models/hg/hg-gself-perfect/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20G-Self%20Perfect%20Pack",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-gquuuuuux",
+    "grade": "HG",
+    "name": "GQuuuuuuX",
+    "en": "GQuuuuuuX",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-gquuuuuux/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gquuuuuux/thumbnail.webp",
+      "preview": "assets/models/hg/hg-gquuuuuux/preview.webp",
+      "front": "assets/models/hg/hg-gquuuuuux/front.webp",
+      "rear": "assets/models/hg/hg-gquuuuuux/rear.webp",
+      "frame": "assets/models/hg/hg-gquuuuuux/frame.webp",
+      "box": "assets/models/hg/hg-gquuuuuux/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GQuuuuuuX",
+    "imageStatus": "待上传或核实；目录已规划"
+  },
+  {
+    "id": "hg-gusion-rebake-full-city",
+    "grade": "HG",
+    "name": "古辛重锻型全城",
+    "en": "Gusion Rebake Full City",
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [],
+    "assessment": "待核实",
+    "assessmentStatus": "待核实",
+    "interest": "此前推荐清单，未确认购买意向",
+    "assetFolder": "assets/models/hg/hg-gusion-rebake-full-city/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gusion-rebake-full-city/thumbnail.webp",
+      "preview": "assets/models/hg/hg-gusion-rebake-full-city/preview.webp",
+      "front": "assets/models/hg/hg-gusion-rebake-full-city/front.webp",
+      "rear": "assets/models/hg/hg-gusion-rebake-full-city/rear.webp",
+      "frame": "assets/models/hg/hg-gusion-rebake-full-city/frame.webp",
+      "box": "assets/models/hg/hg-gusion-rebake-full-city/box.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gusion%20Rebake%20Full%20City",
+    "imageStatus": "待上传或核实；目录已规划"
   }
 ]
