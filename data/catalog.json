@@ -30,7 +30,17 @@
       "handling": "Hip assembly requires careful alignment; large backpack benefits from stand"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Freedom%20Ver.2.0",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Freedom%20Ver.2.0%20model%20kit"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Freedom%20Ver.2.0%20model%20kit",
+    "retailerLinks": [
+      {
+        "label": "GundamLAB 实物图",
+        "url": "https://gundamlab.com/products/mg-1-100-freedom-gundam-ver-2-0"
+      },
+      {
+        "label": "Gundam Planet 实物图",
+        "url": "https://www.gundamplanet.com/products/mg-zgmf-x10a-freedom-gundam-ver-2-0"
+      }
+    ]
   },
   {
     "id": "mg-wing-proto",
