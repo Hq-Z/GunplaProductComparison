@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>畅所欲言 · Gunpla Lab</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f3f6f7;color:#173044}
+header{background:#14283e;color:white;padding:25px max(20px,calc((100vw - 1100px)/2))}
+header a{color:#9de5dd;text-decoration:none}header h1{font-size:27px;margin:8px 0}header p{margin:0;color:#bcd0da}
+main{max-width:1100px;margin:25px auto;padding:0 16px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;align-items:start}
+section,aside{background:white;border:1px solid #e0e8eb;border-radius:14px;padding:20px;min-width:0;box-shadow:0 2px 9px #152a3710}
+button,input,textarea,select{font:inherit;border-radius:8px;padding:9px;border:1px solid #b9cbd1;max-width:100%}
+button{background:#137d77;color:white;border:0;cursor:pointer}button.secondary{color:#20505c;background:#e8f5f3}
+button.danger{background:#fbe9e8;color:#a33b3b}button:disabled{opacity:.55;cursor:not-allowed}
+input,textarea,select{width:100%;background:white}textarea{resize:vertical}label{display:block;margin:8px 0 3px;font-size:13px;color:#425b68}
+h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-wrap:anywhere}
+.muted,small{color:#687e89}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.space{justify-content:space-between}.pill{display:inline-flex;align-items:center;padding:2px 9px;border-radius:100px;background:#e8f4f3;color:#167b72;font-size:12px}
+.pill.private{background:#fff0da;color:#a26416}.topic{border-bottom:1px solid #edf1f2;padding:14px 0}.topic:last-child{border:0}.topic button.link{background:none;color:#173044;padding:0;text-align:left;font-weight:700;border:0;cursor:pointer}.topic button.link:hover{text-decoration:underline}
+.reply{border:1px solid #e5eff1;background:#fbfcfd;border-radius:10px;padding:12px;margin:8px 0}.sep{border:0;border-top:1px solid #e5eaed;margin:18px 0}
+.formrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.notice{background:#edf7f5;padding:10px 13px;border-radius:9px;margin-bottom:16px}
+.hidden{display:none!important}#message{margin:0 0 16px;min-height:20px;color:#0b736c}#authForm{display:grid;gap:4px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.tabs button{background:#e5eeef;color:#24535e}.tabs button.active{background:#137d77;color:white}.counter{font-weight:bold;font-size:22px}
+@media(max-width:740px){main{grid-template-columns:1fr;margin:12px auto}header{padding:20px}section,aside{padding:15px}.formrow{grid-template-columns:1fr}}
+</style></head>
+<body><header><a href="index.html">← 返回模型比较</a><h1>畅所欲言</h1><p>分享模型想法、提出比较建议，也可以聊聊拼装中的小快乐。</p></header>
+<main><aside><h2>交流身份</h2><div id="account"><p class="muted">加载中…</p></div>
+<div id="authForm" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"><label>密码（至少 6 位）</label><input id="password" type="password" autocomplete="current-password" minlength="6"><div class="actions"><button id="register">发送验证邮件</button><button id="login" class="secondary">登录</button></div><small>注册需要真实邮箱验证，验证后再创建唯一论坛 ID；仅登录后可以发言。</small></div>
+<div id="profileForm" class="hidden"><label>创建论坛 ID（不可与他人重复）</label><input id="username" minlength="3" maxlength="20" placeholder="3–20 位英文字母、数字或下划线"><button id="createProfile">确认论坛 ID</button><p class="muted">管理员昵称 Admin 已预留，不可抢注。</p></div>
+<hr class="sep"><p class="muted">发言额度：Lv.1 每日 5 条；Lv.2 每日 20 条；Lv.3 每日 100 条。主题与回复共用总额度，另有发主题上限。每日按 UTC 重置。</p><p class="muted">管理员身份与普通等级独立，等级由管理员调整。</p></aside>
+<section><p id="message" role="status"></p>
+<div id="listView"><div class="row space"><h2>讨论话题</h2><button id="newTopic">＋ 发起话题</button></div><div class="tabs" id="filters"><button class="active" data-category="">全部</button><button data-category="模型比较建议">模型比较建议</button><button data-category="拼装交流">拼装交流</button><button data-category="价格讨论">价格讨论</button><button data-category="闲聊">闲聊</button></div><div id="topicList"><p class="muted">正在加载话题…</p></div></div>
+<div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型比较建议</option><option>拼装交流</option><option>价格讨论</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label>想说的话</label><textarea id="body" rows="7" maxlength="3000"></textarea><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><button id="submitTopic">提交话题</button></div>
+<div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><h3>回复</h3><div id="replyList"></div><label>写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点"></textarea><button id="submitReply">发布回复</button></div>
+</section></main>
+<script>
+const BASE='https://hmambzewodzejdbxarjv.supabase.co',KEY='sb_publishable__eZdp_5bHPMr3-X3SGD0HQ_28llzva2';
+const $=id=>document.getElementById(id);const state={session:null,profile:null,profiles:{},topic:null,category:''};let topics=[];
+function showMessage(t){$('message').textContent=t||''}
+function loadSession(){try{state.session=JSON.parse(localStorage.getItem('gunplalab-forum-session')||'null')}catch{state.session=null}}
+function saveSession(v){state.session=v;if(v)localStorage.setItem('gunplalab-forum-session',JSON.stringify(v));else localStorage.removeItem('gunplalab-forum-session')}
+async function request(path,options={}){const token=state.session?.access_token;const headers={'apikey':KEY,'Content-Type':'application/json',...(token?{'Authorization':'Bearer '+token}:{}),...(options.headers||{})};const res=await fetch(BASE+path,{...options,headers});const raw=await res.text();let data;try{data=raw?JSON.parse(raw):null}catch{data=raw}if(!res.ok){throw Error(data?.msg||data?.error_description||data?.message||'请求失败 '+res.status)}return data}
+async function renew(){if(!state.session?.refresh_token)return false;try{let d=await request('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:state.session.refresh_token})});saveSession(d);return true}catch{saveSession(null);return false}}
+async function currentUser(){if(!state.session?.access_token)return null;try{return await request('/auth/v1/user')}catch{if(await renew())return request('/auth/v1/user');return null}}
+function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
+function dt(v){return new Intl.DateTimeFormat('zh-CN',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(v))}
+function labelFor(id){return state.profiles[id]?.username||'同好'}
+function categoryFilter(){return topics.filter(t=>!state.category||t.category===state.category)}
+async function getProfiles(){let d=await request('/rest/v1/forum_profiles?select=user_id,username,level,is_admin,is_banned&limit=1000');state.profiles=Object.fromEntries((d||[]).map(x=>[x.user_id,x]));state.profile=state.session?.user?.id?state.profiles[state.session.user.id]||null:null}
+function quota(){let n=0,m=0,now=new Date(),start=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());for(const t of topics)if(t.author_id===state.profile?.user_id&&new Date(t.created_at).getTime()>=start){n++;m++}return {n,m}}
+function accountView(){
+ const box=$('account');box.replaceChildren();const logged=!!state.session?.user?.id;
+ $('authForm').classList.toggle('hidden',logged);$('profileForm').classList.toggle('hidden',!logged||!!state.profile);
+ if(!logged){box.append(el('p','访客可以查看公开话题。请使用邮箱验证注册或登录后参与讨论。'));return}
+ if(!state.profile){box.append(el('p','邮箱已登录，请创建独一无二的论坛 ID。'));return}
+ box.append(el('h3',state.profile.username+(state.profile.is_admin?' · 管理员':' · Lv.'+state.profile.level)));
+ box.append(el('p','每日额度：'+(state.profile.level===1?5:state.profile.level===2?20:100)+' 条（含主题与回复）'));
+ const btn=el('button','退出登录','secondary');btn.onclick=()=>{saveSession(null);state.profile=null;state.profiles={};accountView();showMessage('已退出论坛账号');renderTopics()};box.append(btn)
+}
+async function signup(){const email=$('email').value.trim(),password=$('password').value;if(!email||password.length<6)return showMessage('请输入有效邮箱及至少6位密码');try{await request('/auth/v1/signup',{method:'POST',body:JSON.stringify({email,password})});showMessage('注册请求已发送。请打开邮箱验证邮件中的链接，再返回登录。')}catch(e){showMessage('注册失败：'+e.message)}}
+async function login(){try{const d=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('email').value.trim(),password:$('password').value})});saveSession(d);await refresh();showMessage('登录成功')}catch(e){showMessage('登录失败：'+e.message)}}
+async function refresh(){const u=await currentUser();if(u&&state.session){state.session.user=u;saveSession(state.session)}else if(!u)saveSession(null);await getProfiles();accountView();await loadTopics()}
+async function createProfile(){const name=$('username').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]{2,19}$/.test(name))return showMessage('论坛 ID：3–20 位，以英文字母开头，只使用字母、数字、下划线');try{await request('/rest/v1/forum_profiles',{method:'POST',body:JSON.stringify({user_id:state.session.user.id,username:name}),headers:{Prefer:'return=minimal'}});await getProfiles();accountView();showMessage('论坛 ID 已建立，欢迎加入！')}catch(e){showMessage('建立 ID 失败（可能重名或邮箱未验证）：'+e.message)}}
+function view(mode){for(const n of ['list','compose','detail'])$(n+'View').classList.toggle('hidden',n!==mode);window.scrollTo?.(0,0)}
+function buttonsFor(t,root){if(!state.profile?.is_admin)return;const actions=el('div',null,'actions');for(const [name,action] of [[t.is_hidden?'恢复':'隐藏',t.is_hidden?'unhide':'hide'],[t.is_locked?'解锁':'锁定',t.is_locked?'unlock':'lock'],[t.is_pinned?'取消置顶':'置顶',t.is_pinned?'unpin':'pin']]){const b=el('button',name,'secondary');b.onclick=async()=>{try{await manage('topic',t.id,action);await loadTopics();if(state.topic?.id===t.id)await showTopic(t.id)}catch(e){showMessage(e.message)}};actions.append(b)}root.append(actions)}
+async function manage(kind,id,action){return request('/rest/v1/rpc/forum_manage',{method:'POST',body:JSON.stringify({p_kind:kind,p_id:id,p_action:action})})}
+async function loadTopics(){try{topics=await request('/rest/v1/forum_topics?select=*&order=is_pinned.desc,created_at.desc&limit=100');renderTopics()}catch(e){showMessage('无法加载讨论：'+e.message)}}
+function renderTopics(){const root=$('topicList');root.replaceChildren();const items=categoryFilter();if(!items.length)root.append(el('p','暂无话题，欢迎发起第一个讨论。','muted'));for(const t of items){const box=el('div',null,'topic'),r=el('div',null,'row');r.append(el('span',t.category,'pill'));if(t.visibility==='admin_only')r.append(el('span','🔒 私密','pill private'));if(t.is_pinned)r.append(el('span','📌 置顶','pill'));if(t.is_locked)r.append(el('span','已锁定','pill'));box.append(r);const btn=el('button',t.title,'link');btn.onclick=()=>showTopic(t.id);box.append(btn);box.append(el('div',labelFor(t.author_id)+' · '+dt(t.created_at),'muted'));buttonsFor(t,box);root.append(box)}}
+async function showTopic(id){const t=topics.find(q=>q.id===id);if(!t)return showMessage('找不到该话题');state.topic=t;view('detail');const d=$('topicDetail');d.replaceChildren();d.append(el('h2',t.title));d.append(el('div',labelFor(t.author_id)+' · '+dt(t.created_at)+' · '+t.category+' · '+(t.visibility==='admin_only'?'仅作者和管理员可见':'公开话题'),'muted'));d.append(el('p',t.body));buttonsFor(t,d);await loadReplies()}
+async function loadReplies(){const t=state.topic;if(!t)return;const root=$('replyList');root.replaceChildren();try{const rs=await request('/rest/v1/forum_replies?select=*&topic_id=eq.'+t.id+'&order=created_at.asc&limit=200');for(const r of rs){const row=el('div',null,'reply');row.append(el('div',labelFor(r.author_id)+' · '+dt(r.created_at),'muted'));row.append(el('p',r.body));if(state.profile?.is_admin){const b=el('button',r.is_hidden?'恢复回复':'隐藏回复','secondary');b.onclick=async()=>{try{await manage('reply',r.id,r.is_hidden?'unhide':'hide');await loadReplies()}catch(e){showMessage(e.message)}};row.append(b)}root.append(row)}if(!rs.length)root.append(el('p','还没有回复。','muted'))}catch(e){showMessage('回复加载失败：'+e.message)}
+ $('replyBody').disabled=!state.profile||t.is_locked||state.profile.is_banned;
+ $('submitReply').disabled=$('replyBody').disabled;
+}
+function requireAccount(){if(!state.profile){showMessage('请先完成邮箱登录并创建论坛 ID');return false}if(state.profile.is_banned){showMessage('当前账号已限制发言');return false}return true}
+async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3||body.length<1)return showMessage('标题至少3个字符，内容不能为空');const btn=$('submitTopic');btn.disabled=true;try{await request('/rest/v1/forum_topics',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=minimal'}});$('title').value='';$('body').value='';showMessage('话题已发布');await loadTopics();view('list')}catch(e){showMessage('发布失败：'+e.message)}finally{btn.disabled=false}}
+async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();if(!body)return showMessage('请输入回复内容');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
+$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
+$('newTopic').onclick=()=>{if(requireAccount()){showMessage('');view('compose')}};
+$('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
+$('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button[data-category]');if(!b)return;state.category=b.dataset.category;for(const q of $('filters').querySelectorAll('button'))q.classList.toggle('active',q===b);renderTopics()});
+loadSession();refresh().catch(e=>{showMessage('论坛暂时无法连接：'+e.message);accountView()});
+</script></body></html>
