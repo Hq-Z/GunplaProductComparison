@@ -20,7 +20,14 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 </style></head>
 <body><header><a href="index.html">← 返回模型比较</a><h1>畅所欲言</h1><p>分享模型经验，提出建议，也可以释放生活中的小情绪。</p></header>
 <main><aside><h2>交流身份</h2><div id="account"><p class="muted">加载中…</p></div>
-<div id="authForm" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"><label>密码（至少 6 位）</label><input id="password" type="password" autocomplete="current-password" minlength="6"><label>论坛邀请码（首次注册必填）</label><input id="signupInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><div class="actions"><button id="register">发送验证邮件</button><button id="login" class="secondary">登录</button></div><small>注册须输入邀请码及验证真实邮箱；验证后再次输入邀请码创建论坛 ID。仅通过邀请的会员可阅读正文与回复。</small></div>
+<div id="authForm" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"><label>密码（至少 6 位）</label><input id="password" type="password" autocomplete="current-password" minlength="6"><label>论坛邀请码（首次注册必填）</label><input id="signupInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><div class="actions"><button id="register">发送验证邮件</button><button id="login" class="secondary">登录</button><button id="forgotPassword" class="secondary">忘记密码？</button></div><small>注册须输入邀请码及验证真实邮箱；验证后再次输入邀请码创建论坛 ID。仅通过邀请的会员可阅读正文与回复。</small></div>
+<div id="passwordReset" class="hidden">
+<label for="newPassword">设置新密码（至少8位）</label>
+<input id="newPassword" type="password" autocomplete="new-password" minlength="8">
+<label for="confirmPassword">再次输入新密码</label>
+<input id="confirmPassword" type="password" autocomplete="new-password" minlength="8">
+<button id="savePassword" type="button">保存新密码</button>
+</div>
 <div id="profileForm" class="hidden"><label>创建论坛 ID（不可与他人重复）</label><input id="username" minlength="3" maxlength="20" placeholder="3–20 位英文字母、数字或下划线"><label>论坛邀请码</label><input id="profileInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><button id="createProfile">验证邀请码并加入论坛</button><p class="muted">管理员昵称 Admin 已预留，不可抢注。</p></div>
 <hr class="sep"><h3>论坛信息</h3><p>已注册会员：<strong id="memberCount">—</strong> 人</p><p class="muted">游客只能浏览公开话题标题。邮箱验证并使用邀请码加入论坛后，才可查看正文、回复与参与交流。私密话题仅作者与管理员可见。</p><h3>等级与权限</h3><table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left">等级</th><th>每日发言</th><th>新话题上限</th></tr></thead><tbody><tr><td>Lv.1 新玩家</td><td style="text-align:center">5</td><td style="text-align:center">2</td></tr><tr><td>Lv.2 活跃玩家</td><td style="text-align:center">20</td><td style="text-align:center">5</td></tr><tr><td>Lv.3 资深玩家</td><td style="text-align:center">100</td><td style="text-align:center">10</td></tr></tbody></table><p class="muted">话题与回复共用每日额度，UTC 00:00 重置。普通用户发言间隔至少30秒。</p></aside>
 <section><p id="message" role="status"></p>
@@ -68,10 +75,35 @@ function accountView(){updateLengthHints();
  if(!state.profile){box.append(el('p','邮箱已登录。请使用邀请码创建唯一论坛 ID，加入后才可阅读全文。'));return}
  box.append(el('h3',state.profile.username+(state.profile.is_admin?' · 管理员':' · Lv.'+state.profile.level)));
  box.append(el('p','每日额度：'+(state.profile.level===1?5:state.profile.level===2?20:100)+' 条（含主题与回复）'));
+const accountEmail=state.session?.user?.email||'';
+const info=el('div',null,'notice');info.append(el('strong','已加入畅所欲言'));
+info.append(el('p','论坛 ID：'+state.profile.username));
+if(accountEmail)info.append(el('p','注册邮箱：'+accountEmail));
+info.append(el('p','账号已建立。密码不会通过邮件发送；忘记密码可使用登录页的重置功能。','muted'));
+const copyAccount=el('button','保存我的账号信息','secondary');copyAccount.type='button';
+copyAccount.onclick=async()=>{try{await navigator.clipboard.writeText('畅所欲言论坛\\n论坛ID：'+state.profile.username+'\\n注册邮箱：'+accountEmail+'\\n登录地址：https://hq-z.github.io/GunplaProductComparison/forum.html\\n密码：请使用密码管理器保存或使用忘记密码功能重置');showMessage('账号信息已复制（不包含密码）')}catch{showMessage('复制失败，请手动保存论坛 ID 和邮箱')}};
+info.append(copyAccount);box.append(info);
  const btn=el('button','退出登录','secondary');btn.onclick=async()=>{saveSession(null);state.profile=null;state.profiles={};state.topic=null;topics=[];view('list');accountView();showMessage('已退出论坛账号');await loadTopics()};box.append(btn)
 }
 async function signup(){const email=$('email').value.trim(),password=$('password').value,invite=$('signupInvite').value.trim();if(!email||password.length<6)return showMessage('请输入有效邮箱及至少6位密码');if(!invite)return showMessage('首次注册需要填写论坛邀请码');try{const redirectTo=location.origin+location.pathname;await request('/auth/v1/signup?redirect_to='+encodeURIComponent(redirectTo),{method:'POST',body:JSON.stringify({email,password})});$('signupInvite').value='';showMessage('验证邮件已发送。请完成邮箱确认，之后在创建论坛 ID 时再次输入邀请码。邀请码由数据库验证，未通过邀请码不能进入论坛。')}catch(e){showMessage('注册失败：'+e.message)}}
-async function login(){try{const d=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('email').value.trim(),password:$('password').value})});saveSession(d);await refresh();showMessage('登录成功')}catch(e){showMessage('登录失败：'+e.message)}}
+async function login(){try{const d=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('email').value.trim(),password:$('password').value})});saveSession(d);await refresh();showMessage(state.profile?'登录成功，欢迎回来，'+state.profile.username+'！':'邮箱登录成功，请完成论坛邀请码和用户名登记')}catch(e){showMessage('登录失败：'+e.message)}}
+async function forgotPassword(){
+const email=$('email').value.trim();if(!email)return showMessage('请先填写注册邮箱，再点击“忘记密码？”');
+try{const redirectTo=location.origin+location.pathname;
+await request('/auth/v1/recover?redirect_to='+encodeURIComponent(redirectTo),{method:'POST',body:JSON.stringify({email})});
+showMessage('如果这个邮箱已注册，系统会发送密码重置邮件。请查看最新邮件，并注意链接会返回论坛页面。');
+}catch(e){showMessage('暂时无法发送重置邮件：'+e.message)}
+}
+async function saveNewPassword(){
+const password=$('newPassword').value,confirm=$('confirmPassword').value;
+if(password.length<8)return showMessage('新密码至少需要8位字符');
+if(password!==confirm)return showMessage('两次输入的新密码不一致');
+if(!state.session?.access_token)return showMessage('重置登录状态已失效，请重新请求邮件');
+try{await request('/auth/v1/user',{method:'PUT',body:JSON.stringify({password})});
+$('newPassword').value='';$('confirmPassword').value='';$('passwordReset').classList.add('hidden');
+showMessage('密码已更新，请把新密码保存在你的密码管理器中。');
+}catch(e){showMessage('密码修改失败：'+e.message)}
+}
 async function refresh(){const u=await currentUser();if(u&&state.session){state.session.user=u;saveSession(state.session)}else if(!u)saveSession(null);await getProfiles();accountView();await Promise.all([loadTopics(),loadMemberCount(),...(state.profile?.is_admin?[loadAdminMembers()]:[])])}
 async function createProfile(){const name=$('username').value.trim(),invite=$('profileInvite').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]{2,19}$/.test(name))return showMessage('论坛 ID：3–20 位，以英文字母开头，只使用字母、数字、下划线');if(!invite)return showMessage('请输入论坛邀请码才能加入');try{await request('/rest/v1/rpc/forum_join',{method:'POST',body:JSON.stringify({p_username:name,p_invite:invite})});$('profileInvite').value='';await getProfiles();accountView();await loadTopics();showMessage('邀请码有效，论坛 ID 已建立，欢迎加入！')}catch(e){showMessage('加入失败（请检查邀请码、邮箱验证或用户名是否重名）：'+e.message)}}
 function view(mode){for(const n of ['list','compose','detail'])$(n+'View').classList.toggle('hidden',n!==mode);window.scrollTo?.(0,0)}
@@ -130,7 +162,7 @@ async function loadReplies(){const t=state.topic;if(!t)return;const root=$('repl
 function requireAccount(){if(!state.profile){showMessage('请先完成邮箱登录并创建论坛 ID');return false}if(state.profile.is_banned){showMessage('当前账号已限制发言');return false}return true}
 async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3)return showMessage('话题标题至少3个字符');const min=minimumChars(false),count=visibleChars(body);if(count<min)return showMessage('想说的话不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少10个字')+'（目前 '+count+' 字）');const btn=$('submitTopic');btn.disabled=true;try{await request('/rest/v1/forum_topics',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=minimal'}});$('title').value='';$('body').value='';showMessage('话题已发布');await loadTopics();view('list')}catch(e){showMessage('发布失败：'+e.message)}finally{btn.disabled=false}}
 async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();const min=minimumChars(true),count=visibleChars(body);if(count<min)return showMessage('回复不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少5个字')+'（目前 '+count+' 字）');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
-$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
+$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('forgotPassword').onclick=forgotPassword;$('savePassword').onclick=saveNewPassword;$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
 $('newTopic').onclick=()=>{if(requireAccount()){showMessage('');view('compose')}};
 $('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
 $('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
@@ -139,8 +171,11 @@ function readAuthCallback(){
  const params=new URLSearchParams(location.hash.slice(1));
  if(params.has('error')){const reason=params.get('error_description')||params.get('error_code')||'验证失败';history.replaceState(null,'',location.pathname);return '邮箱验证链接出现问题：'+reason+'。请先用原邮箱和密码尝试登录；如果提示未验证，请在修正 Supabase 回跳地址后重新发送最新验证邮件。'}
  if(params.get('access_token')&&params.get('refresh_token')){
+  const isRecovery=params.get('type')==='recovery';
   saveSession({access_token:params.get('access_token'),refresh_token:params.get('refresh_token'),token_type:params.get('token_type')||'bearer',expires_in:Number(params.get('expires_in')||3600)});
-  history.replaceState(null,'',location.pathname);return '邮箱验证已返回论坛，正在读取登录身份。';
+  history.replaceState(null,'',location.pathname);
+  if(isRecovery){$('passwordReset').classList.remove('hidden');return '已验证密码重置链接。请在下方设置新密码。'}
+  return '邮箱验证已返回论坛，正在读取登录身份。';
  }
  return '';
 }
