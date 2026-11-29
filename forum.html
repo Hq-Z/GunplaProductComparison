@@ -22,8 +22,13 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 <main><aside><h2>交流身份</h2><div id="account"><p class="muted">加载中…</p></div>
 <div id="authForm" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"><label>密码（至少 6 位）</label><input id="password" type="password" autocomplete="current-password" minlength="6"><label>论坛邀请码（首次注册必填）</label><input id="signupInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><div class="actions"><button id="register">发送验证邮件</button><button id="login" class="secondary">登录</button></div><small>注册须输入邀请码及验证真实邮箱；验证后再次输入邀请码创建论坛 ID。仅通过邀请的会员可阅读正文与回复。</small></div>
 <div id="profileForm" class="hidden"><label>创建论坛 ID（不可与他人重复）</label><input id="username" minlength="3" maxlength="20" placeholder="3–20 位英文字母、数字或下划线"><label>论坛邀请码</label><input id="profileInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><button id="createProfile">验证邀请码并加入论坛</button><p class="muted">管理员昵称 Admin 已预留，不可抢注。</p></div>
-<hr class="sep"><h3>论坛信息</h3><p>已注册会员：<strong id="memberCount">—</strong> 人</p><p class="muted">游客只能浏览公开话题标题。邮箱验证并使用邀请码加入论坛后，才可查看正文、回复与参与交流。私密话题仅作者与管理员可见。</p><h3>等级与权限</h3><table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left">等级</th><th>每日发言</th><th>新话题上限</th></tr></thead><tbody><tr><td>Lv.1 新玩家</td><td style="text-align:center">5</td><td style="text-align:center">2</td></tr><tr><td>Lv.2 活跃玩家</td><td style="text-align:center">20</td><td style="text-align:center">5</td></tr><tr><td>Lv.3 资深玩家</td><td style="text-align:center">100</td><td style="text-align:center">10</td></tr></tbody></table><p class="muted">话题与回复共用每日额度，UTC 00:00 重置。普通用户发言间隔至少30秒；管理员由后台独立授权，升级由管理员批准。</p></aside>
+<hr class="sep"><h3>论坛信息</h3><p>已注册会员：<strong id="memberCount">—</strong> 人</p><p class="muted">游客只能浏览公开话题标题。邮箱验证并使用邀请码加入论坛后，才可查看正文、回复与参与交流。私密话题仅作者与管理员可见。</p><h3>等级与权限</h3><table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left">等级</th><th>每日发言</th><th>新话题上限</th></tr></thead><tbody><tr><td>Lv.1 新玩家</td><td style="text-align:center">5</td><td style="text-align:center">2</td></tr><tr><td>Lv.2 活跃玩家</td><td style="text-align:center">20</td><td style="text-align:center">5</td></tr><tr><td>Lv.3 资深玩家</td><td style="text-align:center">100</td><td style="text-align:center">10</td></tr></tbody></table><p class="muted">话题与回复共用每日额度，UTC 00:00 重置。普通用户发言间隔至少30秒。</p></aside>
 <section><p id="message" role="status"></p>
+<div id="adminPanel" class="hidden" style="margin-bottom:20px;border:1px solid #b2d4cf;border-radius:12px;padding:16px;background:#f2faf8">
+<div class="row space"><h2 style="margin:0">会员管理</h2><button class="secondary" id="reloadMembers" type="button">刷新会员列表</button></div>
+<p class="muted">仅管理员可见。查看会员等级、最近一次发言时间（话题或回复），并调整普通会员等级。</p>
+<div id="adminMembers" style="overflow-x:auto"><p class="muted">加载中…</p></div>
+</div>
 <div id="listView"><div class="notice" id="guestNotice">游客只能查看公开话题标题。注册并验证邮箱、输入邀请码加入论坛后，可以阅读完整内容并参与讨论。</div><div class="row space"><h2>讨论话题</h2><button id="newTopic">＋ 发起话题</button></div><div class="tabs" id="filters"><button class="active" data-category="">全部</button><button data-category="模型比较建议">模型比较建议</button><button data-category="拼装交流">拼装交流</button><button data-category="价格讨论">价格讨论</button><button data-category="闲聊">闲聊</button></div><div id="topicList"><p class="muted">正在加载话题…</p></div></div>
 <div id="composeView" class="hidden"><button class="secondary" id="composeBack">← 返回</button><h2 style="margin-top:15px">发表新话题</h2><label>话题标题</label><input id="title" maxlength="100" placeholder="写一个清晰的标题"><div class="formrow"><div><label>讨论分类</label><select id="category"><option>模型比较建议</option><option>拼装交流</option><option>价格讨论</option><option>闲聊</option></select></div><div><label>可见范围</label><select id="visibility"><option value="public">所有人可见</option><option value="admin_only">仅作者和管理员可见</option></select></div></div><label for="body">想说的话</label><textarea id="body" rows="7" maxlength="3000" placeholder="写下你的想法……普通用户至少10个字"></textarea><p id="bodyHint" class="muted">普通用户至少10个字；管理员不受最低字数限制。</p><p class="muted">私密话题的标题、正文和回复仅作者及管理员可见。</p><button id="submitTopic">提交话题</button></div>
 <div id="detailView" class="hidden"><button class="secondary" id="detailBack">← 返回话题列表</button><div id="topicDetail"></div><h3>回复</h3><div id="replyList"></div><label for="replyBody">写一条回复</label><textarea id="replyBody" maxlength="1500" rows="3" placeholder="文明交流，尊重不同观点……普通用户至少5个字"></textarea><p id="replyHint" class="muted">普通用户回复至少5个字；管理员不受最低字数限制。</p><button id="submitReply">发布回复</button></div>
@@ -54,6 +59,9 @@ function updateLengthHints(){
 }
 
 function accountView(){updateLengthHints();
+ const admin=!!state.profile?.is_admin&&!state.profile?.is_banned;
+ $('adminPanel').classList.toggle('hidden',!admin);
+ if(!admin)$('adminMembers').replaceChildren();
  const box=$('account');box.replaceChildren();const logged=!!state.session?.user?.id;
  $('authForm').classList.toggle('hidden',logged);$('profileForm').classList.toggle('hidden',!logged||!!state.profile);
  if(!logged){box.append(el('p','游客只能查看公开话题标题。请验证邮箱并使用邀请码加入，解锁正文与回复。'));return}
@@ -64,11 +72,53 @@ function accountView(){updateLengthHints();
 }
 async function signup(){const email=$('email').value.trim(),password=$('password').value,invite=$('signupInvite').value.trim();if(!email||password.length<6)return showMessage('请输入有效邮箱及至少6位密码');if(!invite)return showMessage('首次注册需要填写论坛邀请码');try{const redirectTo=location.origin+location.pathname;await request('/auth/v1/signup?redirect_to='+encodeURIComponent(redirectTo),{method:'POST',body:JSON.stringify({email,password})});$('signupInvite').value='';showMessage('验证邮件已发送。请完成邮箱确认，之后在创建论坛 ID 时再次输入邀请码。邀请码由数据库验证，未通过邀请码不能进入论坛。')}catch(e){showMessage('注册失败：'+e.message)}}
 async function login(){try{const d=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('email').value.trim(),password:$('password').value})});saveSession(d);await refresh();showMessage('登录成功')}catch(e){showMessage('登录失败：'+e.message)}}
-async function refresh(){const u=await currentUser();if(u&&state.session){state.session.user=u;saveSession(state.session)}else if(!u)saveSession(null);await getProfiles();accountView();await Promise.all([loadTopics(),loadMemberCount()])}
+async function refresh(){const u=await currentUser();if(u&&state.session){state.session.user=u;saveSession(state.session)}else if(!u)saveSession(null);await getProfiles();accountView();await Promise.all([loadTopics(),loadMemberCount(),...(state.profile?.is_admin?[loadAdminMembers()]:[])])}
 async function createProfile(){const name=$('username').value.trim(),invite=$('profileInvite').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]{2,19}$/.test(name))return showMessage('论坛 ID：3–20 位，以英文字母开头，只使用字母、数字、下划线');if(!invite)return showMessage('请输入论坛邀请码才能加入');try{await request('/rest/v1/rpc/forum_join',{method:'POST',body:JSON.stringify({p_username:name,p_invite:invite})});$('profileInvite').value='';await getProfiles();accountView();await loadTopics();showMessage('邀请码有效，论坛 ID 已建立，欢迎加入！')}catch(e){showMessage('加入失败（请检查邀请码、邮箱验证或用户名是否重名）：'+e.message)}}
 function view(mode){for(const n of ['list','compose','detail'])$(n+'View').classList.toggle('hidden',n!==mode);window.scrollTo?.(0,0)}
 function buttonsFor(t,root){if(!state.profile?.is_admin)return;const actions=el('div',null,'actions');for(const [name,action] of [[t.is_hidden?'恢复':'隐藏',t.is_hidden?'unhide':'hide'],[t.is_locked?'解锁':'锁定',t.is_locked?'unlock':'lock'],[t.is_pinned?'取消置顶':'置顶',t.is_pinned?'unpin':'pin']]){const b=el('button',name,'secondary');b.onclick=async()=>{try{await manage('topic',t.id,action);await loadTopics();if(state.topic?.id===t.id)await showTopic(t.id)}catch(e){showMessage(e.message)}};actions.append(b)}root.append(actions)}
 async function manage(kind,id,action){return request('/rest/v1/rpc/forum_manage',{method:'POST',body:JSON.stringify({p_kind:kind,p_id:id,p_action:action})})}
+async function loadAdminMembers(){
+ if(!state.profile?.is_admin||state.profile.is_banned)return;
+ const root=$('adminMembers');root.replaceChildren();root.append(el('p','正在读取会员记录…','muted'));
+ try{
+  const members=await request('/rest/v1/rpc/forum_admin_members',{method:'POST',body:'{}'});
+  if(!state.profile?.is_admin)return;
+  root.replaceChildren();
+  const table=el('table');table.style.cssText='width:100%;border-collapse:collapse;min-width:540px;font-size:13px';
+  const thead=el('thead'),theadRow=el('tr');
+  for(const column of ['会员 ID','当前等级','最近发言时间','累计发言','调整等级']){const th=el('th',column);th.style.cssText='text-align:left;padding:8px;border-bottom:1px solid #c5d9d6';theadRow.append(th)}
+  thead.append(theadRow);table.append(thead);
+  const tbody=el('tbody');
+  for(const member of members){
+   const row=el('tr');const cell=(value)=>{const td=el('td',value);td.style.cssText='padding:9px 8px;border-bottom:1px solid #dce9e6;vertical-align:middle';row.append(td);return td};
+   cell(member.username+(member.is_admin?' · Admin':'')+(member.is_banned?' · 已禁言':''));
+   cell('Lv.'+member.level);
+   cell(member.last_post_at?dt(member.last_post_at):'尚未发言');
+   cell(String(member.total_posts));
+   const control=cell('');
+   if(member.is_admin){control.append(el('span','管理员账号','muted'))}
+   else{
+    const select=el('select');select.setAttribute('aria-label','调整 '+member.username+' 的等级');select.style.width='auto';
+    for(const lv of [1,2,3]){const option=el('option','Lv.'+lv);option.value=String(lv);option.selected=member.level===lv;select.append(option)}
+    const save=el('button','保存等级');save.type='button';save.style.marginLeft='6px';
+    save.onclick=async()=>{
+     const level=Number(select.value);
+     if(level===member.level)return showMessage('等级没有变化');
+     save.disabled=true;
+     try{
+      await request('/rest/v1/rpc/forum_manage_profile',{method:'POST',body:JSON.stringify({p_user_id:member.user_id,p_action:'level',p_level:level})});
+      showMessage('已将 '+member.username+' 的等级设置为 Lv.'+level);
+      await Promise.all([loadAdminMembers(),getProfiles()]);
+     }catch(e){showMessage('调整会员等级失败：'+e.message);save.disabled=false}
+    };
+    control.append(select,save);
+   }
+   tbody.append(row);
+  }
+  table.append(tbody);root.append(table);
+  if(!members.length)root.append(el('p','暂无注册会员','muted'));
+ }catch(e){root.replaceChildren();root.append(el('p','会员记录读取失败：'+e.message,'muted'))}
+}
 async function loadMemberCount(){try{const d=await request('/rest/v1/rpc/forum_member_count',{method:'POST',body:'{}'});$('memberCount').textContent=Number.isInteger(d)?String(d):'—'}catch{$('memberCount').textContent='—'}}
 async function loadTopics(){topics=[];state.topic=null;const member=!!state.profile&&!state.profile.is_banned;$('guestNotice').classList.toggle('hidden',member);try{topics=member?await request('/rest/v1/forum_topics?select=*&order=is_pinned.desc,created_at.desc&limit=100'):await request('/rest/v1/rpc/forum_public_titles',{method:'POST',body:'{}'});renderTopics()}catch(e){showMessage('无法加载讨论：'+e.message)}}
 function renderTopics(){const root=$('topicList');root.replaceChildren();const items=categoryFilter();if(!items.length)root.append(el('p','暂无话题，欢迎发起第一个讨论。','muted'));for(const t of items){const box=el('div',null,'topic'),r=el('div',null,'row');r.append(el('span',t.category,'pill'));if(t.visibility==='admin_only')r.append(el('span','🔒 私密','pill private'));if(t.is_pinned)r.append(el('span','📌 置顶','pill'));if(t.is_locked)r.append(el('span','已锁定','pill'));box.append(r);const btn=el('button',t.title,'link');btn.onclick=()=>showTopic(t.id);box.append(btn);box.append(el('div',state.profile?labelFor(t.author_id)+' · '+dt(t.created_at):'公开话题 · '+dt(t.created_at),'muted'));buttonsFor(t,box);root.append(box)}}
@@ -80,7 +130,7 @@ async function loadReplies(){const t=state.topic;if(!t)return;const root=$('repl
 function requireAccount(){if(!state.profile){showMessage('请先完成邮箱登录并创建论坛 ID');return false}if(state.profile.is_banned){showMessage('当前账号已限制发言');return false}return true}
 async function postTopic(){if(!requireAccount())return;const title=$('title').value.trim(),body=$('body').value.trim();if(title.length<3)return showMessage('话题标题至少3个字符');const min=minimumChars(false),count=visibleChars(body);if(count<min)return showMessage('想说的话不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少10个字')+'（目前 '+count+' 字）');const btn=$('submitTopic');btn.disabled=true;try{await request('/rest/v1/forum_topics',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,title,body,category:$('category').value,visibility:$('visibility').value}),headers:{Prefer:'return=minimal'}});$('title').value='';$('body').value='';showMessage('话题已发布');await loadTopics();view('list')}catch(e){showMessage('发布失败：'+e.message)}finally{btn.disabled=false}}
 async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();const min=minimumChars(true),count=visibleChars(body);if(count<min)return showMessage('回复不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少5个字')+'（目前 '+count+' 字）');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
-$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
+$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
 $('newTopic').onclick=()=>{if(requireAccount()){showMessage('');view('compose')}};
 $('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
 $('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
