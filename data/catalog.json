@@ -207,7 +207,11 @@
       "publishedAt": "2026-11-29T19:55:04.681Z",
       "sourceUrl": null
     },
-    "catalogNumber": 1
+    "catalogNumber": 1,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-wing-proto",
@@ -379,7 +383,11 @@
       "publishedAt": "2026-11-29T19:55:05.470Z",
       "sourceUrl": null
     },
-    "catalogNumber": 2
+    "catalogNumber": 2,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz 败者们的荣光",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-jegan",
@@ -563,7 +571,11 @@
       "publishedAt": "2026-11-29T19:55:06.114Z",
       "sourceUrl": null
     },
-    "catalogNumber": 3
+    "catalogNumber": 3,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "逆袭的夏亚",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-mkii",
@@ -729,7 +741,11 @@
       "publishedAt": "2026-11-29T19:55:06.894Z",
       "sourceUrl": null
     },
-    "catalogNumber": 4
+    "catalogNumber": 4,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士 Z 高达",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-deathscythe",
@@ -917,7 +933,11 @@
       "publishedAt": "2026-11-29T19:55:07.737Z",
       "sourceUrl": null
     },
-    "catalogNumber": 5
+    "catalogNumber": 5,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-deathscythe-hell",
@@ -1098,7 +1118,11 @@
       "publishedAt": "2026-11-29T19:55:08.367Z",
       "sourceUrl": null
     },
-    "catalogNumber": 6
+    "catalogNumber": 6,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-epyon",
@@ -1305,7 +1329,11 @@
       "publishedAt": "2026-11-29T19:55:09.076Z",
       "sourceUrl": null
     },
-    "catalogNumber": 7
+    "catalogNumber": 7,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-heavyarms",
@@ -1501,7 +1529,11 @@
         "sourceType": "user_screenshot_crop",
         "maxDimension": 100
       }
-    ]
+    ],
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-miss-sazabi",
@@ -1658,7 +1690,11 @@
       "publishedAt": "2026-11-29T19:55:10.633Z",
       "sourceUrl": null
     },
-    "catalogNumber": 9
+    "catalogNumber": 9,
+    "universeCode": "BUILD",
+    "universe": "Build 系列世界观",
+    "series": "高达 Build Fighters",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-x-maoh",
@@ -1823,7 +1859,11 @@
       "publishedAt": "2026-11-29T19:55:11.230Z",
       "sourceUrl": null
     },
-    "catalogNumber": 10
+    "catalogNumber": 10,
+    "universeCode": "BUILD",
+    "universe": "Build 系列世界观",
+    "series": "高达 Build Fighters",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-lightning-buster",
@@ -1988,7 +2028,11 @@
       "publishedAt": "2026-11-29T19:55:11.893Z",
       "sourceUrl": null
     },
-    "catalogNumber": 11
+    "catalogNumber": 11,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED Freedom",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gelgoog-marine",
@@ -2153,7 +2197,11 @@
       "publishedAt": "2026-11-29T19:55:12.624Z",
       "sourceUrl": null
     },
-    "catalogNumber": 12
+    "catalogNumber": 12,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 0083 星尘的回忆",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-jiyan",
@@ -2307,7 +2355,11 @@
       "publishedAt": "2026-11-29T19:55:13.395Z",
       "sourceUrl": null
     },
-    "catalogNumber": 13
+    "catalogNumber": 13,
+    "universeCode": "BUILD",
+    "universe": "Build 系列世界观",
+    "series": "高达 Build Divers",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gm-striker",
@@ -2472,7 +2524,11 @@
       "publishedAt": "2026-11-29T19:55:14.186Z",
       "sourceUrl": null
     },
-    "catalogNumber": 14
+    "catalogNumber": 14,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 MSV / 游戏衍生",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-stein",
@@ -2667,7 +2723,11 @@
         "sourceUrl": null,
         "maxDimension": 100
       }
-    ]
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 NT",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gm-command",
@@ -2835,7 +2895,11 @@
       "publishedAt": "2026-11-29T19:55:15.520Z",
       "sourceUrl": null
     },
-    "catalogNumber": 16
+    "catalogNumber": 16,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 0080 口袋里的战争",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gm-sniper",
@@ -3009,7 +3073,11 @@
       "publishedAt": "2026-11-29T19:55:16.142Z",
       "sourceUrl": null
     },
-    "catalogNumber": 17
+    "catalogNumber": 17,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 0080 口袋里的战争",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-f91",
@@ -3182,7 +3250,11 @@
       "publishedAt": "2026-11-29T19:55:16.894Z",
       "sourceUrl": null
     },
-    "catalogNumber": 18
+    "catalogNumber": 18,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 F91",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-leo",
@@ -3362,7 +3434,11 @@
       "publishedAt": "2026-11-29T19:55:17.553Z",
       "sourceUrl": null
     },
-    "catalogNumber": 19
+    "catalogNumber": 19,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "新机动战记高达 W",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-zaku-f2",
@@ -3536,7 +3612,11 @@
       "publishedAt": "2026-11-29T19:55:18.170Z",
       "sourceUrl": null
     },
-    "catalogNumber": 20
+    "catalogNumber": 20,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 0083 星尘的回忆",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "rg-unicorn",
@@ -3703,7 +3783,11 @@
       "publishedAt": "2026-11-29T19:55:18.790Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/jPAAAOSwuLdinDN6/s-l1600.webp"
     },
-    "catalogNumber": 21
+    "catalogNumber": 21,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 Unicorn",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "rg-zaku",
@@ -3862,7 +3946,11 @@
       "publishedAt": "2026-11-29T19:55:19.358Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/vW4AAOSwKophW6bQ/s-l1600.webp"
     },
-    "catalogNumber": 22
+    "catalogNumber": 22,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "rg-tallgeese",
@@ -4035,7 +4123,11 @@
       "publishedAt": "2026-11-29T19:55:20.351Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/y7gAAOSwZela8uht/s-l1600.webp"
     },
-    "catalogNumber": 23
+    "catalogNumber": 23,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "rg-tallgeese-3",
@@ -4194,7 +4286,11 @@
       "publishedAt": "2026-11-29T19:55:21.156Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/vtUAAeSwvi1oNC9o/s-l960.webp"
     },
-    "catalogNumber": 24
+    "catalogNumber": 24,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-sf",
@@ -4407,7 +4503,11 @@
         "sourceType": "user_screenshot_crop",
         "maxDimension": 100
       }
-    ]
+    ],
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED Destiny",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-sf-burst",
@@ -4576,7 +4676,11 @@
       "publishedAt": "2026-11-29T19:55:22.493Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/swMAAOSwZ8ZW96Ao/s-l1600.webp"
     },
-    "catalogNumber": 26
+    "catalogNumber": 26,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED Destiny",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-strike-iwsp",
@@ -4751,7 +4855,11 @@
       "publishedAt": "2026-11-29T19:55:23.223Z",
       "sourceUrl": null
     },
-    "catalogNumber": 27
+    "catalogNumber": 27,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "SEED MSV",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mgex-sf",
@@ -4940,7 +5048,11 @@
       "publishedAt": "2026-11-29T19:55:24.054Z",
       "sourceUrl": "https://cdn11.bigcommerce.com/s-gwt413yhqi/images/stencil/1280x1280/products/23283/37688/277444738__48780.1678929097.jpg?c=1"
     },
-    "catalogNumber": 28
+    "catalogNumber": 28,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED Destiny",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-altron",
@@ -5105,7 +5217,11 @@
       "publishedAt": "2026-11-29T19:55:24.702Z",
       "sourceUrl": null
     },
-    "catalogNumber": 29
+    "catalogNumber": 29,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-tallgeese-3",
@@ -5256,7 +5372,11 @@
       "publishedAt": "2026-11-29T19:55:25.300Z",
       "sourceUrl": null
     },
-    "catalogNumber": 30
+    "catalogNumber": 30,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-flugel",
@@ -5427,7 +5547,11 @@
       "publishedAt": "2026-11-29T19:55:25.889Z",
       "sourceUrl": null
     },
-    "catalogNumber": 31
+    "catalogNumber": 31,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz 败者们的荣光",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-roussette",
@@ -5591,7 +5715,11 @@
       "publishedAt": "2026-11-29T19:55:26.497Z",
       "sourceUrl": "https://m.media-amazon.com/images/I/81B4X2jui-L._AC_SL1500_.jpg"
     },
-    "catalogNumber": 32
+    "catalogNumber": 32,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz 败者们的荣光",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-sazabi-ka",
@@ -5774,7 +5902,11 @@
       "publishedAt": "2026-11-29T19:55:27.311Z",
       "sourceUrl": null
     },
-    "catalogNumber": 33
+    "catalogNumber": 33,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "逆袭的夏亚",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-hinu-ka",
@@ -5951,7 +6083,11 @@
       "publishedAt": "2026-11-29T19:55:27.947Z",
       "sourceUrl": null
     },
-    "catalogNumber": 34
+    "catalogNumber": 34,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "逆袭的夏亚 Beltorchika's Children",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-fa-unicorn-ka",
@@ -6117,7 +6253,11 @@
       "publishedAt": "2026-11-29T19:55:29.066Z",
       "sourceUrl": null
     },
-    "catalogNumber": 35
+    "catalogNumber": 35,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 Unicorn",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-wingzero-ka",
@@ -6314,7 +6454,11 @@
       "publishedAt": "2026-11-29T19:55:29.739Z",
       "sourceUrl": null
     },
-    "catalogNumber": 36
+    "catalogNumber": 36,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-wingzero-old",
@@ -6498,7 +6642,11 @@
       "publishedAt": "2026-11-29T19:55:30.412Z",
       "sourceUrl": null
     },
-    "catalogNumber": 37
+    "catalogNumber": 37,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-heavyarms-custom",
@@ -6668,7 +6816,11 @@
       "publishedAt": "2026-11-29T19:55:30.994Z",
       "sourceUrl": null
     },
-    "catalogNumber": 38
+    "catalogNumber": 38,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-wing-ew",
@@ -6830,7 +6982,11 @@
       "publishedAt": "2026-11-29T19:55:31.612Z",
       "sourceUrl": null
     },
-    "catalogNumber": 39
+    "catalogNumber": 39,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-tallgeese",
@@ -6990,7 +7146,11 @@
       "publishedAt": "2026-11-29T19:55:32.384Z",
       "sourceUrl": null
     },
-    "catalogNumber": 40
+    "catalogNumber": 40,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W Endless Waltz",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-buster",
@@ -7150,7 +7310,11 @@
       "publishedAt": "2026-11-29T19:55:33.003Z",
       "sourceUrl": null
     },
-    "catalogNumber": 41
+    "catalogNumber": 41,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-x",
@@ -7328,7 +7492,11 @@
       "publishedAt": "2026-11-29T19:55:33.657Z",
       "sourceUrl": null
     },
-    "catalogNumber": 42
+    "catalogNumber": 42,
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达 X",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-dx",
@@ -7519,7 +7687,11 @@
       "publishedAt": "2026-11-29T19:55:34.301Z",
       "sourceUrl": null
     },
-    "catalogNumber": 43
+    "catalogNumber": 43,
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达 X",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-griepe-new",
@@ -7701,7 +7873,11 @@
       "publishedAt": "2026-11-29T19:55:34.909Z",
       "sourceUrl": null
     },
-    "catalogNumber": 44
+    "catalogNumber": 44,
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达 X",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-griepe-old",
@@ -7869,7 +8045,11 @@
       "publishedAt": "2026-11-29T19:55:35.642Z",
       "sourceUrl": null
     },
-    "catalogNumber": 45
+    "catalogNumber": 45,
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达 X",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-barbatos-lupus",
@@ -8080,7 +8260,11 @@
       "publishedAt": "2026-11-29T19:55:36.428Z",
       "sourceUrl": "https://m.media-amazon.com/images/I/718DI3d0yoL._AC_SL1080_.jpg"
     },
-    "catalogNumber": 46
+    "catalogNumber": 46,
+    "universeCode": "PD",
+    "universe": "Post Disaster",
+    "series": "铁血的奥尔芬斯",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-virtue",
@@ -8240,7 +8424,11 @@
       "publishedAt": "2026-11-29T19:55:37.209Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/dHwAAOSwAVtjYoeL/s-l1600.webp"
     },
-    "catalogNumber": 47
+    "catalogNumber": 47,
+    "universeCode": "AD",
+    "universe": "Anno Domini",
+    "series": "机动战士高达 00",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "fm-aerial",
@@ -8395,7 +8583,11 @@
       "hash": "43b560b02bba7f349fb2a75bdcfbc3e4e71c12b6420dd850bbfc5efe428d5173",
       "publishedAt": "2026-11-29T20:12:49.821Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/sDAAAeSwSARn5uL1/s-l1600.webp"
-    }
+    },
+    "universeCode": "AS",
+    "universe": "Ad Stella",
+    "series": "水星的魔女",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "fm-lupus-rex",
@@ -8543,7 +8735,11 @@
       "publishedAt": "2026-11-29T19:55:37.890Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/8rUAAeSwerBoyAuG/s-l1600.webp"
     },
-    "catalogNumber": 49
+    "catalogNumber": 49,
+    "universeCode": "PD",
+    "universe": "Post Disaster",
+    "series": "铁血的奥尔芬斯",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-turn-a",
@@ -8717,7 +8913,11 @@
       "publishedAt": "2026-11-29T19:55:38.732Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/j7kAAeSwFU1qOlyj/s-l1600.webp"
     },
-    "catalogNumber": 50
+    "catalogNumber": 50,
+    "universeCode": "CC",
+    "universe": "Correct Century",
+    "series": "∀ 高达",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-qant-full-saber",
@@ -8889,7 +9089,11 @@
       "publishedAt": "2026-11-29T19:55:39.495Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/dqIAAOSw~SJcZ77h/s-l1600.webp"
     },
-    "catalogNumber": 51
+    "catalogNumber": 51,
+    "universeCode": "AD",
+    "universe": "Anno Domini",
+    "series": "高达 00V 战记",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-exia",
@@ -9053,7 +9257,11 @@
       "publishedAt": "2026-11-29T19:55:40.144Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/h~YAAOSw1lNmezYP/s-l1600.webp"
     },
-    "catalogNumber": 52
+    "catalogNumber": 52,
+    "universeCode": "AD",
+    "universe": "Anno Domini",
+    "series": "机动战士高达 00",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-xi",
@@ -9206,7 +9414,11 @@
       "publishedAt": "2026-11-29T19:55:40.831Z",
       "sourceUrl": null
     },
-    "catalogNumber": 53
+    "catalogNumber": 53,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "闪光的哈萨维",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-penelope",
@@ -9339,7 +9551,11 @@
       "publishedAt": "2026-11-29T19:55:41.586Z",
       "sourceUrl": "https://www.robotto.se/cdn/shop/files/68075.jpg?v=1787003648&width=3840"
     },
-    "catalogNumber": 54
+    "catalogNumber": 54,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "闪光的哈萨维",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-calibarn",
@@ -9480,7 +9696,11 @@
       "publishedAt": "2026-11-29T19:55:42.312Z",
       "sourceUrl": "https://www.robotto.se/cdn/shop/files/91390.jpg?v=1785360608&width=3840"
     },
-    "catalogNumber": 55
+    "catalogNumber": 55,
+    "universeCode": "AS",
+    "universe": "Ad Stella",
+    "series": "水星的魔女",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-aerial-rebuild",
@@ -9621,7 +9841,11 @@
       "publishedAt": "2026-11-29T19:55:42.969Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/T70AAOSw2x1n5iL6/s-l1600.webp"
     },
-    "catalogNumber": 56
+    "catalogNumber": 56,
+    "universeCode": "AS",
+    "universe": "Ad Stella",
+    "series": "水星的魔女",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-atlas",
@@ -9754,7 +9978,11 @@
       "publishedAt": "2026-11-29T19:55:43.591Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/jFYAAOSwef5jnXdl/s-l1600.webp"
     },
-    "catalogNumber": 57
+    "catalogNumber": 57,
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 Thunderbolt",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gself-perfect",
@@ -9896,7 +10124,11 @@
       "publishedAt": "2026-11-29T19:55:44.548Z",
       "sourceUrl": "https://i.ebayimg.com/images/g/~u0AAOSwkHtmvYVB/s-l1600.webp"
     },
-    "catalogNumber": 58
+    "catalogNumber": 58,
+    "universeCode": "RC",
+    "universe": "Regild Century",
+    "series": "高达 G之复国运动",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gquuuuuux",
@@ -10035,7 +10267,11 @@
     "imageUrl": "https://i.ebayimg.com/images/g/DMYAAOSweCNoXUUW/s-l1600.webp",
     "imageType": "external",
     "imageSource": "i.ebayimg.com",
-    "imageUpdatedAt": "2026-11-29T20:12:50.932Z"
+    "imageUpdatedAt": "2026-11-29T20:12:50.932Z",
+    "universeCode": "UC-ALT",
+    "universe": "Universal Century（平行世界）",
+    "series": "高达 GQuuuuuuX",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gusion-rebake-full-city",
@@ -10177,7 +10413,11 @@
       "hash": "604e20c5685bee57a810147dbea2be91ed0e0cfbdc8d6648336a3bb689678f45",
       "publishedAt": "2026-11-29T20:12:51.782Z",
       "sourceUrl": "https://www.bigrobots.co.uk/cdn/shop/files/Big_Robots_Rock_HG_Gundam_Gusion_Rebake_Full_City_1-144_1.webp?v=1774107975&width=3840"
-    }
+    },
+    "universeCode": "PD",
+    "universe": "Post Disaster",
+    "series": "铁血的奥尔芬斯",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-griepe-2025",
@@ -10372,7 +10612,11 @@
         "sourceType": "user_screenshot_crop",
         "maxDimension": 100
       }
-    ]
+    ],
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W G-UNIT",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-griepe-1997",
@@ -10514,7 +10758,11 @@
       "publishedAt": "2026-11-29T19:55:46.147Z",
       "sourceUrl": null
     },
-    "catalogNumber": 62
+    "catalogNumber": 62,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W G-UNIT",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-hydra",
@@ -10671,7 +10919,11 @@
       "publishedAt": "2026-11-29T19:55:46.868Z",
       "sourceUrl": null
     },
-    "catalogNumber": 63
+    "catalogNumber": 63,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W G-UNIT",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "mg-dynames",
@@ -10828,7 +11080,11 @@
       "publishedAt": "2026-11-29T19:55:47.577Z",
       "sourceUrl": null
     },
-    "catalogNumber": 64
+    "catalogNumber": 64,
+    "universeCode": "AD",
+    "universe": "Anno Domini",
+    "series": "机动战士高达 00",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-marchosias",
@@ -10970,7 +11226,11 @@
       "publishedAt": "2026-11-29T19:55:48.275Z",
       "sourceUrl": null
     },
-    "catalogNumber": 65
+    "catalogNumber": 65,
+    "universeCode": "PD",
+    "universe": "Post Disaster",
+    "series": "铁血的奥尔芬斯 Urdr-Hunt",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-aile-strike",
@@ -11120,7 +11380,11 @@
       "publishedAt": "2026-11-29T19:55:49.292Z",
       "sourceUrl": null
     },
-    "catalogNumber": 66
+    "catalogNumber": 66,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-dagger-l",
@@ -11262,7 +11526,11 @@
       "publishedAt": "2026-11-29T19:55:49.999Z",
       "sourceUrl": null
     },
-    "catalogNumber": 67
+    "catalogNumber": 67,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED Destiny",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-strike-noir",
@@ -11413,7 +11681,11 @@
       "publishedAt": "2026-11-29T19:55:50.810Z",
       "sourceUrl": null
     },
-    "catalogNumber": 68
+    "catalogNumber": 68,
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "SEED C.E.73 Stargazer",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "rg-epyon",
@@ -11566,7 +11838,11 @@
       "publishedAt": "2026-11-29T19:55:51.730Z",
       "sourceUrl": null
     },
-    "catalogNumber": 69
+    "catalogNumber": 69,
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "新机动战记高达 W",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-astaroth",
@@ -11697,7 +11973,11 @@
       "sourceFile": "IMG_8244.jpeg",
       "sourceType": "user_screenshot_crop",
       "maxDimension": 100
-    }
+    },
+    "universeCode": "PD",
+    "universe": "Post Disaster",
+    "series": "铁血的奥尔芬斯 月钢",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-dx",
@@ -11818,7 +12098,11 @@
       "sourceFile": "IMG_8243.jpeg",
       "sourceType": "user_screenshot_crop",
       "maxDimension": 100
-    }
+    },
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达 X",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-cal-re-a",
@@ -11940,7 +12224,11 @@
       "sourceFile": "IMG_8241.jpeg",
       "sourceType": "user_screenshot_crop",
       "maxDimension": 100
-    }
+    },
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED Freedom",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-tekkadan-complete",
@@ -12056,7 +12344,11 @@
       "sourceFile": "IMG_8240.jpeg",
       "sourceType": "user_screenshot_crop",
       "maxDimension": 100
-    }
+    },
+    "universeCode": "PD",
+    "universe": "Post Disaster",
+    "series": "铁血的奥尔芬斯",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-nemo-unicorn-desert",
@@ -12177,7 +12469,11 @@
       "sourceFile": "IMG_8238.jpeg",
       "sourceType": "user_screenshot_crop",
       "maxDimension": 100
-    }
+    },
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 Unicorn",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-dynames",
@@ -12279,7 +12575,11 @@
       "sourceUrl": null,
       "maxDimension": 100
     },
-    "imageStatus": "用户截图裁剪已归档"
+    "imageStatus": "用户截图裁剪已归档",
+    "universeCode": "AD",
+    "universe": "Anno Domini",
+    "series": "机动战士高达 00",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-chaos",
@@ -12401,7 +12701,11 @@
       "sourceUrl": null,
       "maxDimension": 100
     },
-    "imageStatus": "用户截图裁剪已归档"
+    "imageStatus": "用户截图裁剪已归档",
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED Destiny",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-vayeate-mercurius-suivant",
@@ -12515,7 +12819,11 @@
       "sourceUrl": null,
       "maxDimension": 100
     },
-    "imageStatus": "用户截图裁剪已归档"
+    "imageStatus": "用户截图裁剪已归档",
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W G-UNIT",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "hg-gm-sniper-ii-lido-wolf",
@@ -12628,7 +12936,11 @@
       "sourceUrl": null,
       "maxDimension": 100
     },
-    "imageStatus": "用户截图裁剪已归档"
+    "imageStatus": "用户截图裁剪已归档",
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 MSV / 游戏衍生",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   },
   {
     "id": "other-phantom-labor-1-60",
@@ -12729,6 +13041,10 @@
       "IMG_8169.jpeg"
     ],
     "imageStatus": "用户截图裁剪已归档",
-    "reviews": []
+    "reviews": [],
+    "universeCode": "PATLABOR",
+    "universe": "Patlabor",
+    "series": "机动警察",
+    "classificationStatus": "editorial_based_on_catalog_identity"
   }
 ]

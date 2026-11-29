@@ -48,3 +48,7 @@
 - 直接读取真实上传文件，裁剪模型包装或成品区域，排除买家头像、订单与其他个人信息；保持比例，优先最长边512px WebP，若工具传输限制需降低分辨率，明确报告。保留现有优质默认主图，新图另存；新款设置 publicImage。实际文件存 assets/models/<grade>/<id>/public-<SHA256前16位>.webp。
 - 从实际裁剪字节计算 SHA-256 和 Git blob SHA（SHA-1 of blob header + bytes）；使用 create_blob(base64) 上传并与本地 blob SHA 比较，禁止猜测或手工伪造字节。创建基于最新 main tree 的新 tree，将图片、catalog.json 及必要说明同一次 commit 发布；非强制更新 main，遇冲突重新读取。
 - 提交后重新读取 main 的 catalog 与每个新增图片文件，以远端 blob SHA 与本地预计算值比对；核实路径关联、编号唯一性及报价规则。仅创建 blob 不算发布成功。报告成功数、提交链接及任何未完成原因；不将仓库验证等同于 Pages 浏览器实测。
+
+## 世界观与作品系列
+
+每条模型记录维护 `universeCode`、`universe`、`series` 与 `classificationStatus`。按具体模型版本所属作品分类，不按原型机强行归类（例如 Build Fighters 的 X Maoh 不属于 AW）。平行 UC 单列；非高达作品独立分类。新增模型时同步填写；不确定时标记待核实。网页支持世界观、作品系列与等级组合筛选，以及分类排序、搜索、详情和并排比较。现有分类为基于目录身份的编辑整理，非逐条官方来源核验。
