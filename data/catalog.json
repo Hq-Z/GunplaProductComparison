@@ -2127,7 +2127,7 @@
     "score": 7.8,
     "scoreStatus": "暂定主观评分",
     "officialJPY": 1870,
-    "officialStatus": "万代官方商店标价（含税）；库存未确认",
+    "officialStatus": "万代官方商品目录含税标价",
     "images": [],
     "prices": [
       {
@@ -2168,7 +2168,7 @@
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8195.jpeg",
     "officialTax": "included",
-    "officialSource": "https://online.bandai-hobby.net/products/search?page=16&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
     "officialPriceHistory": [
       {
         "amount": 1650,
@@ -2185,12 +2185,20 @@
         "type": "official shop listing",
         "date": "2026-11-29",
         "source": "https://online.bandai-hobby.net/products/search?page=16&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      },
+      {
+        "amount": 1870,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
+        "retrievedAt": "2026-11-29"
       }
     ],
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
         "sourceType": "legacy_catalog",
@@ -2201,19 +2209,29 @@
         "retrievedAt": null
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "sourceUrl": "https://online.bandai-hobby.net/products/search?page=16&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
-        "retrievedAt": null,
-        "status": "legacy_not_reverified"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_listing"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       }
-    }
+    },
+    "releaseDate": "2010-02-25"
   },
   {
     "id": "rg-unicorn",
@@ -4628,13 +4646,13 @@
   {
     "id": "hg-griepe-new",
     "grade": "HG",
-    "name": "维萨戈高达（红色成品图，版本待确认）",
-    "en": "Gundam Virsago (edition unconfirmed)",
-    "year": null,
+    "name": "维萨戈高达（2026新版 1/144）",
+    "en": "Gundam Virsago (2026 HG 1/144)",
+    "year": 2026,
     "yearStatus": "版本待确认",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 3190,
+    "officialStatus": "官方发售公告含税价",
     "images": [],
     "prices": [
       {
@@ -4659,10 +4677,10 @@
         "condition": "未核实",
         "source": "IMG_8232.jpeg",
         "provenance": {
-          "sourceType": "user_or_legacy_record",
-          "sourceUrl": null,
-          "observedAt": null,
-          "retrievedAt": null
+          "sourceType": "user_screenshot",
+          "evidence": "IMG_8232.jpeg",
+          "retrievedAt": "2026-11-29",
+          "observedAt": null
         }
       }
     ],
@@ -4685,46 +4703,83 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.gundam-base.net/staffblog/82061.html",
+        "sourceType": "official_listing_and_user_screenshot",
+        "evidence": "IMG_8232.jpeg",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.gundam-base.net/staffblog/82061.html",
+        "sourceType": "official_listing_and_user_screenshot",
+        "evidence": "IMG_8232.jpeg",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.gundam-base.net/staffblog/82061.html",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
       },
       "officialJPY": {
-        "status": "edition_unresolved",
+        "sourceUrl": "https://www.gundam-base.net/staffblog/82061.html",
         "retrievedAt": "2026-11-29",
-        "attemptedSources": [
-          "https://manual.bandai-hobby.net/menus/detail/5710",
-          "https://www.bandaispirits.co.jp/products/calendar/?month_frm=08&year_frm=1996",
-          "https://online.bandai-hobby.net/products/202612_shipping/?page=1"
-        ],
-        "reason": "2026 HG 1/144 3190 JPY and 1996 1/100 1980 JPY are distinct kits; existing screenshots need identity confirmation before assigning price"
+        "status": "verified_official",
+        "priceType": "official_launch"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.gundam-base.net/staffblog/82061.html",
+        "retrievedAt": "2026-11-29",
+        "precision": "day",
+        "status": "published"
+      },
+      "scale": {
+        "sourceUrl": "https://www.gundam-base.net/staffblog/82061.html",
+        "sourceType": "official_listing_and_user_screenshot",
+        "evidence": "IMG_8232.jpeg",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "identity": {
+        "sourceType": "user_screenshot",
+        "evidence": "IMG_8232.jpeg",
+        "retrievedAt": "2026-11-29",
+        "note": "Original Pinduoduo listing explicitly states scale; stable model ID preserved for local image associations"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://www.gundam-base.net/staffblog/82061.html",
+    "officialPriceHistory": [
+      {
+        "amount": 3190,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_launch",
+        "source": "https://www.gundam-base.net/staffblog/82061.html",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "2026-10-31",
+    "scale": "1/144"
   },
   {
     "id": "hg-griepe-old",
     "grade": "HG",
-    "name": "维萨戈高达（旧盒绘）",
-    "en": "Gundam Virsago (old box)",
-    "year": null,
+    "name": "维萨戈高达（1996旧版 1/100）",
+    "en": "Gundam Virsago (1996 HG 1/100)",
+    "year": 1996,
     "yearStatus": "版本待确认",
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 2530,
+    "officialStatus": "2026年11月官方再版含税价",
     "images": [],
     "prices": [
       {
@@ -4735,10 +4790,10 @@
         "condition": "未核实",
         "source": "IMG_8233.jpeg",
         "provenance": {
-          "sourceType": "user_or_legacy_record",
-          "sourceUrl": null,
-          "observedAt": null,
-          "retrievedAt": null
+          "sourceType": "user_screenshot",
+          "evidence": "IMG_8233.jpeg",
+          "retrievedAt": "2026-11-29",
+          "observedAt": null
         }
       }
     ],
@@ -4761,35 +4816,72 @@
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
-        "status": "legacy_not_reverified"
+        "status": "price_verified_official"
       },
       "name": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://online.bandai-hobby.net/products/202611_shipping/?page=6",
+        "sourceType": "official_listing_and_user_screenshot",
+        "evidence": "IMG_8233.jpeg",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "grade": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://online.bandai-hobby.net/products/202611_shipping/?page=6",
+        "sourceType": "official_listing_and_user_screenshot",
+        "evidence": "IMG_8233.jpeg",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
       },
       "year": {
-        "sourceType": "legacy_catalog",
-        "retrievedAt": null
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/calendar/?month_frm=08&year_frm=1996",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "published"
       },
       "officialJPY": {
-        "status": "edition_unresolved",
+        "sourceUrl": "https://online.bandai-hobby.net/products/202611_shipping/?page=6",
         "retrievedAt": "2026-11-29",
-        "attemptedSources": [
-          "https://manual.bandai-hobby.net/menus/detail/5710",
-          "https://www.bandaispirits.co.jp/products/calendar/?month_frm=08&year_frm=1996",
-          "https://online.bandai-hobby.net/products/202612_shipping/?page=1"
-        ],
-        "reason": "2026 HG 1/144 3190 JPY and 1996 1/100 1980 JPY are distinct kits; existing screenshots need identity confirmation before assigning price"
+        "status": "verified_official",
+        "priceType": "official_reissue_2026"
       },
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/calendar/?month_frm=08&year_frm=1996",
+        "retrievedAt": "2026-11-29",
+        "precision": "month",
+        "status": "published"
+      },
+      "scale": {
+        "sourceUrl": "https://online.bandai-hobby.net/products/202611_shipping/?page=6",
+        "sourceType": "official_listing_and_user_screenshot",
+        "evidence": "IMG_8233.jpeg",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "identity": {
+        "sourceType": "user_screenshot",
+        "evidence": "IMG_8233.jpeg",
+        "retrievedAt": "2026-11-29",
+        "note": "Original Pinduoduo listing explicitly states scale; stable model ID preserved for local image associations"
       }
-    }
+    },
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/202611_shipping/?page=6",
+    "officialPriceHistory": [
+      {
+        "amount": 2530,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_reissue_2026",
+        "source": "https://online.bandai-hobby.net/products/202611_shipping/?page=6",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "releaseDate": "1996-08",
+    "scale": "1/100"
   },
   {
     "id": "mg-barbatos-lupus",
