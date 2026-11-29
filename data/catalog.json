@@ -1701,7 +1701,11 @@
       "box": "assets/models/mg/mg-roussette/box.webp"
     },
     "interest": "历史价格比较",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "imageUrl": "https://m.media-amazon.com/images/I/81B4X2jui-L._AC_SL1500_.jpg",
+    "imageType": "external",
+    "imageSource": "m.media-amazon.com",
+    "imageUpdatedAt": "2026-11-29T17:48:55.431Z"
   },
   {
     "id": "mg-sazabi-ka",
