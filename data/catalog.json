@@ -9567,7 +9567,28 @@
     "officialJPY": 2200,
     "officialStatus": "官方首发定价（含税），不代表现行再版价",
     "images": [],
-    "prices": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "社区投稿服务器时间（原始 ISO 时间见 submittedAt；并非商品上架或成交时间）",
+        "submittedAt": "2026-11-29T22:11:21.038425Z",
+        "platform": "淘宝",
+        "currency": "CNY",
+        "amount": 71,
+        "condition": "普通售价",
+        "contributor": "leo",
+        "submissionId": "23112b37-e6bd-4dfc-88ca-b6629e0393d1",
+        "source": "社区报价 · 管理员人工采纳",
+        "provenance": {
+          "sourceType": "community_submission",
+          "sourceReference": "Supabase price_submissions/23112b37-e6bd-4dfc-88ca-b6629e0393d1",
+          "observedAt": "2026-11-29T22:11:21.038425Z",
+          "verification": "user_approved_without_external_price_verification",
+          "approval": "explicit_owner_approval",
+          "externalSourceUrlStoredPrivately": true
+        }
+      }
+    ],
     "assessment": "待核实",
     "assessmentStatus": "待核实",
     "interest": "此前推荐清单，未确认购买意向",

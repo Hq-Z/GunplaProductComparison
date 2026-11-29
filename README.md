@@ -58,6 +58,14 @@
 - 公共端点：`https://hmambzewodzejdbxarjv.supabase.co`，前端只使用 publishable key；绝不放入 service_role/secret key。正式主数据库仍为 GitHub `data/catalog.json`。
 - `public.price_submissions`：匿名用户只能 INSERT，且状态固定为 pending；SELECT/UPDATE/DELETE 不开放给匿名或普通认证用户。服务端启用 RLS、检查约束；管理员经 Supabase 授权后台审核。
 - 投稿包含 `model_id`、`catalog_number`、`username`、`platform`、`amount`、`condition`、`source_url`、`note`。链接、用户名、说明可选；只有人民币平台报价；二手、预售、券后价需区分，不能当普通售价。
-- Agent 审核：先读取待审核投稿，逐条核查 GP 型号/版本、金额来源、日期、优惠条件及异常值；没有证据的投稿仍可保存，但不得直接作为正式最优价格。审核通过后保留原始报价，并按现有最低最新规则追加进 GitHub prices，核实再读。最后标记 approved/rejected/needs_evidence 及审核说明。不要盲目批量批准。
+- **人工审核，Agent 只整理、不自主采纳**：读取所有待审核投稿，给管理员汇总 GP 型号/版本、原始投稿用户名、价格、平台、价格类型、投稿服务器时间、提交的原始商品链接（仅后台审核展示），以及链接可访问性和重复/异常提示；链接可为空。由管理员人工决定 approve/reject/needs_evidence。除非管理员明确批准该条记录，Agent 不得据此更新正式 prices。管理员明确批准后，即使外部价格页面无法访问，也可按人工采纳记录（不得声称外部核验）。
+- 正式采纳时：保留 Supabase 原始投稿与审核记录，向对应 GitHub catalog.json prices 追加一条记录，保留 date、精确 submittedAt ISO 时间、platform、amount、condition、contributor（将全角用户名 NFKC 规范化以供展示）、submissionId 和人工审批来源；没有审核到的字段不得猜测。防重复通过 submissionId 判断，不删除历史报价。发布后复读 GitHub 校验，再同步 Supabase status=approved 和 reviewed_at/review_note；如果 GitHub 提交失败不得标记通过。如果 Supabase 更新失败，明确报告并安排补偿同步。
+- 网站公开显示：模型平台报价历史中展示金额、平台、价格类型、贡献用户名、原始投稿时间（网页按 Europe/Stockholm 格式化）、采纳性质；**不要向公开 GitHub 数据或网页输出商品直链**。具体商品链接只留在私有 Supabase 投稿行，供管理员按需人工检查。
+- **费用约束**：本项目不得调用 TinyFish 或其他需要额外付费的自动浏览、Agent 搜索、验证、订阅服务；不要发起充值或订阅。外部来源无法免费验证时注明未核验，交由人工决定；用户同意的数据可直接人工采纳，不强迫增加商品截图或付费查询。
 - 用户提交后只显示感谢消息，不公开未审核报价。公开网页使用小于等于 60 秒本地节流及蜜罐字段作为基本防误触措施；**这些不是可靠服务端反滥用防护**，在公开推广之前须增加服务器端速率限制、Captcha/Turnstile 或更严格防滥用策略。
 - `public.health_probe()` 是只读健康检查 RPC，不产生虚构模型和价格。GitHub Actions 可按计划请求该 API 检查连接；Supabase Free 暂停策略不保证能靠定时请求永久规避。
+
+### 人工采纳记录 · 2026-11-29
+
+- 投稿 UUID `23112b37-e6bd-4dfc-88ca-b6629e0393d1`，GP-055 `hg-calibarn`；淘宝 ¥71.00 普通售价；贡献者 `leo`（原投稿全角 `ｌｅｏ`），服务器投稿时间 `2026-11-29T22:11:21.038425Z`。
+- 已由管理员在会话中明确 approve；淘宝页面登录墙导致**未经外部价格核实**，属于人工采纳。商品 URL 仅在 Supabase 后台留存，公开数据库引用 UUID 不公开原始商品 URL。
