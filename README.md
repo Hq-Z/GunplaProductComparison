@@ -1,7 +1,38 @@
 # Gunpla Lab · 高达模型比较
 
-[**打开模型比较网站 / Open dashboard**](https://hq-z.github.io/GunplaProductComparison/)
+[打开模型比较网站](https://hq-z.github.io/GunplaProductComparison/)
 
-网站需先启用 GitHub Pages。Settings → Pages → Deploy from a branch → main → / (root) → Save。
+## 工作分工
 
-更新 main 分支后自动部署。模型资料及历史价格位于 `data/catalog.json`，图片位于 `assets/`。评分暂定，官方价格待核实。
+- 网页：搜索、比较、详情、上传/裁剪图片、认证后同步图片。
+- ChatGPT / Agent：直接读取并维护 GitHub 的 `data/catalog.json`，新增模型、更新报价、核实官方价格、评测与再版资料。
+- GitHub main：唯一公共主数据库；Pages 从 main 根目录部署。提交历史用于版本追溯。
+- IndexedDB：当前设备图片编辑区与缓存，不是公共数据库。旧图片包仅供迁移。不要清除浏览器数据来解决同步提示。
+
+## 数据结构与维护规则（供 Agent 使用）
+
+先读取最新 main 的 catalog 和本说明，不要依赖旧聊天记录覆盖最新文件。目录为 JSON 数组，每条记录的 `id` 永久稳定。新增前按 identity 的 productLine、scale、modelCode、edition、JAN 等核对，不能仅凭机体编号判断同款。不同版本、比例、限定版分别记录；禁止改旧 ID 或覆盖无关字段。
+
+- identity：中英日全名、机体编号、系列、比例、版本、系列号、JAN。janCandidate 不是已核实条码；未知字段留空，区分整理与官方核实。
+- prices：追加用户报价，保留历史，记录平台、币种、金额、日期及其精度、来源；未知不得猜测。
+- officialJPY / officialTax / officialSource / referencePricing：最近已生效且有证据的再版含税价优先，否则最近可取得的官方标价。计划与实际发售区分；不要以检索日期冒充生效日期。同步更新这些字段，避免四算基准不一致。
+- officialPriceHistory / reissues / designRevisions：保留历史记录及来源；未找到再版不等于从未再版。
+- provenance：字段级真实来源 URL、查询日期、证据性质与状态。不要凭空生成网页、条码、日期或声称完成核实。
+- reviewDigest / reviews：具体实拼优缺点、购买建议（注明编辑推论）、评测原文链接、查询日期；个人体验不代表普遍质量。不可把通用描述当实测或将外部不同评分尺度混用。
+- publicImage：已发布图片路径、SHA-256 内容指纹、发布时间与原始来源；实际 WebP 位于 assets/models/。保留原有图片字段与本地 ID 关联。pendingImageReview 标记版本冲突，未经核实不得作为普通版默认图。
+
+四算 = 日本含税参考价 × 0.04；溢价 = (CNY报价 / 四算 - 1) × 100%；价格指数 = 四算 / CNY报价 × 100。结构评分独立。
+
+## Agent 提交检查
+
+1. 获取最新 catalog、文件 SHA，精确定位记录。
+2. 对用户要求的全部型号完成检索，写入实际支持的信息；未完成逐项列原因。
+3. 最小字段合并，保留其他模型、图片与历史；检查唯一 ID、重复身份、数据类型、价格和来源。
+4. 使用当前文件 SHA 提交，遇冲突重新读取，禁止强制覆盖。
+5. 报告实际提交 SHA、更新数量、失败项目和未核实信息。网页代码修改先做语法和相关逻辑测试，不把语法测试当浏览器实测。
+
+## 图片发布
+
+网页同步使用仅限此仓库 Contents 读写的 fine-grained GitHub token，仅保留于当前页面内存。不得把 token 写入文件或聊天。图片和目录同一非强制 Git 提交；公开仓库只发布有权公开使用的图。跨域下载失败或版本冲突时保留本地编辑，不发布错误图片。手机刷新读取 Pages 发布版本，可能有部署延迟。
+
+旧版遗留非图片修改会保留并提示具体模型，须先由 Agent 核对，不自动提交或删除。
