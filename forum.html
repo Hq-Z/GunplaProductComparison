@@ -46,7 +46,7 @@ function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.te
 function dt(v){return new Intl.DateTimeFormat('zh-CN',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(v))}
 function labelFor(id){return state.profiles[id]?.username||'同好'}
 function categoryFilter(){return topics.filter(t=>!state.category||t.category===state.category)}
-async function getProfiles(){state.profiles={};state.profile=null;if(!state.session?.user?.id)return;const d=await request('/rest/v1/forum_profiles?select=user_id,username,level,is_admin,is_banned&limit=1000');state.profiles=Object.fromEntries((d||[]).map(x=>[x.user_id,x]));state.profile=state.profiles[state.session.user.id]||null}
+async function getProfiles(){state.profiles={};state.profile=null;if(!state.session?.user?.id)return;const d=await request('/rest/v1/forum_profiles?select=user_id,username,level,is_admin,is_banned&user_id=eq.'+encodeURIComponent(state.session.user.id)+'&limit=1');state.profile=d?.[0]||null;if(!state.profile)return;const names=await request('/rest/v1/rpc/forum_display_names',{method:'POST',body:'{}'});state.profiles=Object.fromEntries((names||[]).map(x=>[x.user_id,x]));state.profiles[state.profile.user_id]=state.profile}
 function quota(){let n=0,m=0,now=new Date(),start=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());for(const t of topics)if(t.author_id===state.profile?.user_id&&new Date(t.created_at).getTime()>=start){n++;m++}return {n,m}}
 function visibleChars(value){return Array.from(value.trim()).length}
 function minimumChars(isReply){return state.profile?.is_admin?1:isReply?5:10}
