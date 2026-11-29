@@ -11514,9 +11514,9 @@
     "scale": "1/144",
     "year": 2016,
     "score": null,
-    "officialJPY": null,
-    "officialTax": null,
-    "officialStatus": "截图没有日本参考价；本次未检索",
+    "officialJPY": 1320,
+    "officialTax": "included",
+    "officialStatus": "万代官方含税目录价；再版记录另列",
     "prices": [
       {
         "date": "2026-11-29",
@@ -11554,10 +11554,41 @@
       "edition": "普通版",
       "jan": null,
       "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
-      "compiledAt": "2026-11-29"
+      "compiledAt": "2026-11-29",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
+      "janCandidate": "4549660075912"
     },
-    "officialPriceHistory": [],
-    "reissues": [],
+    "officialPriceHistory": [
+      {
+        "amount": 1100,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "older_official_page_snapshot",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
+        "retrievedAt": "2026-11-29",
+        "note": "旧网页快照显示1100；较新索引与2026再版支持1320"
+      },
+      {
+        "amount": 1320,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-03-23",
+        "amount": 1320,
+        "currency": "JPY",
+        "tax": "included",
+        "sourceUrl": "https://spotgeeks.news/archives/1518",
+        "retrievedAt": "2026-11-29",
+        "status": "retailer_schedule_listed",
+        "note": "公开再版计划或报道，未独立确认实际到货"
+      }
+    ],
     "reviews": [],
     "detailResearch": {
       "status": "not_requested_this_update"
@@ -11566,13 +11597,35 @@
       "identity": {
         "sourceType": "user_screenshot",
         "retrievedAt": "2026-11-29"
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_listing"
       }
     },
     "imageReference": "IMG_8244.jpeg",
     "userScreenshotSources": [
       "IMG_8244.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
+    "referencePricing": {
+      "amount": 1320,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075912000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_product_listing",
+      "status": "verified_official",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "releaseDate": "2016-05-13"
   },
   {
     "id": "hg-dx",
@@ -11583,9 +11636,9 @@
     "scale": "1/144",
     "year": 2013,
     "score": null,
-    "officialJPY": null,
-    "officialTax": null,
-    "officialStatus": "截图没有日本参考价；本次未检索",
+    "officialJPY": 2090,
+    "officialTax": "included",
+    "officialStatus": "万代官方含税目录价；再版记录另列",
     "prices": [
       {
         "date": "2026-11-29",
@@ -11618,14 +11671,36 @@
       "productLine": "HGAW",
       "scale": "1/144",
       "modelCode": "GX-9901-DX",
-      "seriesNumber": null,
+      "seriesNumber": 163,
       "edition": "1/144 普通版",
       "jan": null,
       "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
-      "compiledAt": "2026-11-29"
+      "compiledAt": "2026-11-29",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836649000",
+      "janCandidate": "4543112836649"
     },
-    "officialPriceHistory": [],
-    "reissues": [],
+    "officialPriceHistory": [
+      {
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836649000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-09-03",
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "sourceUrl": "https://harmonizers-jp.com/gunpla-restock-daily-calender-september-2026/",
+        "retrievedAt": "2026-11-29",
+        "status": "retailer_schedule_listed",
+        "note": "公开再版计划或报道，未独立确认实际到货"
+      }
+    ],
     "reviews": [],
     "detailResearch": {
       "status": "not_requested_this_update"
@@ -11634,13 +11709,35 @@
       "identity": {
         "sourceType": "user_screenshot",
         "retrievedAt": "2026-11-29"
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836649000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836649000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_listing"
       }
     },
     "imageReference": "IMG_8243.jpeg",
     "userScreenshotSources": [
       "IMG_8243.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836649000",
+    "referencePricing": {
+      "amount": 2090,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836649000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_product_listing",
+      "status": "verified_official",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "releaseDate": "2013-10-11"
   },
   {
     "id": "hg-cal-re-a",
@@ -11649,11 +11746,11 @@
     "en": "Black Knight Squad Cal-re.A",
     "grade": "HG",
     "scale": "1/144",
-    "year": null,
+    "year": 2024,
     "score": null,
-    "officialJPY": null,
-    "officialTax": null,
-    "officialStatus": "截图没有日本参考价；本次未检索",
+    "officialJPY": 4070,
+    "officialTax": "included",
+    "officialStatus": "万代官方含税目录价；再版记录另列",
     "prices": [
       {
         "date": "2026-11-29",
@@ -11691,10 +11788,32 @@
       "edition": "普通版",
       "jan": null,
       "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
-      "compiledAt": "2026-11-29"
+      "compiledAt": "2026-11-29",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102674142000",
+      "janCandidate": "4573102674142"
     },
-    "officialPriceHistory": [],
-    "reissues": [],
+    "officialPriceHistory": [
+      {
+        "amount": 4070,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102674142000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-09",
+        "amount": 4070,
+        "currency": "JPY",
+        "tax": "included",
+        "sourceUrl": "https://harmonizers-jp.com/gunpla-all-reprint-lists-2026/",
+        "retrievedAt": "2026-11-29",
+        "status": "retailer_schedule_listed",
+        "note": "公开再版计划或报道，未独立确认实际到货"
+      }
+    ],
     "reviews": [],
     "detailResearch": {
       "status": "not_requested_this_update"
@@ -11703,13 +11822,35 @@
       "identity": {
         "sourceType": "user_screenshot",
         "retrievedAt": "2026-11-29"
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102674142000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102674142000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_listing"
       }
     },
     "imageReference": "IMG_8241.jpeg",
     "userScreenshotSources": [
       "IMG_8241.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102674142000",
+    "referencePricing": {
+      "amount": 4070,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102674142000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_product_listing",
+      "status": "verified_official",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "releaseDate": "2024-10-26"
   },
   {
     "id": "hg-tekkadan-complete",
@@ -11720,9 +11861,9 @@
     "scale": "1/144",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialTax": null,
-    "officialStatus": "截图没有日本参考价；本次未检索",
+    "officialJPY": 7700,
+    "officialTax": "included",
+    "officialStatus": "万代官方含税目录价；再版记录另列",
     "prices": [
       {
         "date": "2026-11-29",
@@ -11760,10 +11901,32 @@
       "edition": "Premium Bandai 多机套装",
       "jan": null,
       "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
-      "compiledAt": "2026-11-29"
+      "compiledAt": "2026-11-29",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102641410000",
+      "janCandidate": "4573102641410"
     },
-    "officialPriceHistory": [],
-    "reissues": [],
+    "officialPriceHistory": [
+      {
+        "amount": 7700,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102641410000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-06",
+        "amount": 7700,
+        "currency": "JPY",
+        "tax": "included",
+        "sourceUrl": "https://hobby.watch.impress.co.jp/docs/news/2086060.html",
+        "retrievedAt": "2026-11-29",
+        "status": "retailer_schedule_listed",
+        "note": "公开再版计划或报道，未独立确认实际到货"
+      }
+    ],
     "reviews": [],
     "detailResearch": {
       "status": "not_requested_this_update"
@@ -11772,13 +11935,29 @@
       "identity": {
         "sourceType": "user_screenshot",
         "retrievedAt": "2026-11-29"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102641410000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_listing"
       }
     },
     "imageReference": "IMG_8240.jpeg",
     "userScreenshotSources": [
       "IMG_8240.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102641410000",
+    "referencePricing": {
+      "amount": 7700,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102641410000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_product_listing",
+      "status": "verified_official",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    }
   },
   {
     "id": "hg-nemo-unicorn-desert",
@@ -11787,11 +11966,11 @@
     "en": "Nemo (Unicorn Desert Color Ver.)",
     "grade": "HG",
     "scale": "1/144",
-    "year": null,
+    "year": 2013,
     "score": null,
-    "officialJPY": null,
-    "officialTax": null,
-    "officialStatus": "截图没有日本参考价；本次未检索",
+    "officialJPY": 1870,
+    "officialTax": "included",
+    "officialStatus": "万代官方含税目录价；再版记录另列",
     "prices": [
       {
         "date": "2026-11-29",
@@ -11824,14 +12003,36 @@
       "productLine": "HGUC",
       "scale": "1/144",
       "modelCode": "MSA-003",
-      "seriesNumber": null,
+      "seriesNumber": 164,
       "edition": "Unicorn Desert Color Ver.",
       "jan": null,
       "identityStatus": "based_on_user_screenshot_and_known_designation; not independently verified",
-      "compiledAt": "2026-11-29"
+      "compiledAt": "2026-11-29",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112757784000",
+      "janCandidate": "4543112757784"
     },
-    "officialPriceHistory": [],
-    "reissues": [],
+    "officialPriceHistory": [
+      {
+        "amount": 1870,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112757784000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2025-12-11",
+        "amount": 1870,
+        "currency": "JPY",
+        "tax": "included",
+        "sourceUrl": "https://blog.toyget.com/entry/2025/12/08/181727",
+        "retrievedAt": "2026-11-29",
+        "status": "retailer_schedule_listed",
+        "note": "公开再版计划或报道，未独立确认实际到货"
+      }
+    ],
     "reviews": [],
     "detailResearch": {
       "status": "not_requested_this_update"
@@ -11840,12 +12041,34 @@
       "identity": {
         "sourceType": "user_screenshot",
         "retrievedAt": "2026-11-29"
+      },
+      "releaseDate": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112757784000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official"
+      },
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112757784000",
+        "retrievedAt": "2026-11-29",
+        "status": "verified_official",
+        "priceType": "official_product_listing"
       }
     },
     "imageReference": "IMG_8238.jpeg",
     "userScreenshotSources": [
       "IMG_8238.jpeg"
     ],
-    "imageStatus": "用户截图已收到，公共图片文件尚未上传"
+    "imageStatus": "用户截图已收到，公共图片文件尚未上传",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112757784000",
+    "referencePricing": {
+      "amount": 1870,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112757784000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_product_listing",
+      "status": "verified_official",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "releaseDate": "2013-11-16"
   }
 ]
