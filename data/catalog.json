@@ -1,0 +1,462 @@
+[
+  {
+    "id": "mg-freedom-2",
+    "grade": "MG",
+    "name": "自由 2.0",
+    "en": "Freedom Ver.2.0",
+    "year": 2016,
+    "score": 8.8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 195,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "mg-wing-proto",
+    "grade": "MG",
+    "name": "飞翼零式原型机",
+    "en": "Wing Gundam Proto Zero EW",
+    "year": 2013,
+    "score": 8.2,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 194.9,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "mg-jegan",
+    "grade": "MG",
+    "name": "杰刚",
+    "en": "Jegan",
+    "year": 2018,
+    "score": 8.2,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 176.99,
+        "condition": "盒压",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "mg-mkii",
+    "grade": "MG",
+    "name": "白兔 Mk-II 2.0",
+    "en": "Gundam Mk-II AEUG",
+    "year": 2005,
+    "score": 8.5,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 178,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "mg-deathscythe",
+    "grade": "MG",
+    "name": "死神 EW",
+    "en": "Deathscythe EW",
+    "year": 2010,
+    "score": 7.8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 124,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "mg-deathscythe-hell",
+    "grade": "MG",
+    "name": "地狱死神 EW",
+    "en": "Deathscythe Hell EW",
+    "year": 2011,
+    "score": 7.8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 199,
+        "condition": "盒损",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "mg-epyon",
+    "grade": "MG",
+    "name": "魔鬼 EW",
+    "en": "Epyon EW",
+    "year": 2011,
+    "score": 8.3,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 153.9,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "mg-heavyarms",
+    "grade": "MG",
+    "name": "重炮手 EW",
+    "en": "Heavyarms EW",
+    "year": 2012,
+    "score": 8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 141.3,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-miss-sazabi",
+    "grade": "HG",
+    "name": "淑女沙扎比",
+    "en": "Miss Sazabi",
+    "year": 2014,
+    "score": 6.5,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 88,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-x-maoh",
+    "grade": "HG",
+    "name": "X魔王",
+    "en": "Gundam X Maoh",
+    "year": 2013,
+    "score": 7,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 75,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-lightning-buster",
+    "grade": "HG",
+    "name": "闪电暴风",
+    "en": "Lightning Buster",
+    "year": 2024,
+    "score": 8.8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 65,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-gelgoog-marine",
+    "grade": "HG",
+    "name": "勇士海军陆战队",
+    "en": "Gelgoog Marine",
+    "year": 2000,
+    "score": 5.8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 47,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-jiyan",
+    "grade": "HG",
+    "name": "激炎双头龙",
+    "en": "Jiyan Altron",
+    "year": 2018,
+    "score": 7.5,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 77,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-gm-striker",
+    "grade": "HG",
+    "name": "强袭吉姆",
+    "en": "GM Striker",
+    "year": 2006,
+    "score": 6.8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 58,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-stein",
+    "grade": "HG",
+    "name": "原石新安洲 NT",
+    "en": "Sinanju Stein Narrative",
+    "year": 2018,
+    "score": 8.2,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 93,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-gm-command",
+    "grade": "HG",
+    "name": "指挥官吉姆",
+    "en": "GM Command",
+    "year": 2004,
+    "score": 6.2,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 44.5,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-gm-sniper",
+    "grade": "HG",
+    "name": "狙击吉姆 II",
+    "en": "GM Sniper II",
+    "year": 2012,
+    "score": 7.5,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 66.5,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-f91",
+    "grade": "HG",
+    "name": "F91",
+    "en": "Gundam F91",
+    "year": 2013,
+    "score": 7.3,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 62,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-leo",
+    "grade": "HG",
+    "name": "里奥",
+    "en": "Leo",
+    "year": 2018,
+    "score": 8.2,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 53,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  },
+  {
+    "id": "hg-zaku-f2",
+    "grade": "HG",
+    "name": "扎古 II F2",
+    "en": "Zaku II F2",
+    "year": 2010,
+    "score": 7.8,
+    "scoreStatus": "暂定主观评分",
+    "officialJPY": null,
+    "officialStatus": "待核实",
+    "images": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "聊天记录日期，截图未显示日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 68.8,
+        "condition": "未注明",
+        "source": "用户截图"
+      }
+    ]
+  }
+]
