@@ -2349,7 +2349,16 @@
     "officialJPY": 7150,
     "officialStatus": "此前对话记录的日本含税定价，原始来源待复核",
     "images": [],
-    "prices": [],
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "currency": "CNY",
+        "amount": 225,
+        "platform": "平台未注明",
+        "condition": "未注明",
+        "source": "用户提供的平台报价"
+      }
+    ],
     "assessment": "待核实",
     "assessmentStatus": "待核实",
     "interest": "此前推荐清单，未确认购买意向",
@@ -2372,7 +2381,11 @@
         "tax": "included",
         "type": "此前对话记录，待复核"
       }
-    ]
+    ],
+    "imageUrl": "https://m.media-amazon.com/images/I/718DI3d0yoL._AC_SL1080_.jpg",
+    "imageType": "external",
+    "imageSource": "m.media-amazon.com",
+    "imageUpdatedAt": "2026-11-29T18:11:52.961Z"
   },
   {
     "id": "mg-virtue",
