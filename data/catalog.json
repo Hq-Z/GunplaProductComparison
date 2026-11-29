@@ -7,8 +7,8 @@
     "year": 2016,
     "score": 8.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4500,
+    "officialStatus": "2021年官方供货表价格，非当前含税售价",
     "images": [],
     "prices": [
       {
@@ -18,9 +18,13 @@
         "currency": "CNY",
         "amount": 195,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "officialSource": "https://bandai-hobby.net/site/schedule_images/2021_apr.pdf",
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "mg-wing-proto",
@@ -41,9 +45,12 @@
         "currency": "CNY",
         "amount": 194.9,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "mg-jegan",
@@ -64,9 +71,12 @@
         "currency": "CNY",
         "amount": 176.99,
         "condition": "盒压",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "mg-mkii",
@@ -87,9 +97,12 @@
         "currency": "CNY",
         "amount": 178,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "mg-deathscythe",
@@ -110,9 +123,12 @@
         "currency": "CNY",
         "amount": 124,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "mg-deathscythe-hell",
@@ -133,9 +149,12 @@
         "currency": "CNY",
         "amount": 199,
         "condition": "盒损",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "mg-epyon",
@@ -156,9 +175,12 @@
         "currency": "CNY",
         "amount": 153.9,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "mg-heavyarms",
@@ -179,9 +201,12 @@
         "currency": "CNY",
         "amount": 141.3,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-miss-sazabi",
@@ -202,9 +227,12 @@
         "currency": "CNY",
         "amount": 88,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-x-maoh",
@@ -225,9 +253,12 @@
         "currency": "CNY",
         "amount": 75,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-lightning-buster",
@@ -248,9 +279,12 @@
         "currency": "CNY",
         "amount": 65,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-gelgoog-marine",
@@ -271,9 +305,12 @@
         "currency": "CNY",
         "amount": 47,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-jiyan",
@@ -294,9 +331,12 @@
         "currency": "CNY",
         "amount": 77,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-gm-striker",
@@ -317,9 +357,12 @@
         "currency": "CNY",
         "amount": 58,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-stein",
@@ -340,9 +383,12 @@
         "currency": "CNY",
         "amount": 93,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-gm-command",
@@ -363,9 +409,12 @@
         "currency": "CNY",
         "amount": 44.5,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-gm-sniper",
@@ -386,9 +435,12 @@
         "currency": "CNY",
         "amount": 66.5,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-f91",
@@ -409,9 +461,12 @@
         "currency": "CNY",
         "amount": 62,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-leo",
@@ -432,9 +487,12 @@
         "currency": "CNY",
         "amount": 53,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
   },
   {
     "id": "hg-zaku-f2",
@@ -455,8 +513,287 @@
         "currency": "CNY",
         "amount": 68.8,
         "condition": "未注明",
-        "source": "用户截图"
+        "source": "此前录入记录，截图及具体日期待复核"
       }
-    ]
+    ],
+    "reference": "https://manual.bandai-hobby.net/",
+    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
+    "assessmentStatus": "待核实"
+  },
+  {
+    "id": "rg-unicorn",
+    "grade": "RG",
+    "name": "独角兽",
+    "en": "Unicorn Gundam",
+    "year": 2017,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "变形骨架；肩臂预组装关节需谨慎活动",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 156.75,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "rg-zaku",
+    "grade": "RG",
+    "name": "扎古 II",
+    "en": "Zaku II",
+    "year": 2011,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "早期预组装骨架；外甲小件及关节保持力需关注",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 108,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "rg-tallgeese",
+    "grade": "RG",
+    "name": "托鲁基斯 EW",
+    "en": "Tallgeese EW",
+    "year": 2018,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "背部推进器展开；混合式骨架",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 139.9,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "rg-tallgeese-3",
+    "grade": "RG",
+    "name": "托鲁基斯 III",
+    "en": "Tallgeese III",
+    "year": 2019,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "沿用 RG 托鲁基斯结构；大型武器负载",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 190,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mg-sf",
+    "grade": "MG",
+    "name": "强袭自由",
+    "en": "Strike Freedom",
+    "year": 2006,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "金色内构；翼部及龙骑兵机构",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 160,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mg-sf-burst",
+    "grade": "MG",
+    "name": "强袭自由 全爆发",
+    "en": "Strike Freedom Full Burst",
+    "year": 2006,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "基础骨架与普通版相近；增加展示配件",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 245,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mg-strike-iwsp",
+    "grade": "MG",
+    "name": "强袭 IWSP",
+    "en": "Strike IWSP",
+    "year": 2006,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "旧版强袭骨架；背包负载影响站姿",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 170,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mgex-sf",
+    "grade": "MGEX",
+    "name": "强袭自由 MGEX",
+    "en": "Strike Freedom MGEX",
+    "year": 2022,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "多种金色表面处理；联动内构与外甲",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 820,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mg-altron",
+    "grade": "MG",
+    "name": "双头龙 EW",
+    "en": "Altron EW",
+    "year": 2015,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "龙爪伸展机构；展开时注意支撑",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 370,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mg-tallgeese-3",
+    "grade": "MG",
+    "name": "托鲁基斯 III",
+    "en": "Tallgeese III",
+    "year": 2015,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "推进器与大型武器；背部负载",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 230,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mg-flugel",
+    "grade": "MG",
+    "name": "托鲁基斯 Flügel",
+    "en": "Tallgeese Flügel",
+    "year": 2021,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "大型翼部；需关注背部平衡",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 264,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
+  },
+  {
+    "id": "mg-roussette",
+    "grade": "MG",
+    "name": "死神 Roussette",
+    "en": "Deathscythe Roussette",
+    "year": 2020,
+    "score": null,
+    "officialJPY": null,
+    "images": [],
+    "assessment": "飞行装备增加背部负载",
+    "assessmentStatus": "初步结构印象，待核实",
+    "prices": [
+      {
+        "date": null,
+        "platform": "未核实",
+        "currency": "CNY",
+        "amount": 309,
+        "condition": "未注明",
+        "source": "此前讨论的报价，原始截图待核实"
+      }
+    ],
+    "reference": "https://manual.bandai-hobby.net/"
   }
 ]
