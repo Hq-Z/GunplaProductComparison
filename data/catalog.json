@@ -590,10 +590,18 @@
     ],
     "releaseDate": "2005-10-21",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m86/m86_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "滑动髋轴改善跪姿，关节比1.0稳固。 首批腰甲妨碍转腰，腿部连接未插到底易脱开。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -603,7 +611,25 @@
       "retrievedAt": "2026-11-29",
       "type": "official_shop",
       "status": "existing_catalog_record"
-    }
+    },
+    "reviewDigest": {
+      "pros": "滑动髋轴改善跪姿，关节比1.0稳固。",
+      "cons": "首批腰甲妨碍转腰，腿部连接未插到底易脱开。",
+      "verdict": "优先2006年3月后改良腰部的再版。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m86/m86_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 98,
+      "scoreScale": "Dalong MG points"
+    },
+    "designRevisions": [
+      {
+        "period": "2006-03后",
+        "sourceUrl": "https://www.dalong.net/reviews/mg/m86/m86_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "note": "再版腰部板件修正；价格未取得"
+      }
+    ]
   },
   {
     "id": "mg-deathscythe",
@@ -735,10 +761,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m137/m137_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "主体关节扎实。 替换手指、后裙甲及背部镰刀连接容易脱落。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -748,6 +782,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "主体关节扎实。",
+      "cons": "替换手指、后裙甲及背部镰刀连接容易脱落。",
+      "verdict": "频繁摆姿时注意小连接件。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m137/m137_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 96,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -873,10 +917,18 @@
     },
     "releaseDate": "2011-02-26",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m141/m141_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "四肢可动和关节保持力不错。 整体细节较朴素。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -886,6 +938,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "四肢可动和关节保持力不错。",
+      "cons": "整体细节较朴素。",
+      "verdict": "适合披风式造型收藏。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m141/m141_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 99,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -1037,10 +1099,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m145/m145_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "分段热能鞭及四肢可动机构。 热能鞭自身重量导致支撑困难，评测者折断过一节。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1050,6 +1120,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "分段热能鞭及四肢可动机构。",
+      "cons": "热能鞭自身重量导致支撑困难，评测者折断过一节。",
+      "verdict": "长鞭展示减少反复扭动。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m145/m145_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 99,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -1161,10 +1241,18 @@
     },
     "releaseDate": "2012-01-28",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m150/m150_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "18处武装舱盖展开后固定良好，胸部加特林细节丰富。 弹链两端固定不足会散落；肩部导弹与周边同色。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1174,6 +1262,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "18处武装舱盖展开后固定良好，胸部加特林细节丰富。",
+      "cons": "弹链两端固定不足会散落；肩部导弹与周边同色。",
+      "verdict": "重视机械展开机构时优先考虑。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m150/m150_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 103,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -1277,10 +1375,18 @@
     ],
     "releaseDate": "2014-03-08",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/bf/bf12/bf12_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "巧妙将原沙扎比肩甲、裙甲及足部零件重新组合成背包、盾牌和腿侧装备。 髋关节和腿部可动偏小。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1290,6 +1396,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "巧妙将原沙扎比肩甲、裙甲及足部零件重新组合成背包、盾牌和腿侧装备。",
+      "cons": "髋关节和腿部可动偏小。",
+      "verdict": "适合造型收藏。",
+      "sourceUrl": "https://www.dalong.net/reviews/bf/bf12/bf12_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -1401,10 +1515,18 @@
     },
     "releaseDate": "2013-11-09",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/bf/bf03/bf03_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "背包连接方便自然摆出卫星炮持握姿势。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1414,6 +1536,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "背包连接方便自然摆出卫星炮持握姿势。",
+      "cons": null,
+      "verdict": "重视卫星炮展示可考虑。",
+      "sourceUrl": "https://www.dalong.net/reviews/bf/bf03/bf03_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -1525,10 +1655,18 @@
     },
     "releaseDate": "2024-09-21",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h253/h253_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "四肢可动优秀，背包导弹舱可开启，双联炮炮口可伸长。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1538,6 +1676,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "四肢可动优秀，背包导弹舱可开启，双联炮炮口可伸长。",
+      "cons": null,
+      "verdict": "适合炮击展示。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h253/h253_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -1649,10 +1795,18 @@
     },
     "releaseDate": "2000-10",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h16/h16_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "腿部可动表现不佳。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1662,6 +1816,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": "腿部可动表现不佳。",
+      "verdict": "适合0083造型收藏，重视可动需慎选。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h16/h16_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -1756,10 +1918,24 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/bf/bd11/bd11_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "膝部Jiyan Breaker具活动机构。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "CM Wolfe",
+        "url": "https://www.cmwolfe.net/posts/2026/07/gunpla-build---altrons-assembly/",
+        "summary": "作者认为Jiyan伸展机构较巧妙，Altron更长且可动更多。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1769,6 +1945,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_shop",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "膝部Jiyan Breaker具活动机构。",
+      "cons": null,
+      "verdict": "适合关注武术装备机构的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/bf/bd11/bd11_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -1880,10 +2064,18 @@
     },
     "releaseDate": "2006-12-09",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h72/h72_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "双头光束矛重量令手腕保持力不足。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -1893,6 +2085,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": "双头光束矛重量令手腕保持力不足。",
+      "verdict": "长矛建议双手支撑。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h72/h72_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -2004,10 +2204,18 @@
     },
     "releaseDate": "2018-10-27",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h217/h217_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "新版HGUC可动与关节保持力扎实，摆姿稳定。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -2017,6 +2225,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "新版HGUC可动与关节保持力扎实，摆姿稳定。",
+      "cons": null,
+      "verdict": "适合喜欢大型UC机体且重视稳定性的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h217/h217_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -2428,10 +2644,18 @@
     },
     "releaseDate": "2013-12-21",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h167/h167_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "小型机体仍有优秀分色、可动与关节强度。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -2441,6 +2665,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "小型机体仍有优秀分色、可动与关节强度。",
+      "cons": null,
+      "verdict": "适合喜欢紧凑机体且重视把玩的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h167/h167_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -2849,10 +3081,18 @@
     },
     "releaseDate": "2017-08-05",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/rg/rg25/rg25_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "完整变形与关节保持力获得高度评价；肩部骨架可前摆90度，武器弹匣可拆。 火箭筒弹匣连接偏松。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -2862,6 +3102,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "完整变形与关节保持力获得高度评价；肩部骨架可前摆90度，武器弹匣可拆。",
+      "cons": "火箭筒弹匣连接偏松。",
+      "verdict": "适合精细变形机构收藏。",
+      "sourceUrl": "https://www.dalong.net/reviews/rg/rg25/rg25_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -2958,10 +3206,18 @@
     ],
     "releaseDate": "2011-07-23",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/rg/rg04/rg04_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "细节、骨架、可动和关节强度出色；主体约95%沿用夏亚扎古。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -2971,6 +3227,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "细节、骨架、可动和关节强度出色；主体约95%沿用夏亚扎古。",
+      "cons": null,
+      "verdict": "适合重视小比例内构的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/rg/rg04/rg04_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -3075,10 +3339,24 @@
     },
     "releaseDate": "2018-04-28",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/rg/rg28/rg28_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "肩部多佛炮连接改善，四肢可动与关节强度获肯定。 另一评测认为重背包影响站立，两位作者对可动体验有分歧。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "Gunpla 101",
+        "url": "https://www.gunpla101.com/review-rg-oz-00ms-tallgeese-ew/",
+        "summary": "评测者认为背包过重影响站立，建议支架。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -3088,6 +3366,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "肩部多佛炮连接改善，四肢可动与关节强度获肯定。",
+      "cons": "另一评测认为重背包影响站立，两位作者对可动体验有分歧。",
+      "verdict": "优先考虑飞行展示。",
+      "sourceUrl": "https://www.dalong.net/reviews/rg/rg28/rg28_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -3184,10 +3470,18 @@
     ],
     "releaseDate": "2019-07",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/cg/cgr46/cgr46_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "沿用RG托鲁基斯主体，新造型头肩及大型炮细节丰富，关节保持力不错。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -3197,6 +3491,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "沿用RG托鲁基斯主体，新造型头肩及大型炮细节丰富，关节保持力不错。",
+      "cons": null,
+      "verdict": "相对普通版主要价值在新武装及造型。",
+      "sourceUrl": "https://www.dalong.net/reviews/cg/cgr46/cgr46_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -3327,10 +3629,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "mechagrade.com",
+        "url": "https://mechagrade.com/reviews/mg-zgmf-x20a-strike-freedom-gundam",
+        "retrievedAt": "2026-11-29",
+        "summary": "完整内构、翼部可动、经典比例。 评测指出部分大型关节随把玩变松。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -3341,6 +3651,14 @@
       "retrievedAt": "2026-11-29",
       "type": "reissue_schedule_price",
       "status": "secondary_schedule_not_actual_delivery_confirmation"
+    },
+    "reviewDigest": {
+      "pros": "完整内构、翼部可动、经典比例。",
+      "cons": "评测指出部分大型关节随把玩变松。",
+      "verdict": "低价收藏可考虑，与MGEX分开评价。",
+      "sourceUrl": "https://mechagrade.com/reviews/mg-zgmf-x20a-strike-freedom-gundam",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -3445,10 +3763,18 @@
     },
     "releaseDate": "2006-12-23",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m97s/m97s_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "新增部分电镀关节、两个支架和全爆发配件，评测样品关节略紧。 主体结构与普通版相同，部分金色零件色调不统一。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -3458,6 +3784,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "新增部分电镀关节、两个支架和全爆发配件，评测样品关节略紧。",
+      "cons": "主体结构与普通版相同，部分金色零件色调不统一。",
+      "verdict": "重视展示配件与电镀才值得额外付费。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m97s/m97s_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 98,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -3577,10 +3913,18 @@
     },
     "releaseDate": "2006-10-28",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m94/m94_p.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "IWSP背包显著增加成品体积。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -3590,6 +3934,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "IWSP背包显著增加成品体积。",
+      "cons": null,
+      "verdict": "重视武装背包时考虑；摘要不足以判断保持力。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m94/m94_p.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 98,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -3856,10 +4210,18 @@
     ],
     "releaseDate": "2015-10",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/cg/cgm058/cgm058_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "主体沿用MG神龙，评测肯定关节及可动。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -3869,6 +4231,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "主体沿用MG神龙，评测肯定关节及可动。",
+      "cons": null,
+      "verdict": "限定版价值主要在双头龙武装。",
+      "sourceUrl": "https://www.dalong.net/reviews/cg/cgm058/cgm058_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -3966,10 +4336,18 @@
     ],
     "releaseDate": "2015-01",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/cg/cgm044/cgm044_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "热能鞭逐节可动且保持力扎实，新增大型炮和盾牌。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -3979,6 +4357,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "热能鞭逐节可动且保持力扎实，新增大型炮和盾牌。",
+      "cons": null,
+      "verdict": "适合托鲁基斯III武装收藏。",
+      "sourceUrl": "https://www.dalong.net/reviews/cg/cgm044/cgm044_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -4090,10 +4476,24 @@
     ],
     "releaseDate": "2021-10",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/cg/cgm188/cgm188_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "新增飞翼式机翼和武器，原有多佛炮盾牌仍附带。 主体可动未升级；基础版评测指出腰和踝承重偏弱。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "Dalong 基础版",
+        "url": "https://www.dalong.net/reviews/mg/m164/m164_p_e.htm",
+        "summary": "基础版腰部及踝关节保持力不足。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -4103,6 +4503,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "新增飞翼式机翼和武器，原有多佛炮盾牌仍附带。",
+      "cons": "主体可动未升级；基础版评测指出腰和踝承重偏弱。",
+      "verdict": "大翼展示建议支架。",
+      "sourceUrl": "https://www.dalong.net/reviews/cg/cgm188/cgm188_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -4207,10 +4615,24 @@
     ],
     "releaseDate": "2020-04",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/cg/cgm157/cgm157_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "新增Roussette装备，主体沿用普通死神。 基础死神替换手指、后裙甲连接易掉；本限定版未单独证实改善。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "Dalong 基础版",
+        "url": "https://www.dalong.net/reviews/mg/m137/m137_p_e.htm",
+        "summary": "替换手指、后裙甲与镰刀连接容易脱落。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -4220,6 +4642,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_launch",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "新增Roussette装备，主体沿用普通死神。",
+      "cons": "基础死神替换手指、后裙甲连接易掉；本限定版未单独证实改善。",
+      "verdict": "按新增装备价值衡量溢价。",
+      "sourceUrl": "https://www.dalong.net/reviews/cg/cgm157/cgm157_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -4493,10 +4923,24 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m183/m183_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "全身关节保持力不错，肩部伸展、手指和髋部机构延续Nu Ver.Ka。 重心严重后移，浮游炮渐变水贴费工。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "Plamall Japan",
+        "url": "https://plamalljapan-dx.com/en/vol-52-hi-nu-gundam-verka-english/",
+        "summary": "实拼作者指出后置燃料罐影响平衡，水贴量大。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -4506,6 +4950,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "全身关节保持力不错，肩部伸展、手指和髋部机构延续Nu Ver.Ka。",
+      "cons": "重心严重后移，浮游炮渐变水贴费工。",
+      "verdict": "愿意处理水贴且有支架空间时更值得购买。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m183/m183_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 100,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -4610,10 +5064,24 @@
     },
     "releaseDate": "2011-12-24",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m149/m149_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "大规模武器装备是核心卖点。 同评测者认为RG全武装版可动明显优于MG。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "Dalong RG对比",
+        "url": "https://www.dalong.net/reviews/rg/rg30/rg30_p_e.htm",
+        "summary": "RG全武装版可动明显优于MG。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -4623,6 +5091,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "大规模武器装备是核心卖点。",
+      "cons": "同评测者认为RG全武装版可动明显优于MG。",
+      "verdict": "重视1/100武装展示选MG，重视动态摆姿比较RG。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m149/m149_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 106,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -4916,10 +5394,24 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m75/m75_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "同作者2020年Ver.Ka评测认为新版修正了旧版不足；未取得具体旧版缺陷全文。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "Dalong 新版对比",
+        "url": "https://www.dalong.net/reviews/mg/m215/m215_p_e.htm",
+        "summary": "新版修正了旧版不足。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -4930,6 +5422,16 @@
       "retrievedAt": "2026-11-29",
       "type": "reissue_schedule_price",
       "status": "secondary_schedule_not_actual_delivery_confirmation"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": "同作者2020年Ver.Ka评测认为新版修正了旧版不足；未取得具体旧版缺陷全文。",
+      "verdict": "若价格接近优先比较Ver.Ka。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m75/m75_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 96,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -5046,10 +5548,18 @@
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
     "releaseDate": "2016-10",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/cg/cgm073/cgm073_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "主体延续普通重炮手，关节、可动与机构表现扎实。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5059,6 +5569,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "主体延续普通重炮手，关节、可动与机构表现扎实。",
+      "cons": null,
+      "verdict": "限定溢价应主要看改型外观和装备。",
+      "sourceUrl": "https://www.dalong.net/reviews/cg/cgm073/cgm073_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -5166,10 +5684,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m143/m143_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "盾牌与步枪组合后可完成鸟形变形，配色清爽。 髋关节与脚踝可动范围较受限。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5180,6 +5706,14 @@
       "retrievedAt": "2026-11-29",
       "type": "reissue_schedule_price",
       "status": "secondary_schedule_not_actual_delivery_confirmation"
+    },
+    "reviewDigest": {
+      "pros": "盾牌与步枪组合后可完成鸟形变形，配色清爽。",
+      "cons": "髋关节与脚踝可动范围较受限。",
+      "verdict": "适合喜欢EW原色及变形的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m143/m143_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -5284,10 +5818,18 @@
     },
     "releaseDate": "2013-01-26",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m164/m164_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "大型背包令重心后移，腰部及踝关节保持力不足。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5297,6 +5839,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": "大型背包令重心后移，腰部及踝关节保持力不足。",
+      "verdict": "建议支架；重视站立稳定性时比较RG。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m164/m164_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 98,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -5401,10 +5953,18 @@
     },
     "releaseDate": "2012-09-22",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m159/m159_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "评测认为比同期MG Blitz更易拼装、结构更精确扎实。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5414,6 +5974,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "评测认为比同期MG Blitz更易拼装、结构更精确扎实。",
+      "cons": null,
+      "verdict": "适合重视拼装质量的SEED收藏玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m159/m159_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 106,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -5535,10 +6105,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m177/m177_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "评测特别肯定关节活动质量。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5549,6 +6127,16 @@
       "retrievedAt": "2026-11-29",
       "type": "reissue_schedule_price",
       "status": "secondary_schedule_not_actual_delivery_confirmation"
+    },
+    "reviewDigest": {
+      "pros": "评测特别肯定关节活动质量。",
+      "cons": null,
+      "verdict": "重视可动手感可优先比较DX。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m177/m177_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 103,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -5684,10 +6272,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m186/m186_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "六片反射板及四肢八片散热片展开是亮点。 部分关节保持力不及MG X，个别零件易脱落。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5697,6 +6293,16 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_listing",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "六片反射板及四肢八片散热片展开是亮点。",
+      "cons": "部分关节保持力不及MG X，个别零件易脱落。",
+      "verdict": "重视双卫星炮展示选DX，重视把玩比较X。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m186/m186_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 99,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -5826,10 +6432,18 @@
     "releaseDate": "2026-10-31",
     "scale": "1/144",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h271/h271_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "现代HG加入髋部活动机构，评测肯定相对旧套件的更新。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5839,6 +6453,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_launch",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "现代HG加入髋部活动机构，评测肯定相对旧套件的更新。",
+      "cons": null,
+      "verdict": "注意与1996年1/100版不同。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h271/h271_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -5954,10 +6576,18 @@
     "releaseDate": "1996-08",
     "scale": "1/100",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/old/xh4/xh4_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "尽管上半身较重，延伸腰部连接仍能牢固支撑。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -5967,6 +6597,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_reissue_2026",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "尽管上半身较重，延伸腰部连接仍能牢固支撑。",
+      "cons": null,
+      "verdict": "旧版适合怀旧收藏。",
+      "sourceUrl": "https://www.dalong.net/reviews/old/xh4/xh4_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -6472,10 +7110,18 @@
     ],
     "releaseDate": "2017-02-18",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/ib/fm03/fm03_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "已找到2017年1/100 FM对应实物评测，索引未提供足够优缺点。",
+        "evidence": "review located; no substantive findings retrieved"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_link_only",
+      "note": "找到对应评测，未取得足够实测结论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -6485,6 +7131,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": null,
+      "verdict": "已找到2017年1/100 FM对应实物评测，索引未提供足够优缺点。",
+      "sourceUrl": "https://www.dalong.net/reviews/ib/fm03/fm03_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "review located; no substantive findings retrieved"
     }
   },
   {
@@ -6593,10 +7247,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/mg100/mg100_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "评测对整体MG化完成效果评价积极。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -6607,6 +7269,16 @@
       "retrievedAt": "2026-11-29",
       "type": "reissue_schedule_price",
       "status": "secondary_schedule_not_actual_delivery_confirmation"
+    },
+    "reviewDigest": {
+      "pros": "评测对整体MG化完成效果评价积极。",
+      "cons": null,
+      "verdict": "适合独特造型收藏；具体关节结论尚未取得。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/mg100/mg100_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 104,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -6713,10 +7385,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m205/m205_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "评测重点展示新增GN Sword IV Full Saber。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -6727,6 +7407,16 @@
       "retrievedAt": "2026-11-29",
       "type": "reissue_schedule_price",
       "status": "secondary_schedule_not_actual_delivery_confirmation"
+    },
+    "reviewDigest": {
+      "pros": "评测重点展示新增GN Sword IV Full Saber。",
+      "cons": null,
+      "verdict": "主体体验需结合普通MG量子型00评测。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m205/m205_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 107,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -6825,10 +7515,18 @@
         "sourceType": "secondary_retailer_schedule"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/mg/m122/m122_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "使用全息薄膜表现GN细节。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -6839,6 +7537,16 @@
       "retrievedAt": "2026-11-29",
       "type": "reissue_schedule_price",
       "status": "secondary_schedule_not_actual_delivery_confirmation"
+    },
+    "reviewDigest": {
+      "pros": "使用全息薄膜表现GN细节。",
+      "cons": null,
+      "verdict": "适合重视GN细节的玩家，关节缺陷尚未确认。",
+      "sourceUrl": "https://www.dalong.net/reviews/mg/m122/m122_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification",
+      "externalScore": 102,
+      "scoreScale": "Dalong MG points"
     }
   },
   {
@@ -7037,10 +7745,18 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h229/h229_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "找到对应HGUC实物评测；索引没有足够关节与把玩结论。",
+        "evidence": "review located; no substantive findings retrieved"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_link_only",
+      "note": "找到对应评测，未取得足够实测结论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7050,6 +7766,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_shop",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": null,
+      "verdict": "找到对应HGUC实物评测；索引没有足够关节与把玩结论。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h229/h229_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "review located; no substantive findings retrieved"
     }
   },
   {
@@ -7128,10 +7852,18 @@
     ],
     "releaseDate": "2023-07",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/wmh26/wmh26_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "组装与关节活动顺畅，保持力扎实。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7141,6 +7873,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_launch",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "组装与关节活动顺畅，保持力扎实。",
+      "cons": null,
+      "verdict": "适合重视素组和把玩手感的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/wmh26/wmh26_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -7219,10 +7959,18 @@
     ],
     "releaseDate": "2023-03",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/wmh19/wmh19_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "盾牌组件可拆成最多11件浮游装备。 全展开需要较多额外连接件，评测估计需五套独立武器展示支架。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7232,6 +7980,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_launch",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "盾牌组件可拆成最多11件浮游装备。",
+      "cons": "全展开需要较多额外连接件，评测估计需五套独立武器展示支架。",
+      "verdict": "浮游炮全展开需计入支架成本。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/wmh19/wmh19_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -7302,10 +8058,18 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/ht12/ht12_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "分色结合贴纸还原配色，关节强度不错且可动优秀。 部分色彩依赖贴纸。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7315,6 +8079,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "分色结合贴纸还原配色，关节强度不错且可动优秀。",
+      "cons": "部分色彩依赖贴纸。",
+      "verdict": "重视无贴纸素组时需考虑补色。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/ht12/ht12_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -7394,10 +8166,18 @@
     ],
     "releaseDate": "2015-08-22",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "www.cmwolfe.net",
+        "url": "https://www.cmwolfe.net/posts/2026/11/gunpla-build---high-grade-g-self-perfect-pack/",
+        "retrievedAt": "2026-11-29",
+        "summary": "实拼作者认为拼装复杂度在HG中偏高。 腿部活动和腰部旋转低于作者预期。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7407,6 +8187,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "实拼作者认为拼装复杂度在HG中偏高。",
+      "cons": "腿部活动和腰部旋转低于作者预期。",
+      "verdict": "适合背包造型收藏，不宜仅为可动购买。",
+      "sourceUrl": "https://www.cmwolfe.net/posts/2026/11/gunpla-build---high-grade-g-self-perfect-pack/",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -7477,10 +8265,24 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/hgq01/hgq01_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "可动和关节稳定性兼顾。 同作者Red Gundam比较评测指出本款活动手感略硬。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      },
+      {
+        "source": "Dalong 对比",
+        "url": "https://www.dalong.net/reviews/hg/hgq04/hgq04_p_e.htm",
+        "summary": "Red Gundam活动较本款顺畅。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7490,6 +8292,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "可动和关节稳定性兼顾。",
+      "cons": "同作者Red Gundam比较评测指出本款活动手感略硬。",
+      "verdict": "适合喜欢细致且稳定小比例结构的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/hgq01/hgq01_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -7569,10 +8379,18 @@
     ],
     "releaseDate": "2016-10-22",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/ib/ibh23/ibh23_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "沿用原重锻型骨架3号板件，主体可动与关节强度获肯定。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7582,6 +8400,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "沿用原重锻型骨架3号板件，主体可动与关节强度获肯定。",
+      "cons": null,
+      "verdict": "适合喜欢铁血骨架与改造的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/ib/ibh23/ibh23_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -7693,10 +8519,18 @@
     ],
     "releaseDate": "2025-12",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/cg/cgh371/cgh371_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "找到新版独立实拼页面及与1997旧版对比；未取得具体结构结论。",
+        "evidence": "review located; no substantive findings retrieved"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_link_only",
+      "note": "找到对应评测，未取得足够实测结论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7706,6 +8540,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_launch",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": null,
+      "verdict": "找到新版独立实拼页面及与1997旧版对比；未取得具体结构结论。",
+      "sourceUrl": "https://www.dalong.net/reviews/cg/cgh371/cgh371_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "review located; no substantive findings retrieved"
     }
   },
   {
@@ -7794,10 +8636,18 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/old/wg5/wg5_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "找到1997年1/144旧版实拼页面；索引仅支持产品身份。",
+        "evidence": "review located; no substantive findings retrieved"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_link_only",
+      "note": "找到对应评测，未取得足够实测结论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7807,6 +8657,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_reissue_2024",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": null,
+      "verdict": "找到1997年1/144旧版实拼页面；索引仅支持产品身份。",
+      "sourceUrl": "https://www.dalong.net/reviews/old/wg5/wg5_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "review located; no substantive findings retrieved"
     }
   },
   {
@@ -7904,10 +8762,24 @@
     ],
     "releaseDate": "2026-11",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "hayamimi-gunpla.com",
+        "url": "https://hayamimi-gunpla.com/blog-entry-30897.html",
+        "retrievedAt": "2026-11-29",
+        "summary": "2026年11月新款已有实拼视频索引，未取得视频正文或可核实优缺点。",
+        "evidence": "review located; no substantive findings retrieved"
+      },
+      {
+        "source": "Plaban 视频索引",
+        "url": "https://yutura.net/channel/43874/video/FqlNGlaKq_Q/",
+        "summary": "11月27日发布涂装实拼评测；未读取视频内容。",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_link_only",
+      "note": "找到对应评测，未取得足够实测结论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -7917,6 +8789,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_catalog",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": null,
+      "verdict": "2026年11月新款已有实拼视频索引，未取得视频正文或可核实优缺点。",
+      "sourceUrl": "https://hayamimi-gunpla.com/blog-entry-30897.html",
+      "retrievedAt": "2026-11-29",
+      "evidence": "review located; no substantive findings retrieved"
     }
   },
   {
@@ -8137,10 +9017,18 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/ib/ibh40/ibh40_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "找到实物评测，索引仅有四肢可动展示标题，无法确认表现。",
+        "evidence": "review located; no substantive findings retrieved"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_link_only",
+      "note": "找到对应评测，未取得足够实测结论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -8150,6 +9038,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": null,
+      "cons": null,
+      "verdict": "找到实物评测，索引仅有四肢可动展示标题，无法确认表现。",
+      "sourceUrl": "https://www.dalong.net/reviews/ib/ibh40/ibh40_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "review located; no substantive findings retrieved"
     }
   },
   {
@@ -8246,10 +9142,18 @@
     ],
     "releaseDate": "2014-02-08",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h171/h171_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "评测高度肯定2014 HGCE版本的摆姿能力。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -8259,6 +9163,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "评测高度肯定2014 HGCE版本的摆姿能力。",
+      "cons": null,
+      "verdict": "适合频繁摆姿的SEED主角机玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h171/h171_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -8347,10 +9259,18 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h237/h237_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "可动与关节保持力扎实。 关节活动手感略硬。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -8360,6 +9280,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "可动与关节保持力扎实。",
+      "cons": "关节活动手感略硬。",
+      "verdict": "适合量产机编队及重复摆姿。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h237/h237_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
@@ -8457,10 +9385,18 @@
     ],
     "releaseDate": "2006-06-30",
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/seed/sh41/sh41_p_e.htm",
+        "retrievedAt": "2026-11-29",
+        "summary": "翼部分色及贴纸效果不错，可动高于同期一般水平。",
+        "evidence": "indexed review excerpts; not full-page verification"
+      }
+    ],
     "detailResearch": {
-      "status": "partial",
-      "note": "历史记录非完整再版清单；未找到独立评测不代表没有评测。"
+      "status": "review_excerpt_collected",
+      "note": "依据搜索索引摘要；缺点未取得时留空，购买建议为编辑推论"
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
@@ -8470,6 +9406,14 @@
       "retrievedAt": "2026-11-29",
       "type": "official_product_page",
       "status": "existing_catalog_record"
+    },
+    "reviewDigest": {
+      "pros": "翼部分色及贴纸效果不错，可动高于同期一般水平。",
+      "cons": null,
+      "verdict": "适合喜欢漆黑强袭造型的玩家。",
+      "sourceUrl": "https://www.dalong.net/reviews/seed/sh41/sh41_p_e.htm",
+      "retrievedAt": "2026-11-29",
+      "evidence": "indexed review excerpts; not full-page verification"
     }
   },
   {
