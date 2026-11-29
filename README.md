@@ -52,3 +52,12 @@
 ## 世界观与作品系列
 
 每条模型记录维护 `universeCode`、`universe`、`series` 与 `classificationStatus`。按具体模型版本所属作品分类，不按原型机强行归类（例如 Build Fighters 的 X Maoh 不属于 AW）。平行 UC 单列；非高达作品独立分类。新增模型时同步填写；不确定时标记待核实。网页支持世界观、作品系列与等级组合筛选，以及分类排序、搜索、详情和并排比较。现有分类为基于目录身份的编辑整理，非逐条官方来源核验。
+
+## 社区报价投稿 v0.22（Supabase）
+
+- 公共端点：`https://hmambzewodzejdbxarjv.supabase.co`，前端只使用 publishable key；绝不放入 service_role/secret key。正式主数据库仍为 GitHub `data/catalog.json`。
+- `public.price_submissions`：匿名用户只能 INSERT，且状态固定为 pending；SELECT/UPDATE/DELETE 不开放给匿名或普通认证用户。服务端启用 RLS、检查约束；管理员经 Supabase 授权后台审核。
+- 投稿包含 `model_id`、`catalog_number`、`username`、`platform`、`amount`、`condition`、`source_url`、`note`。链接、用户名、说明可选；只有人民币平台报价；二手、预售、券后价需区分，不能当普通售价。
+- Agent 审核：先读取待审核投稿，逐条核查 GP 型号/版本、金额来源、日期、优惠条件及异常值；没有证据的投稿仍可保存，但不得直接作为正式最优价格。审核通过后保留原始报价，并按现有最低最新规则追加进 GitHub prices，核实再读。最后标记 approved/rejected/needs_evidence 及审核说明。不要盲目批量批准。
+- 用户提交后只显示感谢消息，不公开未审核报价。公开网页使用小于等于 60 秒本地节流及蜜罐字段作为基本防误触措施；**这些不是可靠服务端反滥用防护**，在公开推广之前须增加服务器端速率限制、Captcha/Turnstile 或更严格防滥用策略。
+- `public.health_probe()` 是只读健康检查 RPC，不产生虚构模型和价格。GitHub Actions 可按计划请求该 API 检查连接；Supabase Free 暂停策略不保证能靠定时请求永久规避。
