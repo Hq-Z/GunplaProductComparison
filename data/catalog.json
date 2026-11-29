@@ -2500,6 +2500,21 @@
           "observedAt": "2026-11-29",
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提交日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 93,
+        "condition": "券后",
+        "source": "IMG_8248.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        },
+        "displayedOriginal": 98
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -2518,7 +2533,7 @@
       "front": "assets/models/hg/hg-stein/front.webp",
       "rear": "assets/models/hg/hg-stein/rear.webp",
       "frame": "assets/models/hg/hg-stein/frame.webp",
-      "box": "assets/models/hg/hg-stein/box.webp"
+      "box": "assets/models/hg/hg-stein/public-aa3375049419e915.webp"
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
@@ -2637,7 +2652,22 @@
       "publishedAt": "2026-11-29T19:55:14.835Z",
       "sourceUrl": null
     },
-    "catalogNumber": 15
+    "catalogNumber": 15,
+    "userScreenshotSources": [
+      "IMG_8248.jpeg"
+    ],
+    "screenshotImages": [
+      {
+        "path": "assets/models/hg/hg-stein/public-aa3375049419e915.webp",
+        "hash": "aa3375049419e91565739a56f16bcac66ccb3ca8a5d166995865463848ce2fa9",
+        "gitBlobSha": "f420ee813f266142ecac26b157515b6ba8c130f5",
+        "publishedAt": "2026-11-29",
+        "sourceFile": "IMG_8248.jpeg",
+        "sourceType": "user_screenshot_crop",
+        "sourceUrl": null,
+        "maxDimension": 100
+      }
+    ]
   },
   {
     "id": "hg-gm-command",
@@ -12148,5 +12178,456 @@
       "sourceType": "user_screenshot_crop",
       "maxDimension": 100
     }
+  },
+  {
+    "id": "hg-dynames",
+    "catalogNumber": 75,
+    "name": "力天使",
+    "en": "Gundam Dynames",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2007,
+    "score": null,
+    "officialJPY": 1540,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112519207000",
+    "officialStatus": "官方含税目录价",
+    "referencePricing": {
+      "amount": 1540,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112519207000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_indexed_listing",
+      "status": "official_search_index_price",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提交日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 59,
+        "condition": "惊喜特价",
+        "source": "IMG_8249.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-dynames/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-dynames/thumbnail.webp",
+      "box": "assets/models/hg/hg-dynames/public-1d43ea4ca02cebb1.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Gundam%2000%201%2F144%20Gundam%20Dynames%20GN-002",
+    "identity": {
+      "stableId": "hg-dynames",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Gundam 00 1/144 Gundam Dynames",
+      "fullNameJA": "HG Gundam 00 1/144 ガンダムデュナメス",
+      "fullNameZH": "HG Gundam 00 1/144 力天使",
+      "productLine": "HG Gundam 00",
+      "scale": "1/144",
+      "modelCode": "GN-002",
+      "seriesNumber": 3,
+      "edition": "普通版",
+      "jan": null,
+      "identityStatus": "screenshot_and_product_source",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112519207000",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1540,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_indexed_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112519207000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112519207000",
+        "retrievedAt": "2026-11-29",
+        "status": "official_search_index_price"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_product_source",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8249.jpeg"
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-dynames/public-1d43ea4ca02cebb1.webp",
+      "hash": "1d43ea4ca02cebb1512e9382bf2cbf0cda7cb817c4b575ec8dd4d674aedb217e",
+      "gitBlobSha": "36841c367d0b4a4fe01f93f804c71ef4ccf00ade",
+      "publishedAt": "2026-11-29",
+      "sourceFile": "IMG_8249.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 100
+    },
+    "imageStatus": "用户截图裁剪已归档"
+  },
+  {
+    "id": "hg-chaos",
+    "catalogNumber": 76,
+    "name": "混沌高达",
+    "en": "Chaos Gundam",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2004,
+    "score": null,
+    "officialJPY": 1650,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112314222000",
+    "officialStatus": "官方含税目录价",
+    "referencePricing": {
+      "amount": 1650,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112314222000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_product_listing",
+      "status": "official_page_price",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提交日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 85,
+        "condition": "现货报价",
+        "source": "IMG_8247.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-chaos/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-chaos/thumbnail.webp",
+      "box": "assets/models/hg/hg-chaos/public-04a7910aa6b9861f.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Gundam%20SEED%201%2F144%20Chaos%20Gundam%20ZGMF-X24S",
+    "identity": {
+      "stableId": "hg-chaos",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Gundam SEED 1/144 Chaos Gundam",
+      "fullNameJA": "HG Gundam SEED 1/144 カオスガンダム",
+      "fullNameZH": "HG Gundam SEED 1/144 混沌高达",
+      "productLine": "HG Gundam SEED",
+      "scale": "1/144",
+      "modelCode": "ZGMF-X24S",
+      "seriesNumber": 19,
+      "edition": "普通版",
+      "jan": null,
+      "identityStatus": "screenshot_and_product_source",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112314222000",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1650,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112314222000",
+        "retrievedAt": "2026-11-29"
+      },
+      {
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "future_reissue_price",
+        "date": "2026-12-21",
+        "source": "https://harmonizers-jp.com/gunpla-restock-schedule-december-2026-2/",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-12-21",
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "status": "future_schedule",
+        "sourceUrl": "https://harmonizers-jp.com/gunpla-restock-schedule-december-2026-2/",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112314222000",
+        "retrievedAt": "2026-11-29",
+        "status": "official_page_price"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_product_source",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "releaseDate": "2004-12",
+    "userScreenshotSources": [
+      "IMG_8247.jpeg"
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-chaos/public-04a7910aa6b9861f.webp",
+      "hash": "04a7910aa6b9861f9ba83037139d30820ad43f3137104ccce4512d9feb28984c",
+      "gitBlobSha": "409a3dc4c0856b589d9215d9f4c178e8a1dce67e",
+      "publishedAt": "2026-11-29",
+      "sourceFile": "IMG_8247.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 100
+    },
+    "imageStatus": "用户截图裁剪已归档"
+  },
+  {
+    "id": "hg-vayeate-mercurius-suivant",
+    "catalogNumber": 77,
+    "name": "拜叶特 & 墨丘利 Suivant 双机套装",
+    "en": "Vayeate Suivant & Mercurius Suivant",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2023,
+    "score": null,
+    "officialJPY": 5500,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102652867000",
+    "officialStatus": "官方含税目录价",
+    "referencePricing": {
+      "amount": 5500,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102652867000",
+      "retrievedAt": "2026-11-29",
+      "type": "official_product_listing",
+      "status": "official_page_price",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提交日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 212.87,
+        "condition": "大促价",
+        "source": "IMG_8246.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        },
+        "displayedOriginal": 260
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-vayeate-mercurius-suivant/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-vayeate-mercurius-suivant/thumbnail.webp",
+      "box": "assets/models/hg/hg-vayeate-mercurius-suivant/public-ff0df43dd5f45a34.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGAC%201%2F144%20Vayeate%20Suivant%20%26%20Mercurius%20Suivant%20OZ-13MSX1B-S%20%2F%20OZ-13MSX2B-S",
+    "identity": {
+      "stableId": "hg-vayeate-mercurius-suivant",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGAC 1/144 Vayeate Suivant & Mercurius Suivant",
+      "fullNameJA": "HGAC 1/144 ヴァイエイト・シュイヴァン & メリクリウス・シュイヴァン",
+      "fullNameZH": "HGAC 1/144 拜叶特 & 墨丘利 Suivant 双机套装",
+      "productLine": "HGAC",
+      "scale": "1/144",
+      "modelCode": "OZ-13MSX1B-S / OZ-13MSX2B-S",
+      "seriesNumber": null,
+      "edition": "Premium Bandai 双机套装",
+      "jan": null,
+      "identityStatus": "screenshot_and_product_source",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102652867000",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 5500,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102652867000",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-08",
+        "amount": 5500,
+        "currency": "JPY",
+        "tax": "included",
+        "status": "official_scheduled_shipping",
+        "sourceUrl": "https://p-bandai.jp/hobby/a0001/list-da20-c172/",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102652867000",
+        "retrievedAt": "2026-11-29",
+        "status": "official_page_price"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_product_source",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "releaseDate": "2023-04",
+    "userScreenshotSources": [
+      "IMG_8246.jpeg"
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-vayeate-mercurius-suivant/public-ff0df43dd5f45a34.webp",
+      "hash": "ff0df43dd5f45a34ebf1579342ecf97d8c97c6e989ebf62fc9a631dd328b6b0b",
+      "gitBlobSha": "e561ff6afdb40833a319e44854ab714927bfc900",
+      "publishedAt": "2026-11-29",
+      "sourceFile": "IMG_8246.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 100
+    },
+    "imageStatus": "用户截图裁剪已归档"
+  },
+  {
+    "id": "hg-gm-sniper-ii-lido-wolf",
+    "catalogNumber": 78,
+    "name": "狙击吉姆 II 利德·沃尔夫机",
+    "en": "GM Sniper II (Lido Wolf Custom)",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": null,
+    "score": null,
+    "officialJPY": 1980,
+    "officialTax": "included",
+    "officialSource": "https://hobby.watch.impress.co.jp/docs/news/2155748.html",
+    "officialStatus": "2026-11-12 PB追加预约公布价，媒体报道，未确认实际到货",
+    "referencePricing": {
+      "amount": 1980,
+      "tax": "included",
+      "sourceUrl": "https://hobby.watch.impress.co.jp/docs/news/2155748.html",
+      "retrievedAt": "2026-11-29",
+      "type": "reported_pb_reorder_price",
+      "status": "secondary_report_of_official_price",
+      "policy": "latest_known_effective_reissue_or_manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-29",
+        "dateStatus": "用户提交日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 96.9,
+        "condition": "现货报价",
+        "source": "IMG_8245.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-gm-sniper-ii-lido-wolf/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gm-sniper-ii-lido-wolf/thumbnail.webp",
+      "box": "assets/models/hg/hg-gm-sniper-ii-lido-wolf/box.webp",
+      "preview": "assets/models/hg/hg-gm-sniper-ii-lido-wolf/public-4d3afebcc29895f5.webp"
+    },
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20GM%20Sniper%20II%20(Lido%20Wolf%20Custom)%20RGM-79SP",
+    "identity": {
+      "stableId": "hg-gm-sniper-ii-lido-wolf",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 GM Sniper II (Lido Wolf Custom)",
+      "fullNameJA": "HGUC 1/144 ジム・スナイパーII（リド・ウォルフ機）",
+      "fullNameZH": "HGUC 1/144 狙击吉姆 II 利德·沃尔夫机",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "modelCode": "RGM-79SP",
+      "seriesNumber": null,
+      "edition": "Premium Bandai Lido Wolf",
+      "jan": null,
+      "identityStatus": "screenshot_and_product_source",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116295000",
+      "compiledAt": "2026-11-29"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1980,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "reported_pb_reorder_price",
+        "source": "https://hobby.watch.impress.co.jp/docs/news/2155748.html",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-11-12",
+        "amount": 1980,
+        "currency": "JPY",
+        "tax": "included",
+        "status": "reservation_opened_not_delivery",
+        "sourceUrl": "https://hobby.watch.impress.co.jp/docs/news/2155748.html",
+        "retrievedAt": "2026-11-29"
+      }
+    ],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://hobby.watch.impress.co.jp/docs/news/2155748.html",
+        "retrievedAt": "2026-11-29",
+        "status": "secondary_report_of_official_price"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_product_source",
+        "retrievedAt": "2026-11-29"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8245.jpeg"
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-gm-sniper-ii-lido-wolf/public-4d3afebcc29895f5.webp",
+      "hash": "4d3afebcc29895f5a90349635be54d33638a9fa5a1d2fa77753496063d7493bf",
+      "gitBlobSha": "5519e83e2f6a4441fae0312a4235f9161dd2b955",
+      "publishedAt": "2026-11-29",
+      "sourceFile": "IMG_8245.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 100
+    },
+    "imageStatus": "用户截图裁剪已归档"
   }
 ]
