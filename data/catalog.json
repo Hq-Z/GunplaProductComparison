@@ -50,7 +50,7 @@
       "handling": "Hip assembly requires careful alignment; large backpack benefits from stand"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Freedom%20Ver.2.0",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Freedom%20Ver.2.0%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Freedom%20Gundam%20Ver.2.0%20ZGMF-X10A%202.0",
     "retailerLinks": [
       {
         "label": "GundamLAB 实物图",
@@ -182,6 +182,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/mg/m192/m192_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Freedom Gundam Ver.2.0",
+      "fullNameJA": "MG 1/100 フリーダムガンダム Ver.2.0",
+      "fullNameZH": "MG 1/100 自由 2.0",
+      "modelCode": "ZGMF-X10A",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "2.0",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4549660048831",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660048831000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-freedom-2"
     }
   },
   {
@@ -220,7 +238,7 @@
       "handling": "Transformation compromises handling versus fixed-mode kits"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Wing%20Gundam%20Proto%20Zero%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Proto%20Zero%20EW%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Wing%20Gundam%20Proto%20Zero%20EW%20XXXG-00W0%20Proto%20Zero%20EW",
     "assetFolder": "assets/models/mg/mg-wing-proto/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-wing-proto/thumbnail.webp",
@@ -329,6 +347,24 @@
       "evidence": "indexed review excerpts",
       "externalScore": 93,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Wing Gundam Proto Zero EW",
+      "fullNameJA": "MG 1/100 ウイングガンダムプロトゼロ EW",
+      "fullNameZH": "MG 1/100 飞翼零式原型机",
+      "modelCode": "XXXG-00W0",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Proto Zero EW",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112836472",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112836472000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-wing-proto"
     }
   },
   {
@@ -367,7 +403,7 @@
       "handling": "Compact backpack and modest weapon load favor standing poses"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Jegan",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Jegan%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Jegan%20RGM-89%20standard",
     "assetFolder": "assets/models/mg/mg-jegan/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-jegan/thumbnail.webp",
@@ -488,6 +524,24 @@
       "evidence": "indexed review excerpts",
       "externalScore": 99,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Jegan",
+      "fullNameJA": "MG 1/100 ジェガン",
+      "fullNameZH": "MG 1/100 杰刚",
+      "modelCode": "RGM-89",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4549660303480",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660303480000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-jegan"
     }
   },
   {
@@ -526,7 +580,7 @@
       "handling": "Check older joint fit and fabric-covered cable assembly"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20Mk-II%20AEUG",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Mk-II%20AEUG%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Mk-II%20Ver.2.0%20(A.E.U.G.)%20RX-178%20AEUG%202.0",
     "assetFolder": "assets/models/mg/mg-mkii/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-mkii/thumbnail.webp",
@@ -629,7 +683,25 @@
         "retrievedAt": "2026-11-29",
         "note": "再版腰部板件修正；价格未取得"
       }
-    ]
+    ],
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Mk-II Ver.2.0 (A.E.U.G.)",
+      "fullNameJA": "MG 1/100 ガンダムMk-II Ver.2.0（エゥーゴ）",
+      "fullNameZH": "MG 1/100 白兔 Mk-II 2.0",
+      "modelCode": "RX-178",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "AEUG 2.0",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://online.bandai-hobby.net/products/search?page=18&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-mkii"
+    }
   },
   {
     "id": "mg-deathscythe",
@@ -667,7 +739,7 @@
       "handling": "Long scythe adds wrist leverage"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20EW%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Deathscythe%20EW%20XXXG-01D%20EW",
     "assetFolder": "assets/models/mg/mg-deathscythe/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-deathscythe/thumbnail.webp",
@@ -792,6 +864,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 96,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Deathscythe EW",
+      "fullNameJA": "MG 1/100 ガンダムデスサイズ EW",
+      "fullNameZH": "MG 1/100 死神 EW",
+      "modelCode": "XXXG-01D",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "EW",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112645647",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112645647000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-deathscythe"
     }
   },
   {
@@ -844,7 +934,7 @@
       "handling": "Large cloak limits shoulder clearance and balance"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20Hell%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Hell%20EW%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Deathscythe%20Hell%20EW%20XXXG-01D2%20EW",
     "assetFolder": "assets/models/mg/mg-deathscythe-hell/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-deathscythe-hell/thumbnail.webp",
@@ -948,6 +1038,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 99,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Deathscythe Hell EW",
+      "fullNameJA": "MG 1/100 ガンダムデスサイズヘル EW",
+      "fullNameZH": "MG 1/100 地狱死神 EW",
+      "modelCode": "XXXG-01D2",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "EW",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112670786",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112670786000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-deathscythe-hell"
     }
   },
   {
@@ -1015,7 +1123,7 @@
       "handling": "Large wings and sword benefit from support"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Epyon%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Epyon%20EW%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Epyon%20EW%20OZ-13MS%20EW",
     "assetFolder": "assets/models/mg/mg-epyon/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-epyon/thumbnail.webp",
@@ -1130,6 +1238,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 99,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Epyon EW",
+      "fullNameJA": "MG 1/100 ガンダムエピオン EW",
+      "fullNameZH": "MG 1/100 魔鬼 EW",
+      "modelCode": "OZ-13MS",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "EW",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112703798",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703798000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-epyon"
     }
   },
   {
@@ -1168,7 +1294,7 @@
       "handling": "Front armor and weapons can limit extreme posing"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Heavyarms%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Heavyarms%20EW%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Heavyarms%20EW%20XXXG-01H%20EW",
     "assetFolder": "assets/models/mg/mg-heavyarms/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-heavyarms/thumbnail.webp",
@@ -1272,6 +1398,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 103,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Heavyarms EW",
+      "fullNameJA": "MG 1/100 ガンダムヘビーアームズ EW",
+      "fullNameZH": "MG 1/100 重炮手 EW",
+      "modelCode": "XXXG-01H",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "EW",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112739032",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112739032000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-heavyarms"
     }
   },
   {
@@ -1310,7 +1454,7 @@
       "handling": "Check ankle balance and armor interference"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Miss%20Sazabi",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Miss%20Sazabi%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGBF%201%2F144%20Miss%20Sazabi%20AC-01%20standard",
     "assetFolder": "assets/models/hg/hg-miss-sazabi/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-miss-sazabi/thumbnail.webp",
@@ -1404,6 +1548,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/bf/bf12/bf12_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGBF 1/144 Miss Sazabi",
+      "fullNameJA": "HGBF 1/144 ミスサザビー",
+      "fullNameZH": "HGBF 1/144 淑女沙扎比",
+      "modelCode": "AC-01",
+      "productLine": "HGBF",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112865236",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865236000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-miss-sazabi"
     }
   },
   {
@@ -1442,7 +1604,7 @@
       "handling": "Extended cannon adds leverage"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20X%20Maoh",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20X%20Maoh%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGBF%201%2F144%20Gundam%20X%20Maoh%20GX-9999%20standard",
     "assetFolder": "assets/models/hg/hg-x-maoh/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-x-maoh/thumbnail.webp",
@@ -1544,6 +1706,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/bf/bf03/bf03_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGBF 1/144 Gundam X Maoh",
+      "fullNameJA": "HGBF 1/144 ガンダムX魔王",
+      "fullNameZH": "HGBF 1/144 X魔王",
+      "modelCode": "GX-9999",
+      "productLine": "HGBF",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 3,
+      "jan": null,
+      "janCandidate": "4543112851468",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851468000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-x-maoh"
     }
   },
   {
@@ -1582,7 +1762,7 @@
       "handling": "Check shoulder clearance when positioning cannons"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Lightning%20Buster",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Lightning%20Buster%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGCE%201%2F144%20Lightning%20Buster%20Gundam%20STTS-808%20standard",
     "assetFolder": "assets/models/hg/hg-lightning-buster/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-lightning-buster/thumbnail.webp",
@@ -1684,6 +1864,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h253/h253_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGCE 1/144 Lightning Buster Gundam",
+      "fullNameJA": "HGCE 1/144 ライトニングバスターガンダム",
+      "fullNameZH": "HGCE 1/144 闪电暴风",
+      "modelCode": "STTS-808",
+      "productLine": "HGCE",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102671714",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102671714000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-lightning-buster"
     }
   },
   {
@@ -1722,7 +1920,7 @@
       "handling": "Expect simpler joint range than modern HG"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gelgoog%20Marine",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gelgoog%20Marine%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Gelgoog%20Marine%20MS-14F%20standard",
     "assetFolder": "assets/models/hg/hg-gelgoog-marine/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-gelgoog-marine/thumbnail.webp",
@@ -1824,6 +2022,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h16/h16_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Gelgoog Marine",
+      "fullNameJA": "HGUC 1/144 ゲルググマリーネ",
+      "fullNameZH": "HGUC 1/144 勇士海军陆战队",
+      "modelCode": "MS-14F",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 16,
+      "jan": null,
+      "janCandidate": "4902425776354",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425776354000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-gelgoog-marine"
     }
   },
   {
@@ -1862,7 +2078,7 @@
       "handling": "Large shoulder and arm parts may interfere"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Jiyan%20Altron",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Jiyan%20Altron%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGBD%201%2F144%20Jiyan%20Altron%20XXXG-01S2%E9%BE%8D%20standard",
     "assetFolder": "assets/models/hg/hg-jiyan/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-jiyan/thumbnail.webp",
@@ -1953,6 +2169,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/bf/bd11/bd11_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGBD 1/144 Jiyan Altron",
+      "fullNameJA": "HGBD 1/144 ジーエンアルトロン",
+      "fullNameZH": "HGBD 1/144 激炎双头龙",
+      "modelCode": "XXXG-01S2龍",
+      "productLine": "HGBD",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://online.bandai-hobby.net/products/search?page=63&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-jiyan"
     }
   },
   {
@@ -1991,7 +2225,7 @@
       "handling": "Long spear may require two-handed support"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Striker",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Striker%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20GM%20Striker%20RGM-79FP%20standard",
     "assetFolder": "assets/models/hg/hg-gm-striker/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-gm-striker/thumbnail.webp",
@@ -2093,6 +2327,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h72/h72_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 GM Striker",
+      "fullNameJA": "HGUC 1/144 ジム・ストライカー",
+      "fullNameZH": "HGUC 1/144 强袭吉姆",
+      "modelCode": "RGM-79FP",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 72,
+      "jan": null,
+      "janCandidate": "4543112480828",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112480828000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-gm-striker"
     }
   },
   {
@@ -2131,7 +2383,7 @@
       "handling": "Check wrist support and hip clearance"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Sinanju%20Stein%20Narrative",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Sinanju%20Stein%20Narrative%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Sinanju%20Stein%20(Narrative%20Ver.)%20MSN-06S-2%20Narrative%20Ver.",
     "assetFolder": "assets/models/hg/hg-stein/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-stein/thumbnail.webp",
@@ -2233,6 +2485,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h217/h217_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Sinanju Stein (Narrative Ver.)",
+      "fullNameJA": "HGUC 1/144 シナンジュ・スタイン（ナラティブVer.）",
+      "fullNameZH": "HGUC 1/144 原石新安洲 NT",
+      "modelCode": "MSN-06S-2",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "Narrative Ver.",
+      "seriesNumber": 217,
+      "jan": null,
+      "janCandidate": "4573102553485",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102553485000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-stein"
     }
   },
   {
@@ -2271,7 +2541,7 @@
       "handling": "Simple articulation; modest equipment load"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Command",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Command%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20GM%20Command%20RGM-79G%20colony%20type",
     "assetFolder": "assets/models/hg/hg-gm-command/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-gm-command/thumbnail.webp",
@@ -2376,6 +2646,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h46/h46_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 GM Command",
+      "fullNameJA": "HGUC 1/144 ジム・コマンド",
+      "fullNameZH": "HGUC 1/144 指挥官吉姆",
+      "modelCode": "RGM-79G",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "colony type",
+      "seriesNumber": 46,
+      "jan": null,
+      "janCandidate": "4543112252999",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112252999000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-gm-command"
     }
   },
   {
@@ -2414,7 +2702,7 @@
       "handling": "Check shoulder and wrist alignment for two-handed grip"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Sniper%20II",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Sniper%20II%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20GM%20Sniper%20II%20RGM-79SP%20standard",
     "assetFolder": "assets/models/hg/hg-gm-sniper/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-gm-sniper/thumbnail.webp",
@@ -2525,6 +2813,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h146/h146_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 GM Sniper II",
+      "fullNameJA": "HGUC 1/144 ジム・スナイパーII",
+      "fullNameZH": "HGUC 1/144 狙击吉姆 II",
+      "modelCode": "RGM-79SP",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 146,
+      "jan": null,
+      "janCandidate": "4543112779168",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112779168000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-gm-sniper"
     }
   },
   {
@@ -2563,7 +2869,7 @@
       "handling": "Small parts require careful handling"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20F91",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20F91%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Gundam%20F91%20F91%20standard",
     "assetFolder": "assets/models/hg/hg-f91/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-f91/thumbnail.webp",
@@ -2673,6 +2979,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h167/h167_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Gundam F91",
+      "fullNameJA": "HGUC 1/144 ガンダムF91",
+      "fullNameZH": "HGUC 1/144 F91",
+      "modelCode": "F91",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 167,
+      "jan": null,
+      "janCandidate": "4543112851420",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851420000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-f91"
     }
   },
   {
@@ -2711,7 +3035,7 @@
       "handling": "Light equipment favors easy posing"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Leo",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Leo%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGAC%201%2F144%20Leo%20OZ-06MS%20standard",
     "assetFolder": "assets/models/hg/hg-leo/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-leo/thumbnail.webp",
@@ -2828,6 +3152,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h211/h211_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGAC 1/144 Leo",
+      "fullNameJA": "HGAC 1/144 リーオー",
+      "fullNameZH": "HGAC 1/144 里奥",
+      "modelCode": "OZ-06MS",
+      "productLine": "HGAC",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 211,
+      "jan": null,
+      "janCandidate": "4549660240235",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660240235000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-leo"
     }
   },
   {
@@ -2866,7 +3208,7 @@
       "handling": "Skirt armor may restrict extreme hip motion"
     },
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Zaku%20II%20F2",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Zaku%20II%20F2%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Zaku%20II%20F2%20Type%20(Zeon)%20MS-06F-2%20Zeon",
     "assetFolder": "assets/models/hg/hg-zaku-f2/",
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-zaku-f2/thumbnail.webp",
@@ -2977,6 +3319,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h105/h105_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Zaku II F2 Type (Zeon)",
+      "fullNameJA": "HGUC 1/144 ザクII F2型（ジオン軍仕様）",
+      "fullNameZH": "HGUC 1/144 扎古 II F2",
+      "modelCode": "MS-06F-2",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "Zeon",
+      "seriesNumber": 105,
+      "jan": null,
+      "janCandidate": "4543112620255",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620255000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-zaku-f2"
     }
   },
   {
@@ -3008,7 +3368,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Unicorn%20Gundam",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Unicorn%20Gundam%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=RG%201%2F144%20Unicorn%20Gundam%20RX-0%20standard",
     "assetFolder": "assets/models/rg/rg-unicorn/",
     "imageSlots": {
       "thumbnail": "assets/models/rg/rg-unicorn/thumbnail.webp",
@@ -3077,6 +3437,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/jPAAAOSwuLdinDN6/s-l1600.webp",
+        "retrievedAt": "2026-11-29T18:58:27.573Z"
       }
     },
     "releaseDate": "2017-08-05",
@@ -3110,7 +3475,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/rg/rg25/rg25_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "RG 1/144 Unicorn Gundam",
+      "fullNameJA": "RG 1/144 ユニコーンガンダム",
+      "fullNameZH": "RG 1/144 独角兽",
+      "modelCode": "RX-0",
+      "productLine": "RG",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 25,
+      "jan": null,
+      "janCandidate": "4549660167419",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660167419000",
+      "compiledAt": "2026-11-29",
+      "stableId": "rg-unicorn"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/jPAAAOSwuLdinDN6/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T18:58:27.573Z"
   },
   {
     "id": "rg-zaku",
@@ -3141,7 +3528,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Zaku%20II",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Zaku%20II%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=RG%201%2F144%20Zaku%20II%20MS-06F%20mass%20production",
     "assetFolder": "assets/models/rg/rg-zaku/",
     "imageSlots": {
       "thumbnail": "assets/models/rg/rg-zaku/thumbnail.webp",
@@ -3189,6 +3576,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/vW4AAOSwKophW6bQ/s-l1600.webp",
+        "retrievedAt": "2026-11-29T18:59:14.326Z"
       }
     },
     "officialTax": "included",
@@ -3235,7 +3627,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/rg/rg04/rg04_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "RG 1/144 Zaku II",
+      "fullNameJA": "RG 1/144 量産型ザク",
+      "fullNameZH": "RG 1/144 扎古 II",
+      "modelCode": "MS-06F",
+      "productLine": "RG",
+      "scale": "1/144",
+      "edition": "mass production",
+      "seriesNumber": 4,
+      "jan": null,
+      "janCandidate": "4543112703880",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112703880000",
+      "compiledAt": "2026-11-29",
+      "stableId": "rg-zaku"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/vW4AAOSwKophW6bQ/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T18:59:14.326Z"
   },
   {
     "id": "rg-tallgeese",
@@ -3266,7 +3680,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20EW%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=RG%201%2F144%20Tallgeese%20EW%20OZ-00MS%20EW",
     "assetFolder": "assets/models/rg/rg-tallgeese/",
     "imageSlots": {
       "thumbnail": "assets/models/rg/rg-tallgeese/thumbnail.webp",
@@ -3335,6 +3749,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/y7gAAOSwZela8uht/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:00:10.467Z"
       }
     },
     "releaseDate": "2018-04-28",
@@ -3374,7 +3793,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/rg/rg28/rg28_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "RG 1/144 Tallgeese EW",
+      "fullNameJA": "RG 1/144 トールギス EW",
+      "fullNameZH": "RG 1/144 托鲁基斯 EW",
+      "modelCode": "OZ-00MS",
+      "productLine": "RG",
+      "scale": "1/144",
+      "edition": "EW",
+      "seriesNumber": 28,
+      "jan": null,
+      "janCandidate": "4549660257400",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660257400000",
+      "compiledAt": "2026-11-29",
+      "stableId": "rg-tallgeese"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/y7gAAOSwZela8uht/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:00:10.467Z"
   },
   {
     "id": "rg-tallgeese-3",
@@ -3405,7 +3846,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20III",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20III%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=RG%201%2F144%20Tallgeese%20III%20OZ-00MS2B%20Premium%20Bandai",
     "assetFolder": "assets/models/rg/rg-tallgeese-3/",
     "imageSlots": {
       "thumbnail": "assets/models/rg/rg-tallgeese-3/thumbnail.webp",
@@ -3453,6 +3894,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "month",
         "status": "planned"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/vtUAAeSwvi1oNC9o/s-l960.webp",
+        "retrievedAt": "2026-11-29T19:01:49.770Z"
       }
     },
     "officialTax": "included",
@@ -3499,7 +3945,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgr46/cgr46_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "RG 1/144 Tallgeese III",
+      "fullNameJA": "RG 1/144 トールギスIII",
+      "fullNameZH": "RG 1/144 托鲁基斯 III",
+      "modelCode": "OZ-00MS2B",
+      "productLine": "RG",
+      "scale": "1/144",
+      "edition": "Premium Bandai",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102580238",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102580238000",
+      "compiledAt": "2026-11-29",
+      "stableId": "rg-tallgeese-3"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/vtUAAeSwvi1oNC9o/s-l960.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:01:49.770Z"
   },
   {
     "id": "mg-sf",
@@ -3544,7 +4012,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Strike%20Freedom%20Gundam%20ZGMF-X20A%20standard",
     "assetFolder": "assets/models/mg/mg-sf/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-sf/thumbnail.webp",
@@ -3659,6 +4127,24 @@
       "sourceUrl": "https://mechagrade.com/reviews/mg-zgmf-x20a-strike-freedom-gundam",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Strike Freedom Gundam",
+      "fullNameJA": "MG 1/100 ストライクフリーダムガンダム",
+      "fullNameZH": "MG 1/100 强袭自由",
+      "modelCode": "ZGMF-X20A",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112480835",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112480835000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-sf"
     }
   },
   {
@@ -3690,7 +4176,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom%20Full%20Burst",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20Full%20Burst%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Strike%20Freedom%20Gundam%20Full%20Burst%20Mode%20ZGMF-X20A%20Full%20Burst%20Mode",
     "assetFolder": "assets/models/mg/mg-sf-burst/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-sf-burst/thumbnail.webp",
@@ -3759,6 +4245,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/swMAAOSwZ8ZW96Ao/s-l1600.webp",
+        "retrievedAt": "2026-11-29T18:57:53.116Z"
       }
     },
     "releaseDate": "2006-12-23",
@@ -3794,7 +4285,29 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 98,
       "scoreScale": "Dalong MG points"
-    }
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Strike Freedom Gundam Full Burst Mode",
+      "fullNameJA": "MG 1/100 ストライクフリーダムガンダム フルバーストモード",
+      "fullNameZH": "MG 1/100 强袭自由 全爆发",
+      "modelCode": "ZGMF-X20A",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Full Burst Mode",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112007414",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112007414000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-sf-burst"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/swMAAOSwZ8ZW96Ao/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T18:57:53.116Z"
   },
   {
     "id": "mg-strike-iwsp",
@@ -3839,7 +4352,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20IWSP",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20IWSP%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Strike%20Gundam%20%2B%20I.W.S.P.%20GAT-X105%20I.W.S.P.",
     "assetFolder": "assets/models/mg/mg-strike-iwsp/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-strike-iwsp/thumbnail.webp",
@@ -3944,6 +4457,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 98,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Strike Gundam + I.W.S.P.",
+      "fullNameJA": "MG 1/100 ストライクガンダム＋I.W.S.P.",
+      "fullNameZH": "MG 1/100 强袭 IWSP",
+      "modelCode": "GAT-X105",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "I.W.S.P.",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112467287",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112467287000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-strike-iwsp"
     }
   },
   {
@@ -3975,7 +4506,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom%20MGEX",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MGEX%20Strike%20Freedom%20MGEX%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MGEX%201%2F100%20Strike%20Freedom%20Gundam%20ZGMF-X20A%20MGEX",
     "officialStatus": "万代官方商品目录含税标价；非必然首发价，库存未确认",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102633682000",
     "assetFolder": "assets/models/mgex/mgex-sf/",
@@ -4051,6 +4582,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://cdn11.bigcommerce.com/s-gwt413yhqi/images/stencil/1280x1280/products/23283/37688/277444738__48780.1678929097.jpg?c=1",
+        "retrievedAt": "2026-11-29T19:00:48.584Z"
       }
     },
     "releaseDate": "2022-11-19",
@@ -4099,7 +4635,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/mg/mgex02/mgex02_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
-    }
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MGEX 1/100 Strike Freedom Gundam",
+      "fullNameJA": "MGEX 1/100 ストライクフリーダムガンダム",
+      "fullNameZH": "MGEX 1/100 强袭自由 MGEX",
+      "modelCode": "ZGMF-X20A",
+      "productLine": "MGEX",
+      "scale": "1/100",
+      "edition": "MGEX",
+      "seriesNumber": 2,
+      "jan": null,
+      "janCandidate": "4573102633682",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102633682000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mgex-sf"
+    },
+    "imageUrl": "https://cdn11.bigcommerce.com/s-gwt413yhqi/images/stencil/1280x1280/products/23283/37688/277444738__48780.1678929097.jpg?c=1",
+    "imageType": "external",
+    "imageSource": "cdn11.bigcommerce.com",
+    "imageUpdatedAt": "2026-11-29T19:00:48.584Z"
   },
   {
     "id": "mg-altron",
@@ -4144,7 +4702,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Altron%20EW",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Altron%20EW%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Altron%20Gundam%20EW%20XXXG-01S2%20Premium%20Bandai",
     "assetFolder": "assets/models/mg/mg-altron/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-altron/thumbnail.webp",
@@ -4239,6 +4797,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgm058/cgm058_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Altron Gundam EW",
+      "fullNameJA": "MG 1/100 アルトロンガンダム EW",
+      "fullNameZH": "MG 1/100 双头龙 EW",
+      "modelCode": "XXXG-01S2",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Premium Bandai",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102619709",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102619709000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-altron"
     }
   },
   {
@@ -4270,7 +4846,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20III",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20III%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Tallgeese%20III%20OZ-00MS2B%20Premium%20Bandai",
     "assetFolder": "assets/models/mg/mg-tallgeese-3/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-tallgeese-3/thumbnail.webp",
@@ -4365,6 +4941,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgm044/cgm044_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Tallgeese III",
+      "fullNameJA": "MG 1/100 トールギスIII",
+      "fullNameZH": "MG 1/100 托鲁基斯 III",
+      "modelCode": "OZ-00MS2B",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Premium Bandai",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112955296",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112955296000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-tallgeese-3"
     }
   },
   {
@@ -4410,7 +5004,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20Fl%C3%BCgel",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20Fl%C3%BCgel%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Tallgeese%20Fl%C3%BCgel%20OZ-00MS%20Fl%C3%BCgel",
     "assetFolder": "assets/models/mg/mg-flugel/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-flugel/thumbnail.webp",
@@ -4511,6 +5105,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgm188/cgm188_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Tallgeese Flügel",
+      "fullNameJA": "MG 1/100 トールギスＦ（フリューゲル）",
+      "fullNameZH": "MG 1/100 托鲁基斯 Flügel",
+      "modelCode": "OZ-00MS",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Flügel",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102621900",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102621900000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-flugel"
     }
   },
   {
@@ -4542,7 +5154,7 @@
     ],
     "reference": "https://manual.bandai-hobby.net/",
     "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20Roussette",
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Roussette%20model%20kit",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Deathscythe%20EW%20(Roussette%20Unit)%20XXXG-01D%20Roussette%20Unit",
     "assetFolder": "assets/models/mg/mg-roussette/",
     "imageSlots": {
       "thumbnail": "assets/models/mg/mg-roussette/thumbnail.webp",
@@ -4650,6 +5262,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgm157/cgm157_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Deathscythe EW (Roussette Unit)",
+      "fullNameJA": "MG 1/100 ガンダムデスサイズ EW（ルーセット装備）",
+      "fullNameZH": "MG 1/100 死神 Roussette",
+      "modelCode": "XXXG-01D",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Roussette Unit",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/news_gunpla_20200116_14",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-roussette"
     }
   },
   {
@@ -4691,7 +5321,7 @@
       "frame": "assets/models/mg/mg-sazabi-ka/frame.webp",
       "box": "assets/models/mg/mg-sazabi-ka/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Sazabi%20Ver.Ka",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Sazabi%20Ver.Ka%20MSN-04%20Ver.Ka",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851352000",
     "officialPriceHistory": [
@@ -4808,6 +5438,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/mg/m175/m175_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Sazabi Ver.Ka",
+      "fullNameJA": "MG 1/100 サザビー Ver.Ka",
+      "fullNameZH": "MG 1/100 沙扎比 Ver.Ka",
+      "modelCode": "MSN-04",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Ver.Ka",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112851352",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851352000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-sazabi-ka"
     }
   },
   {
@@ -4849,7 +5497,7 @@
       "frame": "assets/models/mg/mg-hinu-ka/frame.webp",
       "box": "assets/models/mg/mg-hinu-ka/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Hi-Nu%20Gundam%20Ver.Ka",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Hi-Nu%20Gundam%20Ver.Ka%20RX-93-%CE%BD2%20Ver.Ka",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112920782000",
     "officialPriceHistory": [
@@ -4960,6 +5608,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 100,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Hi-Nu Gundam Ver.Ka",
+      "fullNameJA": "MG 1/100 Hi-νガンダム Ver.Ka",
+      "fullNameZH": "MG 1/100 海牛 Ver.Ka",
+      "modelCode": "RX-93-ν2",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Ver.Ka",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112920782",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112920782000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-hinu-ka"
     }
   },
   {
@@ -5001,7 +5667,7 @@
       "frame": "assets/models/mg/mg-fa-unicorn-ka/frame.webp",
       "box": "assets/models/mg/mg-fa-unicorn-ka/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Full%20Armor%20Unicorn%20Gundam%20Ver.Ka",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Full%20Armor%20Unicorn%20Gundam%20Ver.Ka%20RX-0%20Full%20Armor%20Ver.Ka",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112728180000",
     "officialPriceHistory": [
@@ -5101,6 +5767,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 106,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Full Armor Unicorn Gundam Ver.Ka",
+      "fullNameJA": "MG 1/100 フルアーマーユニコーンガンダム Ver.Ka",
+      "fullNameZH": "MG 1/100 全武装独角兽 Ver.Ka",
+      "modelCode": "RX-0",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Full Armor Ver.Ka",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112728180",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112728180000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-fa-unicorn-ka"
     }
   },
   {
@@ -5142,7 +5826,7 @@
       "frame": "assets/models/mg/mg-wingzero-ka/frame.webp",
       "box": "assets/models/mg/mg-wingzero-ka/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Zero%20EW%20Ver.Ka",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Wing%20Gundam%20Zero%20EW%20Ver.Ka%20XXXG-00W0%20Ver.Ka",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8227.jpeg",
     "officialTax": "included",
@@ -5273,6 +5957,24 @@
       "evidence": "indexed review excerpts",
       "externalScore": 122,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Wing Gundam Zero EW Ver.Ka",
+      "fullNameJA": "MG 1/100 ウイングガンダムゼロ EW Ver.Ka",
+      "fullNameZH": "MG 1/100 飞翼零式 EW Ver.Ka",
+      "modelCode": "XXXG-00W0",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Ver.Ka",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102607607",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102607607000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-wingzero-ka"
     }
   },
   {
@@ -5328,7 +6030,7 @@
       "frame": "assets/models/mg/mg-wingzero-old/frame.webp",
       "box": "assets/models/mg/mg-wingzero-old/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Zero%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Wing%20Gundam%20Zero%20Custom%20%2F%20Wing%20Gundam%20Zero%20EW%20XXXG-00W0%202004%20original",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8226.jpeg",
     "provenance": {
@@ -5432,6 +6134,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 96,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Wing Gundam Zero Custom / Wing Gundam Zero EW",
+      "fullNameJA": "MG 1/100 ウイングガンダムゼロカスタム",
+      "fullNameZH": "MG 1/100 飞翼零式 EW 老版",
+      "modelCode": "XXXG-00W0",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "2004 original",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112294548",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112294548000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-wingzero-old"
     }
   },
   {
@@ -5487,7 +6207,7 @@
       "frame": "assets/models/mg/mg-heavyarms-custom/frame.webp",
       "box": "assets/models/mg/mg-heavyarms-custom/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Heavyarms%20Custom%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Heavyarms%20Custom%20EW%20XXXG-01H2%20Premium%20Bandai",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8222.jpeg",
     "officialTax": "included",
@@ -5577,6 +6297,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgm073/cgm073_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Heavyarms Custom EW",
+      "fullNameJA": "MG 1/100 ガンダムヘビーアームズ改 EW",
+      "fullNameZH": "MG 1/100 重炮手改 EW",
+      "modelCode": "XXXG-01H2",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Premium Bandai",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4549660116301",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660116301000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-heavyarms-custom"
     }
   },
   {
@@ -5618,7 +6356,7 @@
       "frame": "assets/models/mg/mg-wing-ew/frame.webp",
       "box": "assets/models/mg/mg-wing-ew/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Wing%20Gundam%20EW%20XXXG-01W%20EW",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8220.jpeg",
     "provenance": {
@@ -5714,6 +6452,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/mg/m143/m143_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Wing Gundam EW",
+      "fullNameJA": "MG 1/100 ウイングガンダム EW",
+      "fullNameZH": "MG 1/100 飞翼 EW",
+      "modelCode": "XXXG-01W",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "EW",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112694898",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112694898000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-wing-ew"
     }
   },
   {
@@ -5755,7 +6511,7 @@
       "frame": "assets/models/mg/mg-tallgeese/frame.webp",
       "box": "assets/models/mg/mg-tallgeese/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Tallgeese%20EW%20OZ-00MS%20EW",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&dsp_cnt=20&order=desc&paging=95&sort=salesdate",
     "officialPriceHistory": [
@@ -5849,6 +6605,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 98,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Tallgeese EW",
+      "fullNameJA": "MG 1/100 トールギス EW",
+      "fullNameZH": "MG 1/100 托鲁基斯 I EW",
+      "modelCode": "OZ-00MS",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "EW",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&dsp_cnt=20&order=desc&paging=95&sort=salesdate",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-tallgeese"
     }
   },
   {
@@ -5890,7 +6664,7 @@
       "frame": "assets/models/mg/mg-buster/frame.webp",
       "box": "assets/models/mg/mg-buster/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Buster%20Gundam",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Buster%20Gundam%20GAT-X103%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8217.jpeg",
     "officialTax": "included",
@@ -5984,6 +6758,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 106,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Buster Gundam",
+      "fullNameJA": "MG 1/100 バスターガンダム",
+      "fullNameZH": "MG 1/100 暴风高达",
+      "modelCode": "GAT-X103",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112779083",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112779083000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-buster"
     }
   },
   {
@@ -6025,7 +6817,7 @@
       "frame": "assets/models/mg/mg-x/frame.webp",
       "box": "assets/models/mg/mg-x/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20X",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20X%20GX-9900%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8216.jpeg",
     "officialTax": "included",
@@ -6137,6 +6929,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 103,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam X",
+      "fullNameJA": "MG 1/100 ガンダムX",
+      "fullNameZH": "MG 1/100 高达 X",
+      "modelCode": "GX-9900",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112865403",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112865403000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-x"
     }
   },
   {
@@ -6192,7 +7002,7 @@
       "frame": "assets/models/mg/mg-dx/frame.webp",
       "box": "assets/models/mg/mg-dx/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Double%20X",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Double%20X%20GX-9901-DX%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8215.jpeg",
     "officialTax": "included",
@@ -6303,6 +7113,24 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 99,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Double X",
+      "fullNameJA": "MG 1/100 ガンダムダブルエックス",
+      "fullNameZH": "MG 1/100 高达 DX",
+      "modelCode": "GX-9901-DX",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112948731",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112948731000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-dx"
     }
   },
   {
@@ -6358,7 +7186,7 @@
       "frame": "assets/models/hg/hg-griepe-new/frame.webp",
       "box": "assets/models/hg/hg-griepe-new/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Virsago%20(edition%20unconfirmed)",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGAW%201%2F144%20Gundam%20Virsago%20NRX-0013%202026%20new%20tooling",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "identityNote": "保留原始ID以兼容图片路径；此前误标为Griepe",
     "imageReference": "IMG_8232.jpeg",
@@ -6461,6 +7289,23 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h271/h271_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGAW 1/144 Gundam Virsago",
+      "fullNameJA": "HGAW 1/144 ガンダムヴァサーゴ",
+      "fullNameZH": "HGAW 1/144 维萨戈高达（2026新版 1/144）",
+      "modelCode": "NRX-0013",
+      "productLine": "HGAW",
+      "scale": "1/144",
+      "edition": "2026 new tooling",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.gundam-base.net/staffblog/82061.html",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-griepe-new"
     }
   },
   {
@@ -6502,7 +7347,7 @@
       "frame": "assets/models/hg/hg-griepe-old/frame.webp",
       "box": "assets/models/hg/hg-griepe-old/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Virsago%20(old%20box)",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%201%2F100%20Gundam%20Virsago%20NRX-0013%201996%201%2F100",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "identityNote": "保留原始ID以兼容图片路径；此前误标为Griepe",
     "imageReference": "IMG_8233.jpeg",
@@ -6605,6 +7450,23 @@
       "sourceUrl": "https://www.dalong.net/reviews/old/xh4/xh4_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG 1/100 Gundam Virsago",
+      "fullNameJA": "HG 1/100 ガンダムヴァサーゴ",
+      "fullNameZH": "HG 1/100 维萨戈高达（1996旧版 1/100）",
+      "modelCode": "NRX-0013",
+      "productLine": "HG",
+      "scale": "1/100",
+      "edition": "1996 1/100",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://online.bandai-hobby.net/products/202611_shipping/?page=6",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-griepe-old"
     }
   },
   {
@@ -6645,7 +7507,7 @@
       "frame": "assets/models/mg/mg-barbatos-lupus/frame.webp",
       "box": "assets/models/mg/mg-barbatos-lupus/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Barbatos%20Lupus",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Barbatos%20Lupus%20ASW-G-08%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "officialTax": "included",
     "officialPriceHistory": [
@@ -6791,6 +7653,24 @@
       "evidence": "indexed review excerpts",
       "externalScore": 114,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Barbatos Lupus",
+      "fullNameJA": "MG 1/100 ガンダムバルバトスルプス",
+      "fullNameZH": "MG 1/100 巴巴托斯天狼座",
+      "modelCode": "ASW-G-08",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.gundam-base.net/staffblog/74432.html",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-barbatos-lupus"
     }
   },
   {
@@ -6816,7 +7696,7 @@
       "frame": "assets/models/mg/mg-virtue/frame.webp",
       "box": "assets/models/mg/mg-virtue/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Virtue",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Virtue%20GN-005%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -6853,6 +7733,11 @@
         "retrievedAt": "2026-11-29",
         "status": "verified_official",
         "precision": "day"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/dHwAAOSwAVtjYoeL/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:02:50.016Z"
       }
     },
     "officialTax": "included",
@@ -6917,7 +7802,29 @@
       "evidence": "indexed review excerpts",
       "externalScore": 121,
       "scoreScale": "Dalong MG points"
-    }
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Virtue",
+      "fullNameJA": "MG 1/100 ガンダムヴァーチェ",
+      "fullNameZH": "MG 1/100 德天使",
+      "modelCode": "GN-005",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102617880",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102617880000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-virtue"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/dHwAAOSwAVtjYoeL/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:02:50.016Z"
   },
   {
     "id": "fm-aerial",
@@ -6942,7 +7849,7 @@
       "frame": "assets/models/fm/fm-aerial/frame.webp",
       "box": "assets/models/fm/fm-aerial/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20FM%20Gundam%20Aerial",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=FULL%20MECHANICS%201%2F100%20Gundam%20Aerial%20XVX-016%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -7031,6 +7938,31 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/wmf01/wmf01_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "FULL MECHANICS 1/100 Gundam Aerial",
+      "fullNameJA": "FULL MECHANICS 1/100 ガンダムエアリアル",
+      "fullNameZH": "FULL MECHANICS 1/100 风灵",
+      "modelCode": "XVX-016",
+      "productLine": "FULL MECHANICS",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": 1,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://online.bandai-hobby.net/products/search?page=7&product_name=a&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+      "compiledAt": "2026-11-29",
+      "stableId": "fm-aerial",
+      "imageConflict": "上传图片文件名为 Permet Score Six，当前记录为普通版；未将其设为默认图片。"
+    },
+    "pendingImageReview": {
+      "imageUrl": "https://static.wikia.nocookie.net/gunplabuilders/images/a/af/FM-Gundam-Aerial-%28Permet-Score-Six%29-box.jpg/revision/latest?cb=20240523130611",
+      "imageType": "external",
+      "imageSource": "static.wikia.nocookie.net",
+      "imageUpdatedAt": "2026-11-29T19:04:18.686Z"
     }
   },
   {
@@ -7056,7 +7988,7 @@
       "frame": "assets/models/fm/fm-lupus-rex/frame.webp",
       "box": "assets/models/fm/fm-lupus-rex/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20FM%20Barbatos%20Lupus%20Rex",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=FULL%20MECHANICS%201%2F100%20Gundam%20Barbatos%20Lupus%20Rex%20ASW-G-08%202017",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -7094,6 +8026,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/8rUAAeSwerBoyAuG/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:15:21.537Z"
       }
     },
     "officialTax": "included",
@@ -7145,7 +8082,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/ib/fm03/fm03_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review text; individual reviewer experience"
-    }
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "FULL MECHANICS 1/100 Gundam Barbatos Lupus Rex",
+      "fullNameJA": "FULL MECHANICS 1/100 ガンダムバルバトスルプスレクス",
+      "fullNameZH": "FULL MECHANICS 1/100 巴巴托斯天狼座帝王",
+      "modelCode": "ASW-G-08",
+      "productLine": "FULL MECHANICS",
+      "scale": "1/100",
+      "edition": "2017",
+      "seriesNumber": 3,
+      "jan": null,
+      "janCandidate": "4549660129646",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660129646000",
+      "compiledAt": "2026-11-29",
+      "stableId": "fm-lupus-rex"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/8rUAAeSwerBoyAuG/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:15:21.537Z"
   },
   {
     "id": "mg-turn-a",
@@ -7170,7 +8129,7 @@
       "frame": "assets/models/mg/mg-turn-a/frame.webp",
       "box": "assets/models/mg/mg-turn-a/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Turn%20A%20Gundam",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Turn%20A%20Gundam%20SYSTEM-%E2%88%8099%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "officialTax": "included",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112505361000",
@@ -7228,6 +8187,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "month",
         "status": "planned"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/j7kAAeSwFU1qOlyj/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:13:02.139Z"
       }
     },
     "releaseDate": "2007-08",
@@ -7285,7 +8249,29 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 104,
       "scoreScale": "Dalong MG points"
-    }
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Turn A Gundam",
+      "fullNameJA": "MG 1/100 ∀ガンダム",
+      "fullNameZH": "MG 1/100 倒 A",
+      "modelCode": "SYSTEM-∀99",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112505361",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112505361000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-turn-a"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/j7kAAeSwFU1qOlyj/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:13:02.139Z"
   },
   {
     "id": "mg-qant-full-saber",
@@ -7310,7 +8296,7 @@
       "frame": "assets/models/mg/mg-qant-full-saber/frame.webp",
       "box": "assets/models/mg/mg-qant-full-saber/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%2000%20Qan%5BT%5D%20Full%20Saber",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%2000%20QAN%5BT%5D%20Full%20Saber%20GNT-0000%2FFS%20Full%20Saber",
     "imageStatus": "待上传或核实；目录已规划",
     "officialTax": "included",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102553287000",
@@ -7376,6 +8362,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/dqIAAOSw~SJcZ77h/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:08:28.259Z"
       }
     },
     "releaseDate": "2018-09-15",
@@ -7423,7 +8414,29 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 107,
       "scoreScale": "Dalong MG points"
-    }
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 00 QAN[T] Full Saber",
+      "fullNameJA": "MG 1/100 ダブルオークアンタ フルセイバー",
+      "fullNameZH": "MG 1/100 量子型00 全刃式",
+      "modelCode": "GNT-0000/FS",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "Full Saber",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102553287",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102553287000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-qant-full-saber"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/dqIAAOSw~SJcZ77h/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:08:28.259Z"
   },
   {
     "id": "mg-exia",
@@ -7448,7 +8461,7 @@
       "frame": "assets/models/mg/mg-exia/frame.webp",
       "box": "assets/models/mg/mg-exia/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Exia",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Exia%20GN-001%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "officialTax": "included",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112594525000",
@@ -7506,6 +8519,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "month",
         "status": "planned"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/h~YAAOSw1lNmezYP/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:10:33.114Z"
       }
     },
     "releaseDate": "2009-07",
@@ -7553,7 +8571,29 @@
       "evidence": "indexed review excerpts; not full-page verification",
       "externalScore": 102,
       "scoreScale": "Dalong MG points"
-    }
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Exia",
+      "fullNameJA": "MG 1/100 ガンダムエクシア",
+      "fullNameZH": "MG 1/100 能天使",
+      "modelCode": "GN-001",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112594525",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112594525000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-exia"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/h~YAAOSw1lNmezYP/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:10:33.114Z"
   },
   {
     "id": "hg-xi",
@@ -7594,7 +8634,7 @@
       "frame": "assets/models/hg/hg-xi/frame.webp",
       "box": "assets/models/hg/hg-xi/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Xi%20Gundam",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Xi%20Gundam%20RX-105%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8186.jpeg",
     "provenance": {
@@ -7681,6 +8721,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h238/h238_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Xi Gundam",
+      "fullNameJA": "HGUC 1/144 Ξガンダム",
+      "fullNameZH": "HGUC 1/144 Ξ高达",
+      "modelCode": "RX-105",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 238,
+      "jan": null,
+      "janCandidate": "4573102613318",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102613318000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-xi"
     }
   },
   {
@@ -7706,7 +8764,7 @@
       "frame": "assets/models/hg/hg-penelope/frame.webp",
       "box": "assets/models/hg/hg-penelope/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Penelope",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Penelope%20RX-104FF%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -7736,6 +8794,11 @@
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://www.robotto.se/cdn/shop/files/68075.jpg?v=1787003648&width=3840",
+        "retrievedAt": "2026-11-29T19:06:19.789Z"
       }
     },
     "officialTax": "included",
@@ -7780,7 +8843,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h229/h229_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review text; individual reviewer experience"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Penelope",
+      "fullNameJA": "HGUC 1/144 ペーネロペー",
+      "fullNameZH": "HGUC 1/144 佩涅罗佩",
+      "modelCode": "RX-104FF",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 229,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=45&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-penelope"
+    },
+    "imageUrl": "https://www.robotto.se/cdn/shop/files/68075.jpg?v=1787003648&width=3840",
+    "imageType": "external",
+    "imageSource": "www.robotto.se",
+    "imageUpdatedAt": "2026-11-29T19:06:19.789Z"
   },
   {
     "id": "hg-calibarn",
@@ -7805,7 +8890,7 @@
       "frame": "assets/models/hg/hg-calibarn/frame.webp",
       "box": "assets/models/hg/hg-calibarn/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Calibarn",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20The%20Witch%20from%20Mercury%201%2F144%20Gundam%20Calibarn%20X-EX01%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -7842,6 +8927,11 @@
         "retrievedAt": "2026-11-29",
         "status": "verified_official",
         "precision": "month"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://www.robotto.se/cdn/shop/files/91390.jpg?v=1785360608&width=3840",
+        "retrievedAt": "2026-11-29T19:06:48.698Z"
       }
     },
     "officialTax": "included",
@@ -7887,7 +8977,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/wmh26/wmh26_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG The Witch from Mercury 1/144 Gundam Calibarn",
+      "fullNameJA": "HG The Witch from Mercury 1/144 ガンダムキャリバーン",
+      "fullNameZH": "HG The Witch from Mercury 1/144 异灵",
+      "modelCode": "X-EX01",
+      "productLine": "HG The Witch from Mercury",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 26,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/118/",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-calibarn"
+    },
+    "imageUrl": "https://www.robotto.se/cdn/shop/files/91390.jpg?v=1785360608&width=3840",
+    "imageType": "external",
+    "imageSource": "www.robotto.se",
+    "imageUpdatedAt": "2026-11-29T19:06:48.698Z"
   },
   {
     "id": "hg-aerial-rebuild",
@@ -7912,7 +9024,7 @@
       "frame": "assets/models/hg/hg-aerial-rebuild/frame.webp",
       "box": "assets/models/hg/hg-aerial-rebuild/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Aerial%20Rebuild",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20The%20Witch%20from%20Mercury%201%2F144%20Gundam%20Aerial%20Rebuild%20XVX-016RN%20Rebuild",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -7949,6 +9061,11 @@
         "retrievedAt": "2026-11-29",
         "status": "verified_official",
         "precision": "month"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/T70AAOSw2x1n5iL6/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:09:57.554Z"
       }
     },
     "officialTax": "included",
@@ -7994,7 +9111,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/wmh19/wmh19_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG The Witch from Mercury 1/144 Gundam Aerial Rebuild",
+      "fullNameJA": "HG The Witch from Mercury 1/144 ガンダムエアリアル（改修型）",
+      "fullNameZH": "HG The Witch from Mercury 1/144 风灵改修型",
+      "modelCode": "XVX-016RN",
+      "productLine": "HG The Witch from Mercury",
+      "scale": "1/144",
+      "edition": "Rebuild",
+      "seriesNumber": 19,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://gundam-official.com/witch-from-mercury/product/93/",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-aerial-rebuild"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/T70AAOSw2x1n5iL6/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:09:57.554Z"
   },
   {
     "id": "hg-atlas",
@@ -8019,7 +9158,7 @@
       "frame": "assets/models/hg/hg-atlas/frame.webp",
       "box": "assets/models/hg/hg-atlas/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Atlas%20Gundam",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Gundam%20Thunderbolt%201%2F144%20Atlas%20Gundam%20(Gundam%20Thunderbolt%20Ver.)%20RX-78AL%20animation%20version%20candidate",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -8049,6 +9188,11 @@
       "score": {
         "sourceType": "subjective_assessment",
         "retrievedAt": null
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/jFYAAOSwef5jnXdl/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:09:05.672Z"
       }
     },
     "officialTax": "included",
@@ -8093,7 +9237,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/ht12/ht12_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Gundam Thunderbolt 1/144 Atlas Gundam (Gundam Thunderbolt Ver.)",
+      "fullNameJA": "HG Gundam Thunderbolt 1/144 アトラスガンダム（GUNDAM THUNDERBOLT Ver.）",
+      "fullNameZH": "HG Gundam Thunderbolt 1/144 阿特拉斯",
+      "modelCode": "RX-78AL",
+      "productLine": "HG Gundam Thunderbolt",
+      "scale": "1/144",
+      "edition": "animation version candidate",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4549660156345",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660156345000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-atlas"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/jFYAAOSwef5jnXdl/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:09:05.672Z"
   },
   {
     "id": "hg-gself-perfect",
@@ -8118,7 +9284,7 @@
       "frame": "assets/models/hg/hg-gself-perfect/frame.webp",
       "box": "assets/models/hg/hg-gself-perfect/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20G-Self%20Perfect%20Pack",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Reconguista%20in%20G%201%2F144%20Gundam%20G-Self%20(Perfect%20Pack%20Equipped)%20YG-111%202015",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -8156,6 +9322,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://i.ebayimg.com/images/g/~u0AAOSwkHtmvYVB/s-l1600.webp",
+        "retrievedAt": "2026-11-29T19:14:39.230Z"
       }
     },
     "officialTax": "included",
@@ -8201,7 +9372,29 @@
       "sourceUrl": "https://www.cmwolfe.net/posts/2026/11/gunpla-build---high-grade-g-self-perfect-pack/",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Reconguista in G 1/144 Gundam G-Self (Perfect Pack Equipped)",
+      "fullNameJA": "HG Reconguista in G 1/144 ガンダム G-セルフ（パーフェクトパック装備型）",
+      "fullNameZH": "HG Reconguista in G 1/144 G-Self 完美背包",
+      "modelCode": "YG-111",
+      "productLine": "HG Reconguista in G",
+      "scale": "1/144",
+      "edition": "2015",
+      "seriesNumber": 17,
+      "jan": null,
+      "janCandidate": "4549660006367",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-gself-perfect"
+    },
+    "imageUrl": "https://i.ebayimg.com/images/g/~u0AAOSwkHtmvYVB/s-l1600.webp",
+    "imageType": "external",
+    "imageSource": "i.ebayimg.com",
+    "imageUpdatedAt": "2026-11-29T19:14:39.230Z"
   },
   {
     "id": "hg-gquuuuuux",
@@ -8226,7 +9419,7 @@
       "frame": "assets/models/hg/hg-gquuuuuux/frame.webp",
       "box": "assets/models/hg/hg-gquuuuuux/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GQuuuuuuX",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20GQuuuuuuX%201%2F144%20GQuuuuuuX%20gMS-%CE%A9%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -8306,6 +9499,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/hgq01/hgq01_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG GQuuuuuuX 1/144 GQuuuuuuX",
+      "fullNameJA": "HG GQuuuuuuX 1/144 GQuuuuuuX",
+      "fullNameZH": "HG GQuuuuuuX 1/144 GQuuuuuuX",
+      "modelCode": "gMS-Ω",
+      "productLine": "HG GQuuuuuuX",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 1,
+      "jan": null,
+      "janCandidate": "4573102683175",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102683175000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-gquuuuuux"
     }
   },
   {
@@ -8331,7 +9542,7 @@
       "frame": "assets/models/hg/hg-gusion-rebake-full-city/frame.webp",
       "box": "assets/models/hg/hg-gusion-rebake-full-city/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gusion%20Rebake%20Full%20City",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Iron-Blooded%20Orphans%201%2F144%20Gundam%20Gusion%20Rebake%20Full%20City%20ASW-G-11%20standard",
     "imageStatus": "待上传或核实；目录已规划",
     "provenance": {
       "audit": {
@@ -8369,6 +9580,11 @@
         "retrievedAt": "2026-11-29",
         "precision": "day",
         "status": "published"
+      },
+      "imageUrl": {
+        "sourceType": "user_imported",
+        "sourceUrl": "https://www.super-hobby.se/zdjecia/8/3/8/32136_rd.jpg",
+        "retrievedAt": "2026-11-29T19:11:41.646Z"
       }
     },
     "officialTax": "included",
@@ -8414,7 +9630,29 @@
       "sourceUrl": "https://www.dalong.net/reviews/ib/ibh23/ibh23_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
-    }
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Iron-Blooded Orphans 1/144 Gundam Gusion Rebake Full City",
+      "fullNameJA": "HG Iron-Blooded Orphans 1/144 ガンダムグシオンリベイクフルシティ",
+      "fullNameZH": "HG Iron-Blooded Orphans 1/144 古辛重锻型全城",
+      "modelCode": "ASW-G-11",
+      "productLine": "HG Iron-Blooded Orphans",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 23,
+      "jan": null,
+      "janCandidate": "4549660112426",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660112426000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-gusion-rebake-full-city"
+    },
+    "imageUrl": "https://www.super-hobby.se/zdjecia/8/3/8/32136_rd.jpg",
+    "imageType": "external",
+    "imageSource": "www.super-hobby.se",
+    "imageUpdatedAt": "2026-11-29T19:11:41.646Z"
   },
   {
     "id": "hg-griepe-2025",
@@ -8471,7 +9709,7 @@
       "frame": "assets/models/hg/hg-griepe-2025/frame.webp",
       "box": "assets/models/hg/hg-griepe-2025/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Griepe",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%201%2F144%20Gundam%20Griepe%20OZX-GU03CA%202025%20new%20tooling",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8133.jpeg",
     "provenance": {
@@ -8554,6 +9792,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/cg/cgh371/cgh371_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review text; individual reviewer experience"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG 1/144 Gundam Griepe",
+      "fullNameJA": "HG 1/144 ガンダムグリープ",
+      "fullNameZH": "HG 1/144 格里普高达 新版",
+      "modelCode": "OZX-GU03CA",
+      "productLine": "HG",
+      "scale": "1/144",
+      "edition": "2025 new tooling",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-griepe-2025"
     }
   },
   {
@@ -8596,7 +9852,7 @@
       "frame": "assets/models/hg/hg-griepe-1997/frame.webp",
       "box": "assets/models/hg/hg-griepe-1997/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Griepe%20(1997)",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%201%2F144%20Gundam%20Griepe%20OZX-GU03CA%201997%20original",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8134.jpeg",
     "provenance": {
@@ -8671,6 +9927,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/old/wg5/wg5_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review text; individual reviewer experience"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG 1/144 Gundam Griepe",
+      "fullNameJA": "HG 1/144 ガンダムグリープ",
+      "fullNameZH": "HG 1/144 格里普高达 老版",
+      "modelCode": "OZX-GU03CA",
+      "productLine": "HG",
+      "scale": "1/144",
+      "edition": "1997 original",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_14304",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-griepe-1997"
     }
   },
   {
@@ -8713,7 +9987,7 @@
       "frame": "assets/models/hg/hg-hydra/frame.webp",
       "box": "assets/models/hg/hg-hydra/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Hydra",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%201%2F144%20Hydra%20Gundam%20OZ-15AGX%202026%20new%20tooling",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8139.png",
     "provenance": {
@@ -8803,6 +10077,24 @@
       "sourceUrl": "https://gundamsblog.jp/blog-entry-628.html",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review text; individual reviewer experience"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG 1/144 Hydra Gundam",
+      "fullNameJA": "HG 1/144 ハイドラガンダム",
+      "fullNameZH": "HG 1/144 海德拉高达",
+      "modelCode": "OZ-15AGX",
+      "productLine": "HG",
+      "scale": "1/144",
+      "edition": "2026 new tooling",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": null,
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&freeword=",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-hydra"
     }
   },
   {
@@ -8845,7 +10137,7 @@
       "frame": "assets/models/mg/mg-dynames/frame.webp",
       "box": "assets/models/mg/mg-dynames/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Dynames",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=MG%201%2F100%20Gundam%20Dynames%20GN-002%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8170.jpeg",
     "provenance": {
@@ -8935,6 +10227,24 @@
       "evidence": "indexed review excerpts",
       "externalScore": 122,
       "scoreScale": "Dalong MG points"
+    },
+    "scale": "1/100",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MG 1/100 Gundam Dynames",
+      "fullNameJA": "MG 1/100 ガンダムデュナメス",
+      "fullNameZH": "MG 1/100 力天使",
+      "modelCode": "GN-002",
+      "productLine": "MG",
+      "scale": "1/100",
+      "edition": "standard",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4573102567673",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
+      "compiledAt": "2026-11-29",
+      "stableId": "mg-dynames"
     }
   },
   {
@@ -8977,7 +10287,7 @@
       "frame": "assets/models/hg/hg-marchosias/frame.webp",
       "box": "assets/models/hg/hg-marchosias/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20Marchosias",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Iron-Blooded%20Orphans%201%2F144%20Gundam%20Marchosias%20ASW-G-35%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8185.jpeg",
     "provenance": {
@@ -9052,6 +10362,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/ib/ibh40/ibh40_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review text; individual reviewer experience"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Iron-Blooded Orphans 1/144 Gundam Marchosias",
+      "fullNameJA": "HG Iron-Blooded Orphans 1/144 ガンダムマルコシアス",
+      "fullNameZH": "HG Iron-Blooded Orphans 1/144 马可西亚斯",
+      "modelCode": "ASW-G-35",
+      "productLine": "HG Iron-Blooded Orphans",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 40,
+      "jan": null,
+      "janCandidate": "4573102567505",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567505000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-marchosias"
     }
   },
   {
@@ -9094,7 +10422,7 @@
       "frame": "assets/models/hg/hg-aile-strike/frame.webp",
       "box": "assets/models/hg/hg-aile-strike/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Aile%20Strike%20Gundam%20HGCE%20171",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGCE%201%2F144%20Aile%20Strike%20Gundam%20GAT-X105%2BAQM%2FE-X01%202014",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8191.jpeg",
     "provenance": {
@@ -9177,6 +10505,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h171/h171_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGCE 1/144 Aile Strike Gundam",
+      "fullNameJA": "HGCE 1/144 エールストライクガンダム",
+      "fullNameZH": "HGCE 1/144 空装强袭",
+      "modelCode": "GAT-X105+AQM/E-X01",
+      "productLine": "HGCE",
+      "scale": "1/144",
+      "edition": "2014",
+      "seriesNumber": 171,
+      "jan": null,
+      "janCandidate": "4543112851444",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851444000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-aile-strike"
     }
   },
   {
@@ -9219,7 +10565,7 @@
       "frame": "assets/models/hg/hg-dagger-l/frame.webp",
       "box": "assets/models/hg/hg-dagger-l/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Dagger%20L",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HGCE%201%2F144%20Dagger%20L%20GAT-02L2%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8192.jpeg",
     "provenance": {
@@ -9294,6 +10640,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/hg/h237/h237_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGCE 1/144 Dagger L",
+      "fullNameJA": "HGCE 1/144 ダガーL",
+      "fullNameZH": "HGCE 1/144 短剑 L",
+      "modelCode": "GAT-02L2",
+      "productLine": "HGCE",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 237,
+      "jan": null,
+      "janCandidate": "4573102615466",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102615466000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-dagger-l"
     }
   },
   {
@@ -9336,7 +10700,7 @@
       "frame": "assets/models/hg/hg-strike-noir/frame.webp",
       "box": "assets/models/hg/hg-strike-noir/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Strike%20Noir%20Gundam",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Gundam%20SEED%201%2F144%20Strike%20Noir%20Gundam%20GAT-X105E%2BAQM%2FE-X09S%202006",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8193.jpeg",
     "provenance": {
@@ -9420,6 +10784,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/seed/sh41/sh41_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts; not full-page verification"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Gundam SEED 1/144 Strike Noir Gundam",
+      "fullNameJA": "HG Gundam SEED 1/144 ストライクノワールガンダム",
+      "fullNameZH": "HG Gundam SEED 1/144 漆黑强袭",
+      "modelCode": "GAT-X105E+AQM/E-X09S",
+      "productLine": "HG Gundam SEED",
+      "scale": "1/144",
+      "edition": "2006",
+      "seriesNumber": null,
+      "jan": null,
+      "janCandidate": "4543112434241",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112434241000",
+      "compiledAt": "2026-11-29",
+      "stableId": "hg-strike-noir"
     }
   },
   {
@@ -9462,7 +10844,7 @@
       "frame": "assets/models/rg/rg-epyon/frame.webp",
       "box": "assets/models/rg/rg-epyon/box.webp"
     },
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Gundam%20Epyon",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=RG%201%2F144%20Gundam%20Epyon%20OZ-13MS%20standard",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8143.jpeg",
     "provenance": {
@@ -9548,6 +10930,24 @@
       "sourceUrl": "https://www.dalong.net/reviews/rg/rg38/rg38_p_e.htm",
       "retrievedAt": "2026-11-29",
       "evidence": "indexed review excerpts"
+    },
+    "scale": "1/144",
+    "identity": {
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "RG 1/144 Gundam Epyon",
+      "fullNameJA": "RG 1/144 ガンダムエピオン",
+      "fullNameZH": "RG 1/144 魔鬼高达",
+      "modelCode": "OZ-13MS",
+      "productLine": "RG",
+      "scale": "1/144",
+      "edition": "standard",
+      "seriesNumber": 38,
+      "jan": null,
+      "janCandidate": "4573102654427",
+      "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102654427000",
+      "compiledAt": "2026-11-29",
+      "stableId": "rg-epyon"
     }
   }
 ]
