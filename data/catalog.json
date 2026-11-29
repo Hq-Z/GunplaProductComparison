@@ -144,8 +144,8 @@
     "year": 2018,
     "score": 8.2,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4840,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -178,7 +178,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8212.jpeg"
+    "imageReference": "IMG_8212.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=24&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 4840,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=24&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "mg-mkii",
@@ -737,8 +749,8 @@
     "year": 2006,
     "score": 6.8,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1540,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -771,7 +783,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8201.jpeg"
+    "imageReference": "IMG_8201.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 1540,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "hg-stein",
@@ -781,8 +805,8 @@
     "year": 2018,
     "score": 8.2,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 3080,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -815,7 +839,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8200.jpeg"
+    "imageReference": "IMG_8200.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 3080,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "hg-gm-command",
@@ -825,8 +861,8 @@
     "year": 2004,
     "score": 6.2,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 1210,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -859,7 +895,19 @@
     },
     "interest": "历史价格比较",
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
-    "imageReference": "IMG_8199.jpeg"
+    "imageReference": "IMG_8199.jpeg",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=65&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 1210,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=65&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "hg-gm-sniper",
@@ -925,8 +973,8 @@
     "year": 2013,
     "score": 7.3,
     "scoreStatus": "暂定主观评分",
-    "officialJPY": 1320,
-    "officialStatus": "万代官方页面显示价格（含税），不一定为首发或最新调价",
+    "officialJPY": 1540,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [
       {
@@ -961,7 +1009,7 @@
     "imageStatus": "用户截图已裁剪；可导入私有图片包",
     "imageReference": "IMG_8197.jpeg",
     "officialTax": "included",
-    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851420000",
+    "officialSource": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
     "officialPriceHistory": [
       {
         "amount": 1320,
@@ -970,6 +1018,14 @@
         "type": "official",
         "date": "2026-11-29",
         "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851420000"
+      },
+      {
+        "amount": 1540,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search?page=93&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
       }
     ]
   },
@@ -2335,8 +2391,8 @@
     "en": "Turn A Gundam",
     "year": null,
     "score": null,
-    "officialJPY": null,
-    "officialStatus": "待核实",
+    "officialJPY": 4840,
+    "officialStatus": "万代官方商店标价（含税）；库存未确认",
     "images": [],
     "prices": [],
     "assessment": "待核实",
@@ -2352,7 +2408,19 @@
       "box": "assets/models/mg/mg-turn-a/box.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Turn%20A%20Gundam",
-    "imageStatus": "待上传或核实；目录已规划"
+    "imageStatus": "待上传或核实；目录已规划",
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialPriceHistory": [
+      {
+        "amount": 4840,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official shop listing",
+        "date": "2026-11-29",
+        "source": "https://online.bandai-hobby.net/products/search/?page=44&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+      }
+    ]
   },
   {
     "id": "mg-qant-full-saber",
