@@ -23,8 +23,14 @@
     ],
     "officialSource": "https://bandai-hobby.net/site/schedule_images/2021_apr.pdf",
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Full inner frame; wing and railgun deployment。Hip assembly requires careful alignment; large backpack benefits from stand",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Full inner frame; wing and railgun deployment",
+      "handling": "Hip assembly requires careful alignment; large backpack benefits from stand"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Freedom%20Ver.2.0",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Freedom%20Ver.2.0%20model%20kit"
   },
   {
     "id": "mg-wing-proto",
@@ -49,8 +55,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Transformation to Neo Bird; wing mechanisms。Transformation compromises handling versus fixed-mode kits",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Transformation to Neo Bird; wing mechanisms",
+      "handling": "Transformation compromises handling versus fixed-mode kits"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Wing%20Gundam%20Proto%20Zero%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Wing%20Gundam%20Proto%20Zero%20EW%20model%20kit"
   },
   {
     "id": "mg-jegan",
@@ -75,8 +87,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Conventional MG inner frame; simple equipment。Compact backpack and modest weapon load favor standing poses",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Conventional MG inner frame; simple equipment",
+      "handling": "Compact backpack and modest weapon load favor standing poses"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Jegan",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Jegan%20model%20kit"
   },
   {
     "id": "mg-mkii",
@@ -101,8 +119,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Ver.2.0 articulated inner frame; movable armor。Check older joint fit and fabric-covered cable assembly",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Ver.2.0 articulated inner frame; movable armor",
+      "handling": "Check older joint fit and fabric-covered cable assembly"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20Mk-II%20AEUG",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Gundam%20Mk-II%20AEUG%20model%20kit"
   },
   {
     "id": "mg-deathscythe",
@@ -127,8 +151,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "EW frame family; beam scythe and shield。Long scythe adds wrist leverage",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "EW frame family; beam scythe and shield",
+      "handling": "Long scythe adds wrist leverage"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20EW%20model%20kit"
   },
   {
     "id": "mg-deathscythe-hell",
@@ -153,8 +183,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "EW frame with opening cloak wings。Large cloak limits shoulder clearance and balance",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "EW frame with opening cloak wings",
+      "handling": "Large cloak limits shoulder clearance and balance"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20Hell%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Hell%20EW%20model%20kit"
   },
   {
     "id": "mg-epyon",
@@ -179,8 +215,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Dragon transformation; articulated heat rod。Large wings and sword benefit from support",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Dragon transformation; articulated heat rod",
+      "handling": "Large wings and sword benefit from support"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Epyon%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Epyon%20EW%20model%20kit"
   },
   {
     "id": "mg-heavyarms",
@@ -205,8 +247,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Opening missile and gun hatches。Front armor and weapons can limit extreme posing",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Opening missile and gun hatches",
+      "handling": "Front armor and weapons can limit extreme posing"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Heavyarms%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Heavyarms%20EW%20model%20kit"
   },
   {
     "id": "hg-miss-sazabi",
@@ -231,8 +279,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Large HG armor and long limbs。Check ankle balance and armor interference",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Large HG armor and long limbs",
+      "handling": "Check ankle balance and armor interference"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Miss%20Sazabi",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Miss%20Sazabi%20model%20kit"
   },
   {
     "id": "hg-x-maoh",
@@ -257,8 +311,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Satellite cannon and backpack deployment。Extended cannon adds leverage",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Satellite cannon and backpack deployment",
+      "handling": "Extended cannon adds leverage"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20X%20Maoh",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20X%20Maoh%20model%20kit"
   },
   {
     "id": "hg-lightning-buster",
@@ -283,8 +343,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Backpack cannon deployment。Check shoulder clearance when positioning cannons",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Backpack cannon deployment",
+      "handling": "Check shoulder clearance when positioning cannons"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Lightning%20Buster",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Lightning%20Buster%20model%20kit"
   },
   {
     "id": "hg-gelgoog-marine",
@@ -309,8 +375,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Older HGUC construction。Expect simpler joint range than modern HG",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Older HGUC construction",
+      "handling": "Expect simpler joint range than modern HG"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gelgoog%20Marine",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gelgoog%20Marine%20model%20kit"
   },
   {
     "id": "hg-jiyan",
@@ -335,8 +407,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Arm-mounted animal-themed equipment。Large shoulder and arm parts may interfere",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Arm-mounted animal-themed equipment",
+      "handling": "Large shoulder and arm parts may interfere"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Jiyan%20Altron",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Jiyan%20Altron%20model%20kit"
   },
   {
     "id": "hg-gm-striker",
@@ -361,8 +439,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Conventional HGUC joints; twin beam spear。Long spear may require two-handed support",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Conventional HGUC joints; twin beam spear",
+      "handling": "Long spear may require two-handed support"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Striker",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Striker%20model%20kit"
   },
   {
     "id": "hg-stein",
@@ -387,8 +471,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Large armor and rifle。Check wrist support and hip clearance",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Large armor and rifle",
+      "handling": "Check wrist support and hip clearance"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Sinanju%20Stein%20Narrative",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Sinanju%20Stein%20Narrative%20model%20kit"
   },
   {
     "id": "hg-gm-command",
@@ -413,8 +503,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Older compact HGUC construction。Simple articulation; modest equipment load",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Older compact HGUC construction",
+      "handling": "Simple articulation; modest equipment load"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Command",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Command%20model%20kit"
   },
   {
     "id": "hg-gm-sniper",
@@ -439,8 +535,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Long rifle and aiming poses。Check shoulder and wrist alignment for two-handed grip",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Long rifle and aiming poses",
+      "handling": "Check shoulder and wrist alignment for two-handed grip"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=GM%20Sniper%20II",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20GM%20Sniper%20II%20model%20kit"
   },
   {
     "id": "hg-f91",
@@ -465,8 +567,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Compact HG silhouette; VSBR deployment。Small parts require careful handling",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Compact HG silhouette; VSBR deployment",
+      "handling": "Small parts require careful handling"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Gundam%20F91",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Gundam%20F91%20model%20kit"
   },
   {
     "id": "hg-leo",
@@ -491,8 +599,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Simplified modern HG assembly。Light equipment favors easy posing",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Simplified modern HG assembly",
+      "handling": "Light equipment favors easy posing"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Leo",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Leo%20model%20kit"
   },
   {
     "id": "hg-zaku-f2",
@@ -517,8 +631,14 @@
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
-    "assessment": "待补充具体骨架、关节、可动及稳定性评测",
-    "assessmentStatus": "待核实"
+    "assessment": "Conventional HGUC joint construction。Skirt armor may restrict extreme hip motion",
+    "assessmentStatus": "编辑初评，非实测；需对照说明书及评测",
+    "engineering": {
+      "frame": "Conventional HGUC joint construction",
+      "handling": "Skirt armor may restrict extreme hip motion"
+    },
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Zaku%20II%20F2",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20HG%20Zaku%20II%20F2%20model%20kit"
   },
   {
     "id": "rg-unicorn",
@@ -541,7 +661,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Unicorn%20Gundam",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Unicorn%20Gundam%20model%20kit"
   },
   {
     "id": "rg-zaku",
@@ -564,7 +686,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Zaku%20II",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Zaku%20II%20model%20kit"
   },
   {
     "id": "rg-tallgeese",
@@ -587,7 +711,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20EW%20model%20kit"
   },
   {
     "id": "rg-tallgeese-3",
@@ -610,7 +736,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20III",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20RG%20Tallgeese%20III%20model%20kit"
   },
   {
     "id": "mg-sf",
@@ -633,7 +761,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20model%20kit"
   },
   {
     "id": "mg-sf-burst",
@@ -656,7 +786,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom%20Full%20Burst",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20Freedom%20Full%20Burst%20model%20kit"
   },
   {
     "id": "mg-strike-iwsp",
@@ -679,7 +811,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20IWSP",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Strike%20IWSP%20model%20kit"
   },
   {
     "id": "mgex-sf",
@@ -688,7 +822,7 @@
     "en": "Strike Freedom MGEX",
     "year": 2022,
     "score": null,
-    "officialJPY": null,
+    "officialJPY": 14000,
     "images": [],
     "assessment": "多种金色表面处理；联动内构与外甲",
     "assessmentStatus": "初步结构印象，待核实",
@@ -702,7 +836,11 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Strike%20Freedom%20MGEX",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MGEX%20Strike%20Freedom%20MGEX%20model%20kit",
+    "officialStatus": "Bandai historical listed price, tax excluded",
+    "officialSource": "https://satellite.bandai-hobby.net/characters/gundam_mgex.php"
   },
   {
     "id": "mg-altron",
@@ -725,7 +863,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Altron%20EW",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Altron%20EW%20model%20kit"
   },
   {
     "id": "mg-tallgeese-3",
@@ -748,7 +888,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20III",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20III%20model%20kit"
   },
   {
     "id": "mg-flugel",
@@ -771,7 +913,9 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Tallgeese%20Fl%C3%BCgel",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Tallgeese%20Fl%C3%BCgel%20model%20kit"
   },
   {
     "id": "mg-roussette",
@@ -794,6 +938,8 @@
         "source": "此前讨论的报价，原始截图待核实"
       }
     ],
-    "reference": "https://manual.bandai-hobby.net/"
+    "reference": "https://manual.bandai-hobby.net/",
+    "manualSearch": "https://manual.bandai-hobby.net/?freeword=Deathscythe%20Roussette",
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=Bandai%20MG%20Deathscythe%20Roussette%20model%20kit"
   }
 ]
