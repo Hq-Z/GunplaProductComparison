@@ -10012,10 +10012,27 @@
     "en": "G-Self Perfect Pack",
     "year": 2015,
     "score": null,
-    "officialJPY": 2750,
-    "officialStatus": "官方目录标价（含税），不保证为最新再版价",
-    "images": [],
-    "prices": [],
+    "officialJPY": 2970,
+    "officialStatus": "Bandai官方页面目前含税列示¥2,970（曾收录旧¥2,750参考价，保留历史）",
+    "images": [
+      "assets/models/hg/hg-gself-perfect/public-0577bf8aefb738cb.webp"
+    ],
+    "prices": [
+      {
+        "date": "2026-11-30",
+        "dateStatus": "用户上传截图日期（截图本身未标示日历日期）",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 74,
+        "condition": "拼团优惠价；截图显示已抢38件，非长期普通价",
+        "source": "IMG_8252.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30"
+        }
+      }
+    ],
     "assessment": "待核实",
     "assessmentStatus": "待核实",
     "interest": "此前推荐清单，未确认购买意向",
@@ -10026,10 +10043,10 @@
       "front": "assets/models/hg/hg-gself-perfect/front.webp",
       "rear": "assets/models/hg/hg-gself-perfect/rear.webp",
       "frame": "assets/models/hg/hg-gself-perfect/frame.webp",
-      "box": "assets/models/hg/hg-gself-perfect/box.webp"
+      "box": "assets/models/hg/hg-gself-perfect/public-0577bf8aefb738cb.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%20Reconguista%20in%20G%201%2F144%20Gundam%20G-Self%20(Perfect%20Pack%20Equipped)%20YG-111%202015",
-    "imageStatus": "待上传或核实；目录已规划",
+    "imageStatus": "原有主图保留；新增用户截图裁剪图作为补充",
     "provenance": {
       "audit": {
         "reviewedAt": "2026-11-29",
@@ -10053,9 +10070,8 @@
       },
       "officialJPY": {
         "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
-        "retrievedAt": "2026-11-29",
-        "status": "verified_official",
-        "priceType": "official_product_page"
+        "retrievedAt": "2026-11-30",
+        "status": "verified_manufacturer_display"
       },
       "score": {
         "sourceType": "subjective_assessment",
@@ -10083,6 +10099,14 @@
         "type": "official_product_page",
         "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
         "retrievedAt": "2026-11-29"
+      },
+      {
+        "amount": 2970,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page_current_display",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
+        "retrievedAt": "2026-11-30"
       }
     ],
     "releaseDate": "2015-08-22",
@@ -10102,12 +10126,12 @@
     },
     "referencePricing": {
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
-      "amount": 2750,
+      "amount": 2970,
       "tax": "included",
       "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
-      "retrievedAt": "2026-11-29",
+      "retrievedAt": "2026-11-30",
       "type": "official_product_page",
-      "status": "existing_catalog_record"
+      "status": "manufacturer_current_display"
     },
     "reviewDigest": {
       "pros": "实拼作者认为拼装复杂度在HG中偏高。",
@@ -10149,7 +10173,10 @@
     "universeCode": "RC",
     "universe": "Regild Century",
     "series": "高达 G之复国运动",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "userScreenshotSources": [
+      "IMG_8252.jpeg"
+    ]
   },
   {
     "id": "hg-gquuuuuux",
@@ -13067,5 +13094,343 @@
     "universe": "Patlabor",
     "series": "机动警察",
     "classificationStatus": "editorial_based_on_catalog_identity"
+  },
+  {
+    "id": "hg-exia-repair-ii",
+    "catalogNumber": 80,
+    "name": "能天使 Repair II 修复型",
+    "en": "Gundam Exia Repair II",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2009,
+    "score": null,
+    "officialJPY": 1540,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112587619000",
+    "officialStatus": "Bandai官方商品页面含税列示价格（2026-11-30检索），不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 1540,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112587619000",
+      "retrievedAt": "2026-11-30",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-30",
+        "dateStatus": "用户上传截图日期（截图本身未标示日历日期）",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 51,
+        "condition": "拼团报价；页面显示剩余4件，非长期普通售价",
+        "source": "IMG_8254.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-exia-repair-ii/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp",
+      "preview": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp",
+      "box": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp"
+    },
+    "publicImage": {
+      "path": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp",
+      "hash": "253e01f989b286b940c9b73de9a6d425716df24576fe4abe57d0ec2812725a4a",
+      "gitBlobSha": "57d569406445a5e6fb6d92802ec4d3b1c4ae6337",
+      "publishedAt": "2026-11-30",
+      "sourceFile": "IMG_8254.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 80
+    },
+    "imageStatus": "已归档用户截图裁剪图（缩略预览）",
+    "identity": {
+      "stableId": "hg-exia-repair-ii",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG Gundam 00 1/144 Gundam Exia Repair II",
+      "fullNameJA": "HG 1/144 ガンダムエクシア リペアII",
+      "fullNameZH": "能天使 Repair II 修复型",
+      "productLine": "HG Gundam 00",
+      "scale": "1/144",
+      "modelCode": "GN-001REII",
+      "seriesNumber": "44",
+      "edition": "standard",
+      "jan": "4573102557339",
+      "identityStatus": "screenshot_and_official_product",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112587619000",
+      "compiledAt": "2026-11-30"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1540,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112587619000",
+        "retrievedAt": "2026-11-30"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112587619000",
+        "retrievedAt": "2026-11-30",
+        "status": "manufacturer_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_official_product",
+        "retrievedAt": "2026-11-30"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8254.jpeg"
+    ],
+    "universeCode": "AD",
+    "universe": "Anno Domini",
+    "series": "机动战士高达00",
+    "classificationStatus": "editorial_based_on_official_product"
+  },
+  {
+    "id": "rg-sinanju",
+    "catalogNumber": 81,
+    "name": "新安洲 Sinanju",
+    "en": "MSN-06S Sinanju",
+    "grade": "RG",
+    "scale": "1/144",
+    "year": 2016,
+    "score": null,
+    "officialJPY": 5170,
+    "officialTax": "included",
+    "officialSource": "https://www.suruga-ya.jp/product/detail/603152719",
+    "officialStatus": "2026年11月再版含税参考价；经销商列示，Bandai较早商品页仍显示¥4,180",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 5170,
+      "tax": "included",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/603152719",
+      "retrievedAt": "2026-11-30",
+      "type": "retailer_reissue_price",
+      "status": "secondary_reissue_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-30",
+        "dateStatus": "用户上传截图日期（截图本身未标示日历日期）",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 168.89,
+        "condition": "12.12活动促销价，页面显示5.8折，划线价¥295；拼团价可能随活动变化",
+        "source": "IMG_8253.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30"
+        },
+        "displayedOriginal": 295,
+        "discountLabel": "5.8折；12.12促销"
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/rg/rg-sinanju/",
+    "imageSlots": {
+      "thumbnail": "assets/models/rg/rg-sinanju/public-8cce29298a132e25.webp",
+      "preview": "assets/models/rg/rg-sinanju/public-8cce29298a132e25.webp",
+      "box": "assets/models/rg/rg-sinanju/public-8cce29298a132e25.webp"
+    },
+    "publicImage": {
+      "path": "assets/models/rg/rg-sinanju/public-8cce29298a132e25.webp",
+      "hash": "8cce29298a132e25c17970d298a15a704550dbd64232519e2b84eaf0fd3e73f8",
+      "gitBlobSha": "e58b95f27ed8c18004711de51794329a23341fd1",
+      "publishedAt": "2026-11-30",
+      "sourceFile": "IMG_8253.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 105
+    },
+    "imageStatus": "已归档用户截图裁剪图（缩略预览）",
+    "identity": {
+      "stableId": "rg-sinanju",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "RG 1/144 MSN-06S Sinanju",
+      "fullNameJA": "RG 1/144 MSN-06S シナンジュ",
+      "fullNameZH": "新安洲 Sinanju",
+      "productLine": "RG",
+      "scale": "1/144",
+      "modelCode": "MSN-06S",
+      "seriesNumber": "22",
+      "edition": "standard",
+      "jan": "4573102616197",
+      "identityStatus": "screenshot_and_official_product",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/603152719",
+      "compiledAt": "2026-11-30"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 4180,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "legacy_official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660075905000",
+        "retrievedAt": "2026-11-30"
+      },
+      {
+        "amount": 5170,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "2026_reissue_retailer_price",
+        "source": "https://www.suruga-ya.jp/product/detail/603152719",
+        "retrievedAt": "2026-11-30"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-11",
+        "amount": 5170,
+        "currency": "JPY",
+        "tax": "included",
+        "status": "retailer_reissue_price_not_manufacturer_page",
+        "sourceUrl": "https://www.suruga-ya.jp/product/detail/603152719",
+        "retrievedAt": "2026-11-30"
+      }
+    ],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.suruga-ya.jp/product/detail/603152719",
+        "retrievedAt": "2026-11-30",
+        "status": "retailer_reissue_price"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_official_product",
+        "retrievedAt": "2026-11-30"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8253.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达UC",
+    "classificationStatus": "editorial_based_on_official_product"
+  },
+  {
+    "id": "hguc-stark-jegan",
+    "catalogNumber": 82,
+    "name": "强袭型杰刚 Stark Jegan",
+    "en": "RGM-89S Stark Jegan",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2010,
+    "score": null,
+    "officialJPY": 2530,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112619327000",
+    "officialStatus": "Bandai官方商品页面含税列示价格（2026-11-30检索），不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 2530,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112619327000",
+      "retrievedAt": "2026-11-30",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-30",
+        "dateStatus": "用户上传截图日期（截图本身未标示日历日期）",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 80.99,
+        "condition": "12.12大促优惠价；截图标注原价大促直降和现货；不视为长期普通价",
+        "source": "IMG_8255.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hguc-stark-jegan/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hguc-stark-jegan/public-ff983662b45acdbe.webp",
+      "preview": "assets/models/hg/hguc-stark-jegan/public-ff983662b45acdbe.webp",
+      "box": "assets/models/hg/hguc-stark-jegan/public-ff983662b45acdbe.webp"
+    },
+    "publicImage": {
+      "path": "assets/models/hg/hguc-stark-jegan/public-ff983662b45acdbe.webp",
+      "hash": "ff983662b45acdbeef31d770d925b489169c328d64852753fca9a4b3ffa5342f",
+      "gitBlobSha": "c4826f2a23374da7409c0adce62bdbbabcee9796",
+      "publishedAt": "2026-11-30",
+      "sourceFile": "IMG_8255.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 80
+    },
+    "imageStatus": "已归档用户截图裁剪图（缩略预览）",
+    "identity": {
+      "stableId": "hguc-stark-jegan",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 RGM-89S Stark Jegan",
+      "fullNameJA": "HGUC 1/144 スタークジェガン",
+      "fullNameZH": "强袭型杰刚 Stark Jegan",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "modelCode": "RGM-89S",
+      "seriesNumber": "104",
+      "edition": "standard",
+      "jan": "4573102591616",
+      "identityStatus": "screenshot_and_official_product",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112619327000",
+      "compiledAt": "2026-11-30"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 2530,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112619327000",
+        "retrievedAt": "2026-11-30"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112619327000",
+        "retrievedAt": "2026-11-30",
+        "status": "manufacturer_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_official_product",
+        "retrievedAt": "2026-11-30"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8255.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达UC",
+    "classificationStatus": "editorial_based_on_official_product"
   }
 ]
