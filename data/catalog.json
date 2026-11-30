@@ -13745,7 +13745,7 @@
       "preview": "assets/models/other/ng-airmaster-burst-1996/preview.webp",
       "box": "assets/models/other/ng-airmaster-burst-1996/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "ng-airmaster-burst-1996",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13840,7 +13840,7 @@
       "preview": "assets/models/hg/old-gundam-x-1-100/preview.webp",
       "box": "assets/models/hg/old-gundam-x-1-100/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "old-gundam-x-1-100",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13944,7 +13944,7 @@
       "preview": "assets/models/other/ng-leopard-destroy-1996/preview.webp",
       "box": "assets/models/other/ng-leopard-destroy-1996/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "ng-leopard-destroy-1996",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14039,7 +14039,7 @@
       "preview": "assets/models/pg/pg-00-seven-sword-g/preview.webp",
       "box": "assets/models/pg/pg-00-seven-sword-g/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "pg-00-seven-sword-g",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14134,7 +14134,7 @@
       "preview": "assets/models/pg/pgu-nu-gundam/preview.webp",
       "box": "assets/models/pg/pgu-nu-gundam/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "pgu-nu-gundam",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14229,7 +14229,7 @@
       "preview": "assets/models/pg/pg-phenex-narrative/preview.webp",
       "box": "assets/models/pg/pg-phenex-narrative/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "pg-phenex-narrative",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14324,7 +14324,7 @@
       "preview": "assets/models/pg/pgu-rx78-2/preview.webp",
       "box": "assets/models/pg/pgu-rx78-2/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "pgu-rx78-2",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14419,7 +14419,7 @@
       "preview": "assets/models/pg/pg-unicorn-rx0/preview.webp",
       "box": "assets/models/pg/pg-unicorn-rx0/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "pg-unicorn-rx0",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14514,7 +14514,7 @@
       "preview": "assets/models/pg/pg-wing-zero-custom/preview.webp",
       "box": "assets/models/pg/pg-wing-zero-custom/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "pg-wing-zero-custom",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14609,7 +14609,7 @@
       "preview": "assets/models/pg/pg-strike-freedom/preview.webp",
       "box": "assets/models/pg/pg-strike-freedom/box.webp"
     },
-    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
     "identity": {
       "stableId": "pg-strike-freedom",
       "manufacturer": "Bandai / Bandai Spirits",
