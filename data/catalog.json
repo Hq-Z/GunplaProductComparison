@@ -10011,7 +10011,7 @@
     "name": "G-Self 完美背包",
     "en": "G-Self Perfect Pack",
     "year": 2015,
-    "score": null,
+    "score": 7.8,
     "officialJPY": 2970,
     "officialStatus": "Bandai官方页面目前含税列示¥2,970（曾收录旧¥2,750参考价，保留历史）",
     "images": [
@@ -10024,7 +10024,7 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 74,
-        "condition": "拼团优惠价；截图显示已抢38件，非长期普通价",
+        "condition": "盒损；拼团优惠价，页面显示已抢38件；非正常盒况报价",
         "source": "IMG_8252.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
@@ -10176,7 +10176,8 @@
     "classificationStatus": "editorial_based_on_catalog_identity",
     "userScreenshotSources": [
       "IMG_8252.jpeg"
-    ]
+    ],
+    "scoreStatus": "暂定主观评分（非外部评测分数）"
   },
   {
     "id": "hg-gquuuuuux",
@@ -13103,7 +13104,7 @@
     "grade": "HG",
     "scale": "1/144",
     "year": 2009,
-    "score": null,
+    "score": 8.2,
     "officialJPY": 1540,
     "officialTax": "included",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112587619000",
@@ -13178,9 +13179,21 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/00/0h44/0h44_p_e.htm",
+        "retrievedAt": "2026-11-30",
+        "summary": "继承初版HG能天使的扎实关节与可动；透明绿GN剑刃，可选两种GN驱动器外观。 外形变化较细微，腿部细节偏简洁。",
+        "pros": "继承初版HG能天使的扎实关节与可动；透明绿GN剑刃，可选两种GN驱动器外观。",
+        "cons": "外形变化较细微，腿部细节偏简洁。",
+        "verdict": "低价且适合把玩，优先推荐。",
+        "evidence": "review excerpts"
+      }
+    ],
     "detailResearch": {
-      "status": "not_requested_this_update"
+      "status": "review_excerpt_collected",
+      "note": "评测摘要与编辑建议分开，非本人实测"
     },
     "provenance": {
       "officialJPY": {
@@ -13199,7 +13212,18 @@
     "universeCode": "AD",
     "universe": "Anno Domini",
     "series": "机动战士高达00",
-    "classificationStatus": "editorial_based_on_official_product"
+    "classificationStatus": "editorial_based_on_official_product",
+    "reviewDigest": {
+      "pros": "继承初版HG能天使的扎实关节与可动；透明绿GN剑刃，可选两种GN驱动器外观。",
+      "cons": "外形变化较细微，腿部细节偏简洁。",
+      "verdict": "低价且适合把玩，优先推荐。",
+      "sourceUrl": "https://www.dalong.net/reviews/00/0h44/0h44_p_e.htm",
+      "retrievedAt": "2026-11-30",
+      "evidence": "Dalong 实拼评测摘要；购买建议为编辑判断"
+    },
+    "assessment": "继承初版HG能天使的扎实关节与可动；透明绿GN剑刃，可选两种GN驱动器外观。 外形变化较细微，腿部细节偏简洁。",
+    "assessmentStatus": "依据第三方实拼评测的编辑归纳",
+    "scoreStatus": "暂定主观评分（非外部评测分数）"
   },
   {
     "id": "rg-sinanju",
@@ -13209,7 +13233,7 @@
     "grade": "RG",
     "scale": "1/144",
     "year": 2016,
-    "score": null,
+    "score": 7.4,
     "officialJPY": 5170,
     "officialTax": "included",
     "officialSource": "https://www.suruga-ya.jp/product/detail/603152719",
@@ -13301,12 +13325,26 @@
         "tax": "included",
         "status": "retailer_reissue_price_not_manufacturer_page",
         "sourceUrl": "https://www.suruga-ya.jp/product/detail/603152719",
-        "retrievedAt": "2026-11-30"
+        "retrievedAt": "2026-11-30",
+        "additionalSourceUrl": "https://harmonizers-jp.com/gunpla-restock-schedule-november-2026/",
+        "scheduledDate": "2026-11-16"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/rg/rg22/rg22_p_e.htm",
+        "retrievedAt": "2026-11-30",
+        "summary": "红色高光外甲、金色电镀独立分件，舱门及背包展开机构丰富。 沿用Mk-II骨架并延长连接，关节晃动、部分外甲易掉、站立平衡较差。",
+        "pros": "红色高光外甲、金色电镀独立分件，舱门及背包展开机构丰富。",
+        "cons": "沿用Mk-II骨架并延长连接，关节晃动、部分外甲易掉、站立平衡较差。",
+        "verdict": "适合静态展示，建议配支架；不优先推荐频繁把玩。",
+        "evidence": "review excerpts"
+      }
+    ],
     "detailResearch": {
-      "status": "not_requested_this_update"
+      "status": "review_excerpt_collected",
+      "note": "评测摘要与编辑建议分开，非本人实测"
     },
     "provenance": {
       "officialJPY": {
@@ -13325,7 +13363,18 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达UC",
-    "classificationStatus": "editorial_based_on_official_product"
+    "classificationStatus": "editorial_based_on_official_product",
+    "reviewDigest": {
+      "pros": "红色高光外甲、金色电镀独立分件，舱门及背包展开机构丰富。",
+      "cons": "沿用Mk-II骨架并延长连接，关节晃动、部分外甲易掉、站立平衡较差。",
+      "verdict": "适合静态展示，建议配支架；不优先推荐频繁把玩。",
+      "sourceUrl": "https://www.dalong.net/reviews/rg/rg22/rg22_p_e.htm",
+      "retrievedAt": "2026-11-30",
+      "evidence": "Dalong 实拼评测摘要；购买建议为编辑判断"
+    },
+    "assessment": "红色高光外甲、金色电镀独立分件，舱门及背包展开机构丰富。 沿用Mk-II骨架并延长连接，关节晃动、部分外甲易掉、站立平衡较差。",
+    "assessmentStatus": "依据第三方实拼评测的编辑归纳",
+    "scoreStatus": "暂定主观评分（非外部评测分数）"
   },
   {
     "id": "hguc-stark-jegan",
@@ -13335,7 +13384,7 @@
     "grade": "HG",
     "scale": "1/144",
     "year": 2010,
-    "score": null,
+    "score": 8.1,
     "officialJPY": 2530,
     "officialTax": "included",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112619327000",
@@ -13410,9 +13459,21 @@
       }
     ],
     "reissues": [],
-    "reviews": [],
+    "reviews": [
+      {
+        "source": "Dalong.net",
+        "url": "https://www.dalong.net/reviews/hg/h104/h104_p_j.htm",
+        "retrievedAt": "2026-11-30",
+        "summary": "肩部三联装导弹、加装装甲、关节保持力可靠。 沿用部分杰刚结构，可动范围一般，地面动作受限。",
+        "pros": "肩部三联装导弹、加装装甲、关节保持力可靠。",
+        "cons": "沿用部分杰刚结构，可动范围一般，地面动作受限。",
+        "verdict": "扎实的UC量产机收藏，价格有优势。",
+        "evidence": "review excerpts"
+      }
+    ],
     "detailResearch": {
-      "status": "not_requested_this_update"
+      "status": "review_excerpt_collected",
+      "note": "评测摘要与编辑建议分开，非本人实测"
     },
     "provenance": {
       "officialJPY": {
@@ -13431,6 +13492,17 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达UC",
-    "classificationStatus": "editorial_based_on_official_product"
+    "classificationStatus": "editorial_based_on_official_product",
+    "reviewDigest": {
+      "pros": "肩部三联装导弹、加装装甲、关节保持力可靠。",
+      "cons": "沿用部分杰刚结构，可动范围一般，地面动作受限。",
+      "verdict": "扎实的UC量产机收藏，价格有优势。",
+      "sourceUrl": "https://www.dalong.net/reviews/hg/h104/h104_p_j.htm",
+      "retrievedAt": "2026-11-30",
+      "evidence": "Dalong 实拼评测摘要；购买建议为编辑判断"
+    },
+    "assessment": "肩部三联装导弹、加装装甲、关节保持力可靠。 沿用部分杰刚结构，可动范围一般，地面动作受限。",
+    "assessmentStatus": "依据第三方实拼评测的编辑归纳",
+    "scoreStatus": "暂定主观评分（非外部评测分数）"
   }
 ]
