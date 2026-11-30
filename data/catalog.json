@@ -13698,5 +13698,964 @@
     "universe": "Universal Century",
     "series": "机动战士高达 Twilight AXIS",
     "classificationStatus": "official_product_based"
+  },
+  {
+    "id": "ng-airmaster-burst-1996",
+    "catalogNumber": 85,
+    "name": "空中霸王爆裂者（1996版）",
+    "en": "GW-9800-B Gundam Airmaster Burst",
+    "grade": "Other",
+    "scale": "1/144",
+    "year": 1996,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 550,
+    "officialTax": "included",
+    "officialSource": "https://www.1999.co.jp/10020416",
+    "officialStatus": "旧版标价由经销商存档核对；非2026新模型售价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 550,
+      "tax": "included",
+      "sourceUrl": "https://www.1999.co.jp/10020416",
+      "retrievedAt": "2026-12-01",
+      "type": "retailer_archived_msrp",
+      "status": "archived_list_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 37.4,
+        "condition": "惊喜特价，限量拼团；截图标注最后5件",
+        "source": "IMG_8280.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/other/ng-airmaster-burst-1996/",
+    "imageSlots": {
+      "thumbnail": "assets/models/other/ng-airmaster-burst-1996/thumbnail.webp",
+      "preview": "assets/models/other/ng-airmaster-burst-1996/preview.webp",
+      "box": "assets/models/other/ng-airmaster-burst-1996/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "ng-airmaster-burst-1996",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "1996 1/144 Gundam X original kit GW-9800-B Gundam Airmaster Burst",
+      "fullNameZH": "空中霸王爆裂者（1996版）",
+      "productLine": "1996 1/144 Gundam X original kit",
+      "scale": "1/144",
+      "modelCode": "GW-9800-B",
+      "seriesNumber": "08",
+      "edition": "standard_1996",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.1999.co.jp/10020416",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 550,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "retailer_archived_msrp",
+        "source": "https://www.1999.co.jp/10020416",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.1999.co.jp/10020416",
+        "retrievedAt": "2026-12-01",
+        "status": "retailer_archived_msrp"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8280.jpeg"
+    ],
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达X",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "old-gundam-x-1-100",
+    "catalogNumber": 86,
+    "name": "高达X（1996旧版1/100）",
+    "en": "GX-9900 Gundam X",
+    "grade": "HG",
+    "scale": "1/100",
+    "year": 1996,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 2090,
+    "officialTax": "included",
+    "officialSource": "https://p-bandai.jp/gundambase/a0004/list-da20-e69/",
+    "officialStatus": "2026年09月已实施的官方再版价（来源为 P-Bandai 商品列表）",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 2090,
+      "tax": "included",
+      "sourceUrl": "https://p-bandai.jp/gundambase/a0004/list-da20-e69/",
+      "retrievedAt": "2026-12-01",
+      "type": "2026_premium_bandai_reissue_price",
+      "status": "reissue_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 69,
+        "condition": "券后价；截图显示已优惠3元，不重复减券；24小时内发货",
+        "source": "IMG_8279.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/old-gundam-x-1-100/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/old-gundam-x-1-100/thumbnail.webp",
+      "preview": "assets/models/hg/old-gundam-x-1-100/preview.webp",
+      "box": "assets/models/hg/old-gundam-x-1-100/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "old-gundam-x-1-100",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "1996 HG 1/100 Gundam X GX-9900 Gundam X",
+      "fullNameZH": "高达X（1996旧版1/100）",
+      "productLine": "1996 HG 1/100 Gundam X",
+      "scale": "1/100",
+      "modelCode": "GX-9900",
+      "seriesNumber": null,
+      "edition": "original_1996",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://p-bandai.jp/gundambase/a0004/list-da20-e69/",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "2026_premium_bandai_reissue_price",
+        "source": "https://p-bandai.jp/gundambase/a0004/list-da20-e69/",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-09",
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "status": "published_reissue_price",
+        "sourceUrl": "https://p-bandai.jp/gundambase/a0004/list-da20-e69/"
+      }
+    ],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://p-bandai.jp/gundambase/a0004/list-da20-e69/",
+        "retrievedAt": "2026-12-01",
+        "status": "2026_premium_bandai_reissue_price"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8279.jpeg"
+    ],
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达X",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "ng-leopard-destroy-1996",
+    "catalogNumber": 87,
+    "name": "斑豹毁灭者（旧版1/144）",
+    "en": "GT-9600-D Gundam Leopard Destroy",
+    "grade": "Other",
+    "scale": "1/144",
+    "year": 1996,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 550,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425550220000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 550,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425550220000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 37.8,
+        "condition": "页面显示¥37.80；先用后付为付款方式，不额外折价",
+        "source": "IMG_8278.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/other/ng-leopard-destroy-1996/",
+    "imageSlots": {
+      "thumbnail": "assets/models/other/ng-leopard-destroy-1996/thumbnail.webp",
+      "preview": "assets/models/other/ng-leopard-destroy-1996/preview.webp",
+      "box": "assets/models/other/ng-leopard-destroy-1996/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "ng-leopard-destroy-1996",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "1996 1/144 Gundam X original kit GT-9600-D Gundam Leopard Destroy",
+      "fullNameZH": "斑豹毁灭者（旧版1/144）",
+      "productLine": "1996 1/144 Gundam X original kit",
+      "scale": "1/144",
+      "modelCode": "GT-9600-D",
+      "seriesNumber": "09",
+      "edition": "standard_1996",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425550220000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 550,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425550220000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425550220000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8278.jpeg"
+    ],
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达X",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "pg-00-seven-sword-g",
+    "catalogNumber": 88,
+    "name": "七剑型00高达 Seven Sword/G",
+    "en": "00 Gundam Seven Sword/G",
+    "grade": "PG",
+    "scale": "1/60",
+    "year": 2018,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 25300,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102555823000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 25300,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102555823000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 1429,
+        "condition": "拼团显示售价；未显示额外优惠",
+        "source": "IMG_8277.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/pg/pg-00-seven-sword-g/",
+    "imageSlots": {
+      "thumbnail": "assets/models/pg/pg-00-seven-sword-g/thumbnail.webp",
+      "preview": "assets/models/pg/pg-00-seven-sword-g/preview.webp",
+      "box": "assets/models/pg/pg-00-seven-sword-g/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "pg-00-seven-sword-g",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "PG 1/60 00 Gundam Seven Sword/G",
+      "fullNameZH": "七剑型00高达 Seven Sword/G",
+      "productLine": "PG 1/60",
+      "scale": "1/60",
+      "modelCode": "GN-0000GNHW/7SG",
+      "seriesNumber": "",
+      "edition": "standard",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102555823000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 25300,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102555823000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102555823000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8277.jpeg"
+    ],
+    "universeCode": "AD",
+    "universe": "Anno Domini",
+    "series": "机动战士高达00",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "pgu-nu-gundam",
+    "catalogNumber": 89,
+    "name": "PGU ν高达（牛高达）",
+    "en": "RX-93 Nu Gundam PG UNLEASHED",
+    "grade": "PG",
+    "scale": "1/60",
+    "year": 2026,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 66000,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102691910000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 66000,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102691910000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 2668,
+        "condition": "12.12券后价；截图另示划线价¥2700及直降¥27；不额外重复扣减",
+        "source": "IMG_8276.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/pg/pgu-nu-gundam/",
+    "imageSlots": {
+      "thumbnail": "assets/models/pg/pgu-nu-gundam/thumbnail.webp",
+      "preview": "assets/models/pg/pgu-nu-gundam/preview.webp",
+      "box": "assets/models/pg/pgu-nu-gundam/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "pgu-nu-gundam",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "PG UNLEASHED 1/60 RX-93 Nu Gundam PG UNLEASHED",
+      "fullNameZH": "PGU ν高达（牛高达）",
+      "productLine": "PG UNLEASHED 1/60",
+      "scale": "1/60",
+      "modelCode": "RX-93",
+      "seriesNumber": null,
+      "edition": "standard",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102691910000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 66000,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102691910000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102691910000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8276.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达 逆袭的夏亚",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "pg-phenex-narrative",
+    "catalogNumber": 90,
+    "name": "PG 菲尼克斯（NT版镀金）",
+    "en": "RX-0 Unicorn Gundam 03 Phenex (Narrative Ver.)",
+    "grade": "PG",
+    "scale": "1/60",
+    "year": 2021,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 53900,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102612380000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 53900,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102612380000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 2883.36,
+        "condition": "券后价；截图标注已优惠5元，预售、5天内发货",
+        "source": "IMG_8275.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/pg/pg-phenex-narrative/",
+    "imageSlots": {
+      "thumbnail": "assets/models/pg/pg-phenex-narrative/thumbnail.webp",
+      "preview": "assets/models/pg/pg-phenex-narrative/preview.webp",
+      "box": "assets/models/pg/pg-phenex-narrative/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "pg-phenex-narrative",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "PG 1/60 Premium Bandai RX-0 Unicorn Gundam 03 Phenex (Narrative Ver.)",
+      "fullNameZH": "PG 菲尼克斯（NT版镀金）",
+      "productLine": "PG 1/60 Premium Bandai",
+      "scale": "1/60",
+      "modelCode": "RX-0",
+      "seriesNumber": null,
+      "edition": "narrative_gold_coating",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102612380000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 53900,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102612380000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102612380000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8275.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达NT",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "pgu-rx78-2",
+    "catalogNumber": 91,
+    "name": "PGU RX-78-2 元祖高达",
+    "en": "RX-78-2 Gundam PG UNLEASHED",
+    "grade": "PG",
+    "scale": "1/60",
+    "year": 2020,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 27500,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102607652000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 27500,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102607652000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 1485,
+        "condition": "券后价；截图标注已优惠5元，不重复减券",
+        "source": "IMG_8274.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/pg/pgu-rx78-2/",
+    "imageSlots": {
+      "thumbnail": "assets/models/pg/pgu-rx78-2/thumbnail.webp",
+      "preview": "assets/models/pg/pgu-rx78-2/preview.webp",
+      "box": "assets/models/pg/pgu-rx78-2/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "pgu-rx78-2",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "PG UNLEASHED 1/60 RX-78-2 Gundam PG UNLEASHED",
+      "fullNameZH": "PGU RX-78-2 元祖高达",
+      "productLine": "PG UNLEASHED 1/60",
+      "scale": "1/60",
+      "modelCode": "RX-78-2",
+      "seriesNumber": null,
+      "edition": "standard",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102607652000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 27500,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102607652000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102607652000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8274.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "pg-unicorn-rx0",
+    "catalogNumber": 92,
+    "name": "PG 独角兽高达（一号机）",
+    "en": "RX-0 Unicorn Gundam",
+    "grade": "PG",
+    "scale": "1/60",
+    "year": 2014,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 24200,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112943651000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 24200,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112943651000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 980,
+        "condition": "售价¥980，截图未标券后；无额外折扣计算",
+        "source": "IMG_8273.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/pg/pg-unicorn-rx0/",
+    "imageSlots": {
+      "thumbnail": "assets/models/pg/pg-unicorn-rx0/thumbnail.webp",
+      "preview": "assets/models/pg/pg-unicorn-rx0/preview.webp",
+      "box": "assets/models/pg/pg-unicorn-rx0/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "pg-unicorn-rx0",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "PG 1/60 RX-0 Unicorn Gundam",
+      "fullNameZH": "PG 独角兽高达（一号机）",
+      "productLine": "PG 1/60",
+      "scale": "1/60",
+      "modelCode": "RX-0",
+      "seriesNumber": null,
+      "edition": "standard",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112943651000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 24200,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112943651000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112943651000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8273.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达UC",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "pg-wing-zero-custom",
+    "catalogNumber": 93,
+    "name": "PG 飞翼零式天使（EW）",
+    "en": "XXXG-00W0 Wing Gundam Zero Custom",
+    "grade": "PG",
+    "scale": "1/60",
+    "year": 2000,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 16500,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425776590000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 16500,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425776590000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 665,
+        "condition": "页面显示售价¥665；非MG或新款MGSD",
+        "source": "IMG_8272.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/pg/pg-wing-zero-custom/",
+    "imageSlots": {
+      "thumbnail": "assets/models/pg/pg-wing-zero-custom/thumbnail.webp",
+      "preview": "assets/models/pg/pg-wing-zero-custom/preview.webp",
+      "box": "assets/models/pg/pg-wing-zero-custom/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "pg-wing-zero-custom",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "PG 1/60 XXXG-00W0 Wing Gundam Zero Custom",
+      "fullNameZH": "PG 飞翼零式天使（EW）",
+      "productLine": "PG 1/60",
+      "scale": "1/60",
+      "modelCode": "XXXG-00W0",
+      "seriesNumber": null,
+      "edition": "endless_waltz",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425776590000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 16500,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425776590000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425776590000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8272.jpeg"
+    ],
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "新机动战记高达W Endless Waltz",
+    "classificationStatus": "based_on_product_and_screenshot"
+  },
+  {
+    "id": "pg-strike-freedom",
+    "catalogNumber": 94,
+    "name": "PG 强袭自由高达",
+    "en": "ZGMF-X20A Strike Freedom Gundam",
+    "grade": "PG",
+    "scale": "1/60",
+    "year": 2010,
+    "score": null,
+    "scoreStatus": "待评测；未根据价格虚构模型评分",
+    "officialJPY": 27500,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112655066000",
+    "officialStatus": "Bandai Spirits 商品页含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 27500,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112655066000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "截图未显示实际日历日期；按用户提供当天记录",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 829.99,
+        "condition": "12.12促销价；截图划线¥849，直降¥19.01，不额外重复扣减",
+        "source": "IMG_8271.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/pg/pg-strike-freedom/",
+    "imageSlots": {
+      "thumbnail": "assets/models/pg/pg-strike-freedom/thumbnail.webp",
+      "preview": "assets/models/pg/pg-strike-freedom/preview.webp",
+      "box": "assets/models/pg/pg-strike-freedom/box.webp"
+    },
+    "imageStatus": "本次上传的商品截图已收到，尚待图片裁剪与远程GitHub资产上传验证",
+    "identity": {
+      "stableId": "pg-strike-freedom",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "PG 1/60 ZGMF-X20A Strike Freedom Gundam",
+      "fullNameZH": "PG 强袭自由高达",
+      "productLine": "PG 1/60",
+      "scale": "1/60",
+      "modelCode": "ZGMF-X20A",
+      "seriesNumber": null,
+      "edition": "standard",
+      "identityStatus": "screenshot_and_product_reference_verified",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112655066000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 27500,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112655066000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112655066000",
+        "retrievedAt": "2026-12-01",
+        "status": "official_product_page"
+      },
+      "identity": {
+        "sourceType": "user_screenshot_and_catalog_reference",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8271.jpeg"
+    ],
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED DESTINY",
+    "classificationStatus": "based_on_product_and_screenshot"
   }
 ]
