@@ -13504,5 +13504,199 @@
     "assessment": "肩部三联装导弹、加装装甲、关节保持力可靠。 沿用部分杰刚结构，可动范围一般，地面动作受限。",
     "assessmentStatus": "依据第三方实拼评测的编辑归纳",
     "scoreStatus": "暂定主观评分（非外部评测分数）"
+  },
+  {
+    "id": "hguc-gp03s-stamen",
+    "catalogNumber": 83,
+    "name": "高达 GP03S 雄蕊（Stamen）",
+    "en": "RX-78GP03S Gundam GP03S Stamen",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2001,
+    "releaseDate": "2001-12",
+    "score": null,
+    "officialJPY": 1760,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112070166000",
+    "officialStatus": "Bandai Spirits 商品页含税价；旧款标价可能变化",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 1760,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112070166000",
+      "retrievedAt": "2026-11-30",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-30",
+        "dateStatus": "用户截图收到日期；截图无日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 55,
+        "condition": "惊喜特价／限量拼团；页面显示最后3件，可能随活动变化；满220减2未计入",
+        "source": "IMG_8269.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hguc-gp03s-stamen/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hguc-gp03s-stamen/thumbnail.webp",
+      "preview": "assets/models/hg/hguc-gp03s-stamen/preview.webp",
+      "box": "assets/models/hg/hguc-gp03s-stamen/box.webp"
+    },
+    "imageStatus": "用户截图待处理裁剪与发布",
+    "identity": {
+      "stableId": "hguc-gp03s-stamen",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 RX-78GP03S Gundam GP03S Stamen",
+      "fullNameJA": "HGUC 1/144 ガンダムGP03S ステイメン",
+      "fullNameZH": "HGUC 1/144 高达GP03S 雄蕊",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "modelCode": "RX-78GP03S",
+      "seriesNumber": "025",
+      "edition": "standard",
+      "jan": "4573102609670",
+      "identityStatus": "user_screenshot_official_product_and_secondary_jan",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112070166000",
+      "compiledAt": "2026-11-30"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1760,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112070166000",
+        "retrievedAt": "2026-11-30"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112070166000",
+        "retrievedAt": "2026-11-30",
+        "status": "verified_official_product_page"
+      },
+      "identity": {
+        "sourceType": "screenshot_and_official_product",
+        "retrievedAt": "2026-11-30"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8269.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达0083 STARDUST MEMORY",
+    "classificationStatus": "official_product_based"
+  },
+  {
+    "id": "hguc-tristan-an01",
+    "catalogNumber": 84,
+    "name": "高达 AN-01 崔斯坦（Tristan）",
+    "en": "RX-78AN-01 Gundam AN-01 Tristan",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2017,
+    "releaseDate": "2017-06-10",
+    "score": null,
+    "officialJPY": 1650,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660184225000",
+    "officialStatus": "Bandai Spirits 商品页含税价；未来预告再版价格不提前采用",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 1650,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660184225000",
+      "retrievedAt": "2026-11-30",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-11-30",
+        "dateStatus": "用户截图收到日期；截图无日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 58.9,
+        "condition": "12.12大促优惠；截图显示现货及预计后天送达，非长期普通售价",
+        "source": "IMG_8267.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hguc-tristan-an01/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hguc-tristan-an01/thumbnail.webp",
+      "preview": "assets/models/hg/hguc-tristan-an01/preview.webp",
+      "box": "assets/models/hg/hguc-tristan-an01/box.webp"
+    },
+    "imageStatus": "用户截图待处理裁剪与发布",
+    "identity": {
+      "stableId": "hguc-tristan-an01",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HG 1/144 RX-78AN-01 Gundam AN-01 Tristan",
+      "fullNameJA": "HG 1/144 ガンダムAN-01 トリスタン",
+      "fullNameZH": "HG 1/144 高达 AN-01 崔斯坦",
+      "productLine": "HGUC",
+      "scale": "1/144",
+      "modelCode": "RX-78AN-01",
+      "seriesNumber": "205",
+      "edition": "standard",
+      "jan": "4573102574053",
+      "identityStatus": "user_screenshot_official_product_and_secondary_jan",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660184225000",
+      "compiledAt": "2026-11-30"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1650,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660184225000",
+        "retrievedAt": "2026-11-30"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660184225000",
+        "retrievedAt": "2026-11-30",
+        "status": "verified_official_product_page"
+      },
+      "identity": {
+        "sourceType": "screenshot_and_official_product",
+        "retrievedAt": "2026-11-30"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8267.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达 Twilight AXIS",
+    "classificationStatus": "official_product_based"
   }
 ]
