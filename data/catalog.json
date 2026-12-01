@@ -9430,7 +9430,28 @@
     "officialJPY": 7700,
     "officialStatus": "官方商店标价（含税），库存未确认",
     "images": [],
-    "prices": [],
+    "prices": [
+      {
+        "date": "2026-11-30",
+        "dateStatus": "Supabase 用户投稿日期（UTC）",
+        "submittedAt": "2026-11-30T00:50:27.486603Z",
+        "platform": "淘宝",
+        "currency": "CNY",
+        "amount": 279,
+        "condition": "普通售价",
+        "contributor": "匿名玩家",
+        "submissionId": "872a51b7-ab3b-479f-9fe4-b05e088a0a23",
+        "source": "社区报价 · 管理员人工采纳",
+        "provenance": {
+          "sourceType": "community_submission",
+          "observedAt": "2026-11-30T00:50:27.486603Z",
+          "reviewedAt": "2026-12-01",
+          "status": "human_approved_without_external_verification",
+          "sourceUrl": null,
+          "reviewNote": "管理员在聊天中明确指示采纳网页用户提交的报价，未由助手独立验证商品页面"
+        }
+      }
+    ],
     "assessment": "待核实",
     "assessmentStatus": "待核实",
     "interest": "此前推荐清单，未确认购买意向",
@@ -10676,7 +10697,7 @@
     "yearStatus": "初步资料，待核实",
     "score": null,
     "officialJPY": 1100,
-    "officialStatus": "2024年官方再版定价（含税）",
+    "officialStatus": "Bandai Spirits 商品页含税价；旧版 1997年11月发售",
     "images": [],
     "prices": [
       {
@@ -10693,6 +10714,21 @@
           "observedAt": null,
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-12-01",
+        "dateStatus": "用户截图收到日期；截图仅显示时间未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 172.8,
+        "condition": "12.12 券后价；页面显示原拼单价¥180，不重复扣券；1997年原版盒绘",
+        "source": "IMG_8284.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        },
+        "displayedOriginal": 180
       }
     ],
     "assessment": "待核实",
@@ -10700,15 +10736,15 @@
     "interest": "用户截图",
     "assetFolder": "assets/models/hg/hg-griepe-1997/",
     "imageSlots": {
-      "thumbnail": "assets/models/hg/hg-griepe-1997/thumbnail.webp",
-      "preview": "assets/models/hg/hg-griepe-1997/preview.webp",
+      "thumbnail": "assets/models/hg/hg-griepe-1997/public-3669d040aba489df.webp",
+      "preview": "assets/models/hg/hg-griepe-1997/public-3669d040aba489df.webp",
       "front": "assets/models/hg/hg-griepe-1997/front.webp",
       "rear": "assets/models/hg/hg-griepe-1997/rear.webp",
       "frame": "assets/models/hg/hg-griepe-1997/frame.webp",
-      "box": "assets/models/hg/hg-griepe-1997/box.webp"
+      "box": "assets/models/hg/hg-griepe-1997/public-3669d040aba489df.webp"
     },
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HG%201%2F144%20Gundam%20Griepe%20OZX-GU03CA%201997%20original",
-    "imageStatus": "用户截图已裁剪；可导入私有图片包",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "imageReference": "IMG_8134.jpeg",
     "provenance": {
       "audit": {
@@ -10730,10 +10766,9 @@
         "retrievedAt": null
       },
       "officialJPY": {
-        "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_14304",
-        "retrievedAt": "2026-11-29",
-        "status": "verified_official",
-        "priceType": "official_reissue_2024"
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425594309000",
+        "retrievedAt": "2026-12-01",
+        "status": "verified_official_product_page"
       },
       "score": {
         "sourceType": "subjective_assessment",
@@ -10741,7 +10776,7 @@
       }
     },
     "officialTax": "included",
-    "officialSource": "https://gundam-official.com/news/i/news/gunpla/01_14304",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425594309000",
     "officialPriceHistory": [
       {
         "amount": 1100,
@@ -10750,6 +10785,14 @@
         "type": "official_reissue_2024",
         "source": "https://gundam-official.com/news/i/news/gunpla/01_14304",
         "retrievedAt": "2026-11-29"
+      },
+      {
+        "amount": 1100,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425594309000",
+        "retrievedAt": "2026-12-01"
       }
     ],
     "reissues": [],
@@ -10770,10 +10813,10 @@
       "policy": "latest_known_effective_reissue_or_manufacturer_price",
       "amount": 1100,
       "tax": "included",
-      "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_14304",
-      "retrievedAt": "2026-11-29",
-      "type": "official_reissue_2024",
-      "status": "existing_catalog_record"
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425594309000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
     },
     "reviewDigest": {
       "pros": "机翼包裹双臂的MA变形设计巧妙，变形后连接稳定。",
@@ -10802,16 +10845,34 @@
       "stableId": "hg-griepe-1997"
     },
     "publicImage": {
-      "path": "assets/models/hg/hg-griepe-1997/public-4bb08929f25169de.webp",
-      "hash": "4bb08929f25169de173b18374667014a187cbed4a98f6f0c901e43a62794cbaa",
-      "publishedAt": "2026-11-29T19:55:46.147Z",
-      "sourceUrl": null
+      "path": "assets/models/hg/hg-griepe-1997/public-3669d040aba489df.webp",
+      "hash": "3669d040aba489dfc08f0af5ccba6a5aaba48880bfc7f2d29377c5afadfe6837",
+      "gitBlobSha": "f187e7c45696145a02b1e648345196f64e052882",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8284.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 512,
+      "width": 367,
+      "height": 512,
+      "bytes": 48664
     },
     "catalogNumber": 62,
     "universeCode": "AC",
     "universe": "After Colony",
     "series": "高达 W G-UNIT",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "imageHistory": [
+      {
+        "path": "assets/models/hg/hg-griepe-1997/public-4bb08929f25169de.webp",
+        "hash": "4bb08929f25169de173b18374667014a187cbed4a98f6f0c901e43a62794cbaa",
+        "publishedAt": "2026-11-29T19:55:46.147Z",
+        "sourceUrl": null
+      }
+    ],
+    "userScreenshotSources": [
+      "IMG_8284.jpeg"
+    ]
   },
   {
     "id": "hg-hydra",
@@ -14787,5 +14848,335 @@
       "height": 467,
       "bytes": 53094
     }
+  },
+  {
+    "id": "hg-airmaster-original-1-100",
+    "catalogNumber": 95,
+    "name": "空中霸王高达（1996 HG 1/100）",
+    "en": "GW-9800 Gundam Airmaster",
+    "grade": "HG",
+    "scale": "1/100",
+    "year": 1996,
+    "releaseDate": "1996-05",
+    "score": null,
+    "scoreStatus": "待实拼评测",
+    "officialJPY": 2090,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425532752000",
+    "officialStatus": "Bandai Spirits 官方商品页显示含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 2090,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425532752000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "用户截图收到日期；截图仅显示时间未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 70,
+        "condition": "拼多多拼团价；页面没有标出额外券后折扣",
+        "source": "IMG_8283.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-airmaster-original-1-100/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-airmaster-original-1-100/public-51019626288412c1.webp",
+      "preview": "assets/models/hg/hg-airmaster-original-1-100/public-51019626288412c1.webp",
+      "box": "assets/models/hg/hg-airmaster-original-1-100/public-51019626288412c1.webp"
+    },
+    "identity": {
+      "stableId": "hg-airmaster-original-1-100",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "1/100 original HG Gundam X GW-9800 Gundam Airmaster",
+      "fullNameJA": "1/100 ガンダムエアマスター",
+      "fullNameZH": "空中霸王高达（1996 HG 1/100）",
+      "productLine": "1/100 original HG Gundam X",
+      "modelCode": "GW-9800",
+      "seriesNumber": "02",
+      "edition": "1996 original",
+      "scale": "1/100",
+      "identityStatus": "user_screenshot_and_manufacturer_product_page",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425532752000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425532752000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425532752000",
+        "retrievedAt": "2026-12-01",
+        "status": "verified_official_product_page"
+      },
+      "identity": {
+        "sourceType": "screenshot_and_official_manufacturer",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8283.jpeg"
+    ],
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达X",
+    "classificationStatus": "official_product_based",
+    "publicImage": {
+      "path": "assets/models/hg/hg-airmaster-original-1-100/public-51019626288412c1.webp",
+      "hash": "51019626288412c142e2bde981e964227374c8aa7c30d0c9ca954a9396dd3283",
+      "gitBlobSha": "98551cb0beb783be340412a2eaf19dab2ea4a86c",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8283.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 512,
+      "width": 337,
+      "height": 512,
+      "bytes": 41996
+    },
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对"
+  },
+  {
+    "id": "hguc-ground-gundam-revive",
+    "catalogNumber": 96,
+    "name": "陆战型高达（HGUC 210 新生版）",
+    "en": "RX-79[G] Gundam Ground Type",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2018,
+    "releaseDate": "2018-04-21",
+    "score": null,
+    "scoreStatus": "待实拼评测",
+    "officialJPY": 2090,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660240259000",
+    "officialStatus": "Bandai Spirits 官方商品页显示含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 2090,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660240259000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "用户截图收到日期；截图仅显示时间未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 71,
+        "condition": "首件优惠价；页面显示已优惠8元，¥71为最终显示价，不额外扣减",
+        "source": "IMG_8282.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hguc-ground-gundam-revive/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hguc-ground-gundam-revive/public-9f7513b2a5c622c6.webp",
+      "preview": "assets/models/hg/hguc-ground-gundam-revive/public-9f7513b2a5c622c6.webp",
+      "box": "assets/models/hg/hguc-ground-gundam-revive/public-9f7513b2a5c622c6.webp"
+    },
+    "identity": {
+      "stableId": "hguc-ground-gundam-revive",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC RX-79[G] Gundam Ground Type",
+      "fullNameJA": "HGUC 1/144 陸戦型ガンダム",
+      "fullNameZH": "陆战型高达（HGUC 210 新生版）",
+      "productLine": "HGUC",
+      "modelCode": "RX-79[G]",
+      "seriesNumber": "210",
+      "edition": "2018 Revive",
+      "scale": "1/144",
+      "identityStatus": "user_screenshot_and_manufacturer_product_page",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660240259000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660240259000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660240259000",
+        "retrievedAt": "2026-12-01",
+        "status": "verified_official_product_page"
+      },
+      "identity": {
+        "sourceType": "screenshot_and_official_manufacturer",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8282.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达 第08MS小队",
+    "classificationStatus": "official_product_based",
+    "publicImage": {
+      "path": "assets/models/hg/hguc-ground-gundam-revive/public-9f7513b2a5c622c6.webp",
+      "hash": "9f7513b2a5c622c66a1c287bc60bf69bedd2fb53ebdfda1ddf42a6fe897a377a",
+      "gitBlobSha": "cbbca78baa97020ffae8189064228a304ee33b4e",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8282.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 512,
+      "width": 512,
+      "height": 355,
+      "bytes": 54136
+    },
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对"
+  },
+  {
+    "id": "hguc-loto-twin-set",
+    "catalogNumber": 97,
+    "name": "洛特双机套装（Loto Twin Set）",
+    "en": "D-50C Loto Twin Set",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2010,
+    "releaseDate": "2010-03-11",
+    "score": null,
+    "scoreStatus": "待实拼评测",
+    "officialJPY": 1980,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620491000",
+    "officialStatus": "Bandai Spirits 官方商品页显示含税价；不代表实时成交价",
+    "referencePricing": {
+      "policy": "latest_known_effective_reissue_or_manufacturer_price",
+      "amount": 1980,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620491000",
+      "retrievedAt": "2026-12-01",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-01",
+        "dateStatus": "用户截图收到日期；截图仅显示时间未显示日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 84.9,
+        "condition": "拼多多拼团价；一盒内含两台洛特，不是单台售价",
+        "source": "IMG_8281.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hguc-loto-twin-set/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hguc-loto-twin-set/public-72296454311ca063.webp",
+      "preview": "assets/models/hg/hguc-loto-twin-set/public-72296454311ca063.webp",
+      "box": "assets/models/hg/hguc-loto-twin-set/public-72296454311ca063.webp"
+    },
+    "identity": {
+      "stableId": "hguc-loto-twin-set",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC D-50C Loto Twin Set",
+      "fullNameJA": "HGUC 1/144 D-50C ロト ツインセット",
+      "fullNameZH": "洛特双机套装（Loto Twin Set）",
+      "productLine": "HGUC",
+      "modelCode": "D-50C",
+      "seriesNumber": "106",
+      "edition": "standard_twin_set",
+      "scale": "1/144",
+      "identityStatus": "user_screenshot_and_manufacturer_product_page",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620491000",
+      "compiledAt": "2026-12-01"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1980,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620491000",
+        "retrievedAt": "2026-12-01"
+      }
+    ],
+    "reissues": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "not_requested_this_update"
+    },
+    "provenance": {
+      "officialJPY": {
+        "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112620491000",
+        "retrievedAt": "2026-12-01",
+        "status": "verified_official_product_page"
+      },
+      "identity": {
+        "sourceType": "screenshot_and_official_manufacturer",
+        "retrievedAt": "2026-12-01"
+      }
+    },
+    "userScreenshotSources": [
+      "IMG_8281.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达UC",
+    "classificationStatus": "official_product_based",
+    "publicImage": {
+      "path": "assets/models/hg/hguc-loto-twin-set/public-72296454311ca063.webp",
+      "hash": "72296454311ca06348f82a9e6277dc1a4011a19115c57e29a914d25e3f88178d",
+      "gitBlobSha": "ff490cc3885abd998443112dca526a0acf3dac82",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8281.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 512,
+      "width": 512,
+      "height": 353,
+      "bytes": 45682
+    },
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对"
   }
 ]
