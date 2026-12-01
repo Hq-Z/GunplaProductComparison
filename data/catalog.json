@@ -13602,17 +13602,34 @@
           "sourceType": "user_screenshot",
           "observedAt": "2026-11-30",
           "retrievedAt": "2026-11-30"
-        }
+        },
+        "additionalScreenshotEvidence": [
+          "IMG_8285.jpeg"
+        ],
+        "evidenceNote": "本次补充截图价格同为 ¥55，仅增加证据，不重复创建价格记录"
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "path": "assets/models/hg/hguc-gp03s-stamen/public-073f22871f3fad63.webp",
+        "hash": "073f22871f3fad6330c3a3080e85f14c84eb9b1fb94a441908a7082a380a417a",
+        "gitBlobSha": "32a8819801d4676435873def1c403246ade5d381",
+        "sourceFile": "IMG_8269.jpeg",
+        "kind": "assembled",
+        "sourceType": "user_screenshot_crop",
+        "publishedAt": "2026-12-01",
+        "width": 511,
+        "height": 512,
+        "bytes": 36454
+      }
+    ],
     "assetFolder": "assets/models/hg/hguc-gp03s-stamen/",
     "imageSlots": {
-      "thumbnail": "assets/models/hg/hguc-gp03s-stamen/thumbnail.webp",
-      "preview": "assets/models/hg/hguc-gp03s-stamen/preview.webp",
-      "box": "assets/models/hg/hguc-gp03s-stamen/box.webp"
+      "thumbnail": "assets/models/hg/hguc-gp03s-stamen/public-288e5b4a5c9b413e.webp",
+      "preview": "assets/models/hg/hguc-gp03s-stamen/public-288e5b4a5c9b413e.webp",
+      "box": "assets/models/hg/hguc-gp03s-stamen/public-288e5b4a5c9b413e.webp"
     },
-    "imageStatus": "用户截图待处理裁剪与发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "hguc-gp03s-stamen",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13656,12 +13673,26 @@
       }
     },
     "userScreenshotSources": [
-      "IMG_8269.jpeg"
+      "IMG_8269.jpeg",
+      "IMG_8285.jpeg"
     ],
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达0083 STARDUST MEMORY",
-    "classificationStatus": "official_product_based"
+    "classificationStatus": "official_product_based",
+    "publicImage": {
+      "path": "assets/models/hg/hguc-gp03s-stamen/public-288e5b4a5c9b413e.webp",
+      "hash": "288e5b4a5c9b413ece32290e3487be0abe9e08403844795112ffc8826659aa99",
+      "gitBlobSha": "f25c637133659df035445bbabb0db265fea5a209",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8285.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 512,
+      "width": 512,
+      "height": 322,
+      "bytes": 41958
+    }
   },
   {
     "id": "hguc-tristan-an01",
@@ -13705,11 +13736,11 @@
     "images": [],
     "assetFolder": "assets/models/hg/hguc-tristan-an01/",
     "imageSlots": {
-      "thumbnail": "assets/models/hg/hguc-tristan-an01/thumbnail.webp",
-      "preview": "assets/models/hg/hguc-tristan-an01/preview.webp",
-      "box": "assets/models/hg/hguc-tristan-an01/box.webp"
+      "thumbnail": "assets/models/hg/hguc-tristan-an01/public-1b309a1a25014215.webp",
+      "preview": "assets/models/hg/hguc-tristan-an01/public-1b309a1a25014215.webp",
+      "box": "assets/models/hg/hguc-tristan-an01/public-1b309a1a25014215.webp"
     },
-    "imageStatus": "用户截图待处理裁剪与发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "hguc-tristan-an01",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13758,7 +13789,20 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达 Twilight AXIS",
-    "classificationStatus": "official_product_based"
+    "classificationStatus": "official_product_based",
+    "publicImage": {
+      "path": "assets/models/hg/hguc-tristan-an01/public-1b309a1a25014215.webp",
+      "hash": "1b309a1a25014215f4abed9319d212d7d27ef361565ce41e0b8d4e19b6445265",
+      "gitBlobSha": "eb79f27aaf33f3536df77d411c05ef4a0328041e",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8267.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 512,
+      "width": 512,
+      "height": 325,
+      "bytes": 54042
+    }
   },
   {
     "id": "ng-airmaster-burst-1996",

@@ -89,3 +89,8 @@
 - 截图内的券后、12.12促销、预售与到货说明仅用于 price.condition；不重复扣除页面已标注优惠。
 - 官方价格依据和出处见 data/catalog.json 中 officialSource、referencePricing 与 officialPriceHistory；1996 年两个 1/144 旧版的参考价为日元550，不能误用 2020 年 P-Bandai 新 HG Airmaster Burst 的较高价格。
 - 原始图片已于本次对话中裁剪、打包为 WebP，但需要通过 GitHub 图片资源同步与 SHA 核验后才能标记已公开发布；当前模型 imageStatus 明确标为待发布，不要把占位路径当成已上传文件。
+
+## GP-083、GP-084 图片补全（2026-12-01）
+- 修复此前空缺图片：GP-083 HGUC 025 RX-78GP03S 雄蕊，新增用户截图 IMG_8285.jpeg 盒绘裁剪 WebP 为主图，保留 IMG_8269.jpeg 实物模型裁剪作为附加图；GP-084 HG AN-01 Tristan 新增 IMG_8267.jpeg 盒绘裁剪 WebP。
+- 通过 GitHub create_blob 上传实际二进制文件并写入 Git 树，保留 SHA-256、Blob SHA、尺寸和来源。正式 catalog 的 thumbnail/preview/box 均指向真实主图。
+- GP-083 新截图¥55与旧报价完全相同，仅补充截图证据，不重复价格条目；GP-084价格不变。其他95款及原有编号保持不变。
