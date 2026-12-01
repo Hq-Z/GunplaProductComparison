@@ -13741,11 +13741,11 @@
     "images": [],
     "assetFolder": "assets/models/other/ng-airmaster-burst-1996/",
     "imageSlots": {
-      "thumbnail": "assets/models/other/ng-airmaster-burst-1996/thumbnail.webp",
-      "preview": "assets/models/other/ng-airmaster-burst-1996/preview.webp",
-      "box": "assets/models/other/ng-airmaster-burst-1996/box.webp"
+      "thumbnail": "assets/models/other/ng-airmaster-burst-1996/public-4990a996b02954ce.webp",
+      "preview": "assets/models/other/ng-airmaster-burst-1996/public-4990a996b02954ce.webp",
+      "box": "assets/models/other/ng-airmaster-burst-1996/public-4990a996b02954ce.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "ng-airmaster-burst-1996",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13792,7 +13792,20 @@
     "universeCode": "AW",
     "universe": "After War",
     "series": "机动新世纪高达X",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/other/ng-airmaster-burst-1996/public-4990a996b02954ce.webp",
+      "hash": "4990a996b02954ce05ca74c8fe92ca151cf7516d9b900db4184c29330f1985e4",
+      "gitBlobSha": "2cd9e2aaccba30d6bfc11c16eca734bb4d74d4c9",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8280.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 696,
+      "width": 493,
+      "height": 696,
+      "bytes": 94950
+    }
   },
   {
     "id": "old-gundam-x-1-100",
@@ -13836,11 +13849,11 @@
     "images": [],
     "assetFolder": "assets/models/hg/old-gundam-x-1-100/",
     "imageSlots": {
-      "thumbnail": "assets/models/hg/old-gundam-x-1-100/thumbnail.webp",
-      "preview": "assets/models/hg/old-gundam-x-1-100/preview.webp",
-      "box": "assets/models/hg/old-gundam-x-1-100/box.webp"
+      "thumbnail": "assets/models/hg/old-gundam-x-1-100/public-eb365f02e37fcbf4.webp",
+      "preview": "assets/models/hg/old-gundam-x-1-100/public-eb365f02e37fcbf4.webp",
+      "box": "assets/models/hg/old-gundam-x-1-100/public-eb365f02e37fcbf4.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "old-gundam-x-1-100",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13896,7 +13909,20 @@
     "universeCode": "AW",
     "universe": "After War",
     "series": "机动新世纪高达X",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/hg/old-gundam-x-1-100/public-eb365f02e37fcbf4.webp",
+      "hash": "eb365f02e37fcbf4d6792ab97f662e220c6a4a5cfc0ce5f022503aa8b8ee21d2",
+      "gitBlobSha": "2e60e9289e29f00746d4de99a0be5ed60c60011a",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8279.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 495,
+      "height": 700,
+      "bytes": 84164
+    }
   },
   {
     "id": "ng-leopard-destroy-1996",
@@ -13940,11 +13966,11 @@
     "images": [],
     "assetFolder": "assets/models/other/ng-leopard-destroy-1996/",
     "imageSlots": {
-      "thumbnail": "assets/models/other/ng-leopard-destroy-1996/thumbnail.webp",
-      "preview": "assets/models/other/ng-leopard-destroy-1996/preview.webp",
-      "box": "assets/models/other/ng-leopard-destroy-1996/box.webp"
+      "thumbnail": "assets/models/other/ng-leopard-destroy-1996/public-b7986d4f2c1d6aa6.webp",
+      "preview": "assets/models/other/ng-leopard-destroy-1996/public-b7986d4f2c1d6aa6.webp",
+      "box": "assets/models/other/ng-leopard-destroy-1996/public-b7986d4f2c1d6aa6.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "ng-leopard-destroy-1996",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13991,7 +14017,20 @@
     "universeCode": "AW",
     "universe": "After War",
     "series": "机动新世纪高达X",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/other/ng-leopard-destroy-1996/public-b7986d4f2c1d6aa6.webp",
+      "hash": "b7986d4f2c1d6aa6c9513b4c5cc3b440b51ec5074191581012025475bed6d794",
+      "gitBlobSha": "1fd2478c735099ec57503d13b547b726b2f16d30",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8278.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 494,
+      "height": 700,
+      "bytes": 82158
+    }
   },
   {
     "id": "pg-00-seven-sword-g",
@@ -14035,11 +14074,11 @@
     "images": [],
     "assetFolder": "assets/models/pg/pg-00-seven-sword-g/",
     "imageSlots": {
-      "thumbnail": "assets/models/pg/pg-00-seven-sword-g/thumbnail.webp",
-      "preview": "assets/models/pg/pg-00-seven-sword-g/preview.webp",
-      "box": "assets/models/pg/pg-00-seven-sword-g/box.webp"
+      "thumbnail": "assets/models/pg/pg-00-seven-sword-g/public-ab279f39d6855ffd.webp",
+      "preview": "assets/models/pg/pg-00-seven-sword-g/public-ab279f39d6855ffd.webp",
+      "box": "assets/models/pg/pg-00-seven-sword-g/public-ab279f39d6855ffd.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "pg-00-seven-sword-g",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14086,7 +14125,20 @@
     "universeCode": "AD",
     "universe": "Anno Domini",
     "series": "机动战士高达00",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/pg/pg-00-seven-sword-g/public-ab279f39d6855ffd.webp",
+      "hash": "ab279f39d6855ffd20d5762bc81ad6c71f00cde922b199304d16221498b12df8",
+      "gitBlobSha": "cd233fd54a89232356c93b8a7053783e05a3182a",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8277.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 700,
+      "height": 381,
+      "bytes": 52026
+    }
   },
   {
     "id": "pgu-nu-gundam",
@@ -14130,11 +14182,11 @@
     "images": [],
     "assetFolder": "assets/models/pg/pgu-nu-gundam/",
     "imageSlots": {
-      "thumbnail": "assets/models/pg/pgu-nu-gundam/thumbnail.webp",
-      "preview": "assets/models/pg/pgu-nu-gundam/preview.webp",
-      "box": "assets/models/pg/pgu-nu-gundam/box.webp"
+      "thumbnail": "assets/models/pg/pgu-nu-gundam/public-a199fb62e30dac41.webp",
+      "preview": "assets/models/pg/pgu-nu-gundam/public-a199fb62e30dac41.webp",
+      "box": "assets/models/pg/pgu-nu-gundam/public-a199fb62e30dac41.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "pgu-nu-gundam",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14181,7 +14233,20 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达 逆袭的夏亚",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/pg/pgu-nu-gundam/public-a199fb62e30dac41.webp",
+      "hash": "a199fb62e30dac41b069fc6a03ecdbda779feab38656c01f365e7354fd11b32f",
+      "gitBlobSha": "199510d915d747df740df50f68cc0aaee2f5d430",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8276.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 700,
+      "height": 463,
+      "bytes": 69884
+    }
   },
   {
     "id": "pg-phenex-narrative",
@@ -14225,11 +14290,11 @@
     "images": [],
     "assetFolder": "assets/models/pg/pg-phenex-narrative/",
     "imageSlots": {
-      "thumbnail": "assets/models/pg/pg-phenex-narrative/thumbnail.webp",
-      "preview": "assets/models/pg/pg-phenex-narrative/preview.webp",
-      "box": "assets/models/pg/pg-phenex-narrative/box.webp"
+      "thumbnail": "assets/models/pg/pg-phenex-narrative/public-9a136c60690cbd7a.webp",
+      "preview": "assets/models/pg/pg-phenex-narrative/public-9a136c60690cbd7a.webp",
+      "box": "assets/models/pg/pg-phenex-narrative/public-9a136c60690cbd7a.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "pg-phenex-narrative",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14276,7 +14341,20 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达NT",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/pg/pg-phenex-narrative/public-9a136c60690cbd7a.webp",
+      "hash": "9a136c60690cbd7a10a4e308b597fdb8b6687e714a337e50307127bacefcff82",
+      "gitBlobSha": "1f355afd73803063d707fa1adebd1c643defa432",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8275.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 700,
+      "height": 468,
+      "bytes": 73024
+    }
   },
   {
     "id": "pgu-rx78-2",
@@ -14320,11 +14398,11 @@
     "images": [],
     "assetFolder": "assets/models/pg/pgu-rx78-2/",
     "imageSlots": {
-      "thumbnail": "assets/models/pg/pgu-rx78-2/thumbnail.webp",
-      "preview": "assets/models/pg/pgu-rx78-2/preview.webp",
-      "box": "assets/models/pg/pgu-rx78-2/box.webp"
+      "thumbnail": "assets/models/pg/pgu-rx78-2/public-d669d7391e1ab179.webp",
+      "preview": "assets/models/pg/pgu-rx78-2/public-d669d7391e1ab179.webp",
+      "box": "assets/models/pg/pgu-rx78-2/public-d669d7391e1ab179.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "pgu-rx78-2",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14371,7 +14449,20 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/pg/pgu-rx78-2/public-d669d7391e1ab179.webp",
+      "hash": "d669d7391e1ab17970725d29051771ce1ebb8ab70b0d6e3755fe0887e1e82dfe",
+      "gitBlobSha": "aa716b378940067dd413f7f87151370462393230",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8274.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 700,
+      "height": 586,
+      "bytes": 62314
+    }
   },
   {
     "id": "pg-unicorn-rx0",
@@ -14415,11 +14506,11 @@
     "images": [],
     "assetFolder": "assets/models/pg/pg-unicorn-rx0/",
     "imageSlots": {
-      "thumbnail": "assets/models/pg/pg-unicorn-rx0/thumbnail.webp",
-      "preview": "assets/models/pg/pg-unicorn-rx0/preview.webp",
-      "box": "assets/models/pg/pg-unicorn-rx0/box.webp"
+      "thumbnail": "assets/models/pg/pg-unicorn-rx0/public-572a502683b2cbae.webp",
+      "preview": "assets/models/pg/pg-unicorn-rx0/public-572a502683b2cbae.webp",
+      "box": "assets/models/pg/pg-unicorn-rx0/public-572a502683b2cbae.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "pg-unicorn-rx0",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14466,7 +14557,20 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达UC",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/pg/pg-unicorn-rx0/public-572a502683b2cbae.webp",
+      "hash": "572a502683b2cbae22db85b22ed477e72ac326ce99a861e85a9e7c33f9fadc0b",
+      "gitBlobSha": "658f1dc88e2f0d7dd943cb5eef533a6a0b396cd9",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8273.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 700,
+      "height": 484,
+      "bytes": 52052
+    }
   },
   {
     "id": "pg-wing-zero-custom",
@@ -14510,11 +14614,11 @@
     "images": [],
     "assetFolder": "assets/models/pg/pg-wing-zero-custom/",
     "imageSlots": {
-      "thumbnail": "assets/models/pg/pg-wing-zero-custom/thumbnail.webp",
-      "preview": "assets/models/pg/pg-wing-zero-custom/preview.webp",
-      "box": "assets/models/pg/pg-wing-zero-custom/box.webp"
+      "thumbnail": "assets/models/pg/pg-wing-zero-custom/public-0175baeea35245c8.webp",
+      "preview": "assets/models/pg/pg-wing-zero-custom/public-0175baeea35245c8.webp",
+      "box": "assets/models/pg/pg-wing-zero-custom/public-0175baeea35245c8.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "pg-wing-zero-custom",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14561,7 +14665,20 @@
     "universeCode": "AC",
     "universe": "After Colony",
     "series": "新机动战记高达W Endless Waltz",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/pg/pg-wing-zero-custom/public-0175baeea35245c8.webp",
+      "hash": "0175baeea35245c881f9878dcb2349072ed6481be64f84cdb174c634bf328afe",
+      "gitBlobSha": "5178ebefb26332d2f2ed5b3a55bd4fc4eeb54469",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8272.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 700,
+      "height": 472,
+      "bytes": 34668
+    }
   },
   {
     "id": "pg-strike-freedom",
@@ -14605,11 +14722,11 @@
     "images": [],
     "assetFolder": "assets/models/pg/pg-strike-freedom/",
     "imageSlots": {
-      "thumbnail": "assets/models/pg/pg-strike-freedom/thumbnail.webp",
-      "preview": "assets/models/pg/pg-strike-freedom/preview.webp",
-      "box": "assets/models/pg/pg-strike-freedom/box.webp"
+      "thumbnail": "assets/models/pg/pg-strike-freedom/public-f02855d512936a97.webp",
+      "preview": "assets/models/pg/pg-strike-freedom/public-f02855d512936a97.webp",
+      "box": "assets/models/pg/pg-strike-freedom/public-f02855d512936a97.webp"
     },
-    "imageStatus": "用户原图已裁剪成WebP并完成本地SHA-256记录；尚未上传GitHub图床，不能视为已发布",
+    "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "pg-strike-freedom",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -14656,6 +14773,19 @@
     "universeCode": "CE",
     "universe": "Cosmic Era",
     "series": "机动战士高达 SEED DESTINY",
-    "classificationStatus": "based_on_product_and_screenshot"
+    "classificationStatus": "based_on_product_and_screenshot",
+    "publicImage": {
+      "path": "assets/models/pg/pg-strike-freedom/public-f02855d512936a97.webp",
+      "hash": "f02855d512936a9746ed8e50f4933e5fc0d0f0d8a362eba6d43938e6053afd9",
+      "gitBlobSha": "9084367d297dc5125ec28d3dfa4c7780fef9abba",
+      "publishedAt": "2026-12-01",
+      "sourceFile": "IMG_8271.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "sourceUrl": null,
+      "maxDimension": 700,
+      "width": 700,
+      "height": 467,
+      "bytes": 53094
+    }
   }
 ]
