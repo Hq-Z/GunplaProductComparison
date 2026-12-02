@@ -23,27 +23,7 @@ def bandai(month):
   s=get(v);seen.add(v)
   for a in s.select('a[href]'):
    w=urljoin(v,a['href'])
-   if not re.match(r'^https://p-bandai\.jp/item/item-\d+/?(?:\?.*)?
-  for a in s.select('a[href]'):
-   w=urldefrag(urljoin(v,a['href']))[0]
-   if parse_qs(urlparse(w).query).get('page')==['1']:w=u
-   if urlparse(w).netloc==urlparse(u).netloc and urlparse(w).path==urlparse(u).path and 'page' in parse_qs(urlparse(w).query) and w not in seen:todo.append(w)
- return products,seen
-if __name__=='__main__':
- a=info('2027-02');u='https://notify.gunpla-info.net/p/4573102567673'
- assert any(x.rstrip('/')==u for x in a), 'Dynames detail not found in monthly index'
- s=get(u);t=s.get_text(' ',strip=True)
- assert price(s,'定価')==5610 and '2027年2月' in t and '4573102567673' in t
- print('Gunpla Info PASS',len(a),flush=True)
- b,pages=bandai('2027-02');u='https://p-bandai.jp/item/item-1000261453/'
- print('Bandai pages',sorted(pages),'products',len(b),flush=True)
- assert any(x.split('?')[0].rstrip('/')==u.rstrip('/') for x in b)
- assert len(pages)>=7
- print('Griepe directory record',b.get(u),flush=True)
- assert b[u]['price']==4510
- print('Directory priced',sum(bool(x['price']) for x in b.values()),flush=True)
- print('Bandai PASS',flush=True)
-,w):continue
+   if not re.match(r'^https://p-bandai\.jp/item/item-\d+/?(?:\?.*)?$',w):continue
    w=w.split('?')[0].rstrip('/')+'/'
    title=a.get_text(' ',strip=True)
    node=a
@@ -70,5 +50,7 @@ if __name__=='__main__':
  print('Bandai pages',sorted(pages),'products',len(b),flush=True)
  assert any(x.split('?')[0].rstrip('/')==u.rstrip('/') for x in b)
  assert len(pages)>=7
- assert price(get(u),'価格')==4510
+ print('Griepe directory record',b.get(u),flush=True)
+ assert b[u]['price']==4510
+ print('Directory priced',sum(bool(x['price']) for x in b.values()),flush=True)
  print('Bandai PASS',flush=True)
