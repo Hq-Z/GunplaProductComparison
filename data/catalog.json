@@ -10341,7 +10341,8 @@
       "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
       "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660006367000",
       "compiledAt": "2026-11-29",
-      "stableId": "hg-gself-perfect"
+      "stableId": "hg-gself-perfect",
+      "gunplaZukanId": "k02018"
     },
     "imageUrl": "https://i.ebayimg.com/images/g/~u0AAOSwkHtmvYVB/s-l1600.webp",
     "imageType": "external",
