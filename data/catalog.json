@@ -3787,7 +3787,15 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "高达 Unicorn",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "rgFrame": {
+      "type": "transitional",
+      "label": "预组装变形骨架",
+      "note": "Advanced MS Joint（独角兽专用变形结构）",
+      "sourceUrl": "https://www.bandai-hobby.net/",
+      "checkedAt": "2026-12-02",
+      "confidence": "reviewed"
+    }
   },
   {
     "id": "rg-zaku",
@@ -3950,7 +3958,15 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "rgFrame": {
+      "type": "legacy",
+      "label": "早期预组装骨架",
+      "note": "早期 Advanced MS Joint；非新版分件骨架",
+      "sourceUrl": "https://www.bandainamco.co.jp/files/RGE382A8E383BCE383ABE382B9E38388E383A9E382A4E382AF.pdf",
+      "checkedAt": "2026-12-02",
+      "confidence": "reviewed"
+    }
   },
   {
     "id": "rg-tallgeese",
@@ -4127,7 +4143,15 @@
     "universeCode": "AC",
     "universe": "After Colony",
     "series": "高达 W Endless Waltz",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "rgFrame": {
+      "type": "hybrid",
+      "label": "混合骨架",
+      "note": "2018 托鲁基斯 EW：新设计部件与预组装关节并用",
+      "sourceUrl": "https://manual.bandai-hobby.net/menus/detail/676",
+      "checkedAt": "2026-12-02",
+      "confidence": "reviewed"
+    }
   },
   {
     "id": "rg-tallgeese-3",
@@ -4290,7 +4314,15 @@
     "universeCode": "AC",
     "universe": "After Colony",
     "series": "高达 W Endless Waltz",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "rgFrame": {
+      "type": "hybrid",
+      "label": "托鲁基斯系骨架",
+      "note": "继承托鲁基斯 EW 结构；不应作为全新骨架",
+      "sourceUrl": "https://manual.bandai-hobby.net/",
+      "checkedAt": "2026-12-02",
+      "confidence": "reviewed"
+    }
   },
   {
     "id": "mg-sf",
@@ -10198,7 +10230,29 @@
     "userScreenshotSources": [
       "IMG_8252.jpeg"
     ],
-    "scoreStatus": "暂定主观评分（非外部评测分数）"
+    "scoreStatus": "暂定主观评分（非外部评测分数）",
+    "futureRestocks": [
+      {
+        "date": "2026-12",
+        "status": "tentative",
+        "label": "2026年12月再版",
+        "sourceUrl": "https://notify.gunpla-info.net/p/4573102577306",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-02",
+        "note": "第三方整理的计划，未取得制造商逐型号正式公告",
+        "kind": "restock"
+      },
+      {
+        "date": "2027-02",
+        "status": "tentative",
+        "label": "2027年2月再版",
+        "sourceUrl": "https://notify.gunpla-info.net/p/4573102577306",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-02",
+        "note": "第三方日程预测；非官方确认",
+        "kind": "restock"
+      }
+    ]
   },
   {
     "id": "hg-gquuuuuux",
@@ -10686,7 +10740,19 @@
     "universeCode": "AC",
     "universe": "After Colony",
     "series": "高达 W G-UNIT",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "futureRestocks": [
+      {
+        "date": "2027-02",
+        "status": "confirmed",
+        "label": "2027年2月发货",
+        "sourceUrl": "https://online.bandai-hobby.net/products/202702_shipping/",
+        "sourceType": "official_pbandai",
+        "checkedAt": "2026-12-02",
+        "note": "官方预订发货月，非一般店铺到货日",
+        "kind": "restock"
+      }
+    ]
   },
   {
     "id": "hg-griepe-1997",
@@ -11952,7 +12018,15 @@
     "universeCode": "AC",
     "universe": "After Colony",
     "series": "新机动战记高达 W",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "rgFrame": {
+      "type": "modern",
+      "label": "新设计骨架",
+      "note": "2023 艾比安：针对可变形结构重新设计，非早期通用预组装骨架",
+      "sourceUrl": "https://manual.bandai-hobby.net/",
+      "checkedAt": "2026-12-02",
+      "confidence": "medium"
+    }
   },
   {
     "id": "hg-astaroth",
@@ -12815,7 +12889,19 @@
     "universeCode": "CE",
     "universe": "Cosmic Era",
     "series": "机动战士高达 SEED Destiny",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "futureRestocks": [
+      {
+        "date": "2026-12-21",
+        "status": "tentative",
+        "label": "2026年12月21日（预测）",
+        "sourceUrl": "https://harmonizers-jp.com/gunpla-restock-schedule-december-2026-2/",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-02",
+        "note": "第三方旧有预测，仍可能调整",
+        "kind": "restock"
+      }
+    ]
   },
   {
     "id": "hg-vayeate-mercurius-suivant",
@@ -13284,7 +13370,19 @@
     },
     "assessment": "继承初版HG能天使的扎实关节与可动；透明绿GN剑刃，可选两种GN驱动器外观。 外形变化较细微，腿部细节偏简洁。",
     "assessmentStatus": "依据第三方实拼评测的编辑归纳",
-    "scoreStatus": "暂定主观评分（非外部评测分数）"
+    "scoreStatus": "暂定主观评分（非外部评测分数）",
+    "futureRestocks": [
+      {
+        "date": "2026-12",
+        "status": "tentative",
+        "label": "2026年12月再版",
+        "sourceUrl": "https://notify.gunpla-info.net/p/4573102557339",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-02",
+        "note": "第三方日程预测；非官方确认",
+        "kind": "restock"
+      }
+    ]
   },
   {
     "id": "rg-sinanju",
@@ -13435,7 +13533,15 @@
     },
     "assessment": "红色高光外甲、金色电镀独立分件，舱门及背包展开机构丰富。 沿用Mk-II骨架并延长连接，关节晃动、部分外甲易掉、站立平衡较差。",
     "assessmentStatus": "依据第三方实拼评测的编辑归纳",
-    "scoreStatus": "暂定主观评分（非外部评测分数）"
+    "scoreStatus": "暂定主观评分（非外部评测分数）",
+    "rgFrame": {
+      "type": "legacy",
+      "label": "旧骨架改造",
+      "note": "2016 新安洲：沿用 RG Mk-II 设计思路，不能按现今新骨架归类",
+      "sourceUrl": "https://www.dalong.net/reviews/rg/rg22/rg22_p_e.htm",
+      "checkedAt": "2026-12-02",
+      "confidence": "reviewed"
+    }
   },
   {
     "id": "hguc-stark-jegan",

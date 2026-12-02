@@ -1,0 +1,2 @@
+# Gunpla Lab agents
+For any model catalog or price/photo update, follow [.github/skills/gunpla-catalog-update/SKILL.md](.github/skills/gunpla-catalog-update/SKILL.md) and [docs/MAINTENANCE.md](docs/MAINTENANCE.md). Keep README concise and public. Never embed credentials or private user details.
