@@ -112,3 +112,9 @@
 - **更新策略**：只改 futureRestocks[]，每条保留 date、status（confirmed / tentative / postponed / canceled）、label、sourceUrl、sourceType、checkedAt、note、kind；旧计划延期或取消要保存原有记录或状态变更依据。没有来源的月份不补猜测记录，不把灰灯解释为“永不再版”。只查到改价不可自动修改 officialJPY，也不得自行修改人民币报价。
 - 如果检测到确实新消息，提交 GitHub 后再重新读取比对；若没有则不提交空记录。每日通过已连接 Gmail 向项目所有者发送简短结果邮件，包含查到的更新、来源、日期、可靠度以及网页/提交链接。无法访问来源或发信失败时必须如实报告。
 - 费用：仅使用当前已有工具与连接；不使用 TinyFish、付费网站或新订阅。
+
+## 2026-12-02 · 即时再版核查与例行邮件
+
+- 2027 各月份来源公开进度不一致，须每日核查 Bandai Hobby、Premium Bandai 以及 gunpla-zukan、gunpla-info/notify、harmonizers、spotgeeks、gamepedia 的已公开月份，不得假设全年官方计划已经齐全。
+- `futureRestocks` 同时记录官方（confirmed）和非官方（tentative）。网页卡片与详情页注明来源性质；保留月份精度，不能凭空给出具体日期。按照型号、等级、比例和版本匹配，不混淆零售版/限定版、再版/新发售、官方价格修订/确定出货。
+- 每日检查后报告新增、变更、延期和覆盖月，邮件发送到现有用户指定 Gmail；不得声称邮件成功直到 Gmail 返回成功。保持 RMB 价格、图片、编号、评分原样。
