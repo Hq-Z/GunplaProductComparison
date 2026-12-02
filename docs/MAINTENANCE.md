@@ -142,3 +142,6 @@
 - 开始截图任务时先确认本地裁剪结果能以 Base64 传入已授权 GitHub 接口；优先直接传递或逐张传递，不要求用户另行输入 Token 或运行人工上传工具。不得将 Base64 文本当作 WebP 文件上传。
 - publicImage.path/hash 必须对应实际 WebP，回读远端二进制并核对哈希；images 空数组本身不代表无主图。检查最新 HEAD 防止覆盖用户并发修改。
 - 如执行环境无法传递字节，明确指出具体失败步骤，不声称 GitHub 权限失效，不把手动上传作为默认流程；保留原始文件和待发布状态。
+
+## Lv.3 会员再版功能（v0.26）
+完整再版 feed 仅写 Supabase public.member_restock_feed id=1 payload JSONB；RLS 只允许未封禁 Lv.3+ 或管理员 SELECT。禁止重新发布 data/restocks.json。主页只保留单款简短提示。论坛功能菜单与页面权限均需检查，图片优先精确匹配已有 publicImage，其他仅使用已核实且允许使用的缩略图 URL，不猜测、不混版本。每日任务保留所有来源和历史并更新受保护 feed，核验记录数及权限。
