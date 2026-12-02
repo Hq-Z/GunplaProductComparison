@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'scripts/test_restock_sources.py'
+      - 'scripts/test_restock_month.py'
       - '.github/workflows/restock-source-validation.yml'
 permissions:
   contents: read
@@ -18,3 +19,5 @@ jobs:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
       - run: python scripts/test_restock_sources.py
+
+      - run: python scripts/test_restock_month.py
