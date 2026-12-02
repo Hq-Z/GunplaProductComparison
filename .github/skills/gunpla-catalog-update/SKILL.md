@@ -50,4 +50,7 @@ description: Update Gunpla Lab model catalog, photo assets, RG frame generations
 - 已验证补救路径（commit 17b3d2499ca53a6ff51ede350c517af41e70b0d9）：将裁剪 WebP 的 Base64 和元数据保存为对话 HTML/JSON 附件，通过 files.read 读取文本，在同一工具执行中解析并直接调用 GitHub create_blob；无需用户运行 HTML 或提供 Token。fetch_blob 对 WebP 可能报 UTF-8 解码错误，使用提交文件清单、目录关联及支持二进制的读取方式验证，不将文本解码失败误判为上传失败。
 
 ## Lv.3 会员再版功能（v0.26）
-完整再版 feed 仅写 Supabase public.member_restock_feed id=1 payload JSONB；RLS 只允许未封禁 Lv.3+ 或管理员 SELECT。禁止重新发布 data/restocks.json。主页只保留单款简短提示。论坛功能菜单与页面权限均需检查，图片优先精确匹配已有 publicImage，其他仅使用已核实且允许使用的缩略图 URL，不猜测、不混版本。每日任务保留所有来源和历史并更新受保护 feed，核验记录数及权限。
+完整再版 feed 仅写 Supabase public.member_restock_feed id=1 payload JSONB；RLS 只允许未封禁 Lv.3+ 或管理员 SELECT。禁止重新发布 data/restocks.json。主页只保留单款简短提示。论坛功能菜单与页面权限均需检查，图片优先精确匹配已有 publicImage，其他允许引用第三方产品页面缩略图，无需逐张人工验证，优先同型号来源。每日任务保留所有来源和历史并更新受保护 feed，核验记录数及权限。
+
+### 会员再版专区图片例外
+用户授权引用第三方产品图片、盒绘及来源站缩略图，无需逐张人工验证；优先对应产品详情页图片，记录来源，允许未核实状态。此例外覆盖此前针对再版专区的第三方图片限制，不改变主页自有图片规则，不授权付费抓取或绕过访问限制。
