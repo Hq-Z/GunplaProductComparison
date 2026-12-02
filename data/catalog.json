@@ -15887,7 +15887,21 @@
     "images": [],
     "futureRestocks": [],
     "reissues": [],
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%99%86%E6%88%98%E5%9E%8B%E9%AB%98%E8%BE%BE%20RX-79%5BG%5D%20Gundam%20Ground%20Type"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%99%86%E6%88%98%E5%9E%8B%E9%AB%98%E8%BE%BE%20RX-79%5BG%5D%20Gundam%20Ground%20Type",
+    "publicImage": {
+      "path": "assets/models/mg/mg-ground-gundam/public-050e0f86e70311f0.webp",
+      "hash": "050e0f86e70311f08725a8cf43c0c460e1b919b24fb00b4280b963980d1fa899",
+      "blobSha": "60332e81fd2aea59ea8547d7a606ec10252f66bb",
+      "publishedAt": "2026-12-02",
+      "sourceUrl": null
+    },
+    "assetFolder": "assets/models/mg/mg-ground-gundam/",
+    "imageSlots": {
+      "thumbnail": "assets/models/mg/mg-ground-gundam/public-050e0f86e70311f0.webp",
+      "preview": "assets/models/mg/mg-ground-gundam/public-050e0f86e70311f0.webp",
+      "box": "assets/models/mg/mg-ground-gundam/public-050e0f86e70311f0.webp"
+    },
+    "imageStatus": "用户截图已发布"
   },
   {
     "id": "domestic-eddas-nom-ngmpm01",
@@ -15930,7 +15944,21 @@
     "images": [],
     "futureRestocks": [],
     "reissues": [],
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E8%AF%BA%E5%A7%86%E6%9C%BA%E7%94%B2%20%E7%AC%AC%E5%9B%9B%E5%BC%B9%20EDDAS%20Nom%20NGMPM01"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E8%AF%BA%E5%A7%86%E6%9C%BA%E7%94%B2%20%E7%AC%AC%E5%9B%9B%E5%BC%B9%20EDDAS%20Nom%20NGMPM01",
+    "publicImage": {
+      "path": "assets/models/other/domestic-eddas-nom-ngmpm01/public-ff2623d3ec0cd681.webp",
+      "hash": "ff2623d3ec0cd681d48efbc822447a2287630ae0ebbd08af38208c41cfe2d557",
+      "blobSha": "bfbc013c69a24e2030fb4348d0767d2e9fd5ee60",
+      "publishedAt": "2026-12-02",
+      "sourceUrl": null
+    },
+    "assetFolder": "assets/models/other/domestic-eddas-nom-ngmpm01/",
+    "imageSlots": {
+      "thumbnail": "assets/models/other/domestic-eddas-nom-ngmpm01/public-ff2623d3ec0cd681.webp",
+      "preview": "assets/models/other/domestic-eddas-nom-ngmpm01/public-ff2623d3ec0cd681.webp",
+      "box": "assets/models/other/domestic-eddas-nom-ngmpm01/public-ff2623d3ec0cd681.webp"
+    },
+    "imageStatus": "用户截图已发布"
   },
   {
     "id": "domestic-eddas-nom-heavy",
@@ -15973,7 +16001,21 @@
     "images": [],
     "futureRestocks": [],
     "reissues": [],
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E8%AF%BA%E5%A7%86%E9%87%8D%E7%81%AB%E5%8A%9B%E5%9E%8B%20%E7%AC%AC%E4%BA%94%E5%BC%B9%20EDDAS%20Nom%20Heavy%20Firepower"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E8%AF%BA%E5%A7%86%E9%87%8D%E7%81%AB%E5%8A%9B%E5%9E%8B%20%E7%AC%AC%E4%BA%94%E5%BC%B9%20EDDAS%20Nom%20Heavy%20Firepower",
+    "publicImage": {
+      "path": "assets/models/other/domestic-eddas-nom-heavy/public-8230c0ac2d4f9e71.webp",
+      "hash": "8230c0ac2d4f9e71925bea64d867ffdd4eed1b1de16b56d8d6a17cb57d62719e",
+      "blobSha": "984ddf26bd743d4650371e08781e67ff1a5222b3",
+      "publishedAt": "2026-12-02",
+      "sourceUrl": null
+    },
+    "assetFolder": "assets/models/other/domestic-eddas-nom-heavy/",
+    "imageSlots": {
+      "thumbnail": "assets/models/other/domestic-eddas-nom-heavy/public-8230c0ac2d4f9e71.webp",
+      "preview": "assets/models/other/domestic-eddas-nom-heavy/public-8230c0ac2d4f9e71.webp",
+      "box": "assets/models/other/domestic-eddas-nom-heavy/public-8230c0ac2d4f9e71.webp"
+    },
+    "imageStatus": "用户截图已发布"
   },
   {
     "id": "domestic-eddas-lilt-flight",
@@ -16016,6 +16058,20 @@
     "images": [],
     "futureRestocks": [],
     "reissues": [],
-    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E5%B8%8C%E9%9C%B2%E5%BE%B7%E9%A9%AD%E7%A9%BA%E5%9E%8B%20EDDAS%20Lilt%20Flight%20Type"
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E5%B8%8C%E9%9C%B2%E5%BE%B7%E9%A9%AD%E7%A9%BA%E5%9E%8B%20EDDAS%20Lilt%20Flight%20Type",
+    "publicImage": {
+      "path": "assets/models/other/domestic-eddas-lilt-flight/public-ac38adde9bdb993a.webp",
+      "hash": "ac38adde9bdb993a566c54c4eeaeda90d316d50c17d2ad29a23845fb0aced9c6",
+      "blobSha": "90b3afdf3e52c00c1a34287b64270e02815d2d73",
+      "publishedAt": "2026-12-02",
+      "sourceUrl": null
+    },
+    "assetFolder": "assets/models/other/domestic-eddas-lilt-flight/",
+    "imageSlots": {
+      "thumbnail": "assets/models/other/domestic-eddas-lilt-flight/public-ac38adde9bdb993a.webp",
+      "preview": "assets/models/other/domestic-eddas-lilt-flight/public-ac38adde9bdb993a.webp",
+      "box": "assets/models/other/domestic-eddas-lilt-flight/public-ac38adde9bdb993a.webp"
+    },
+    "imageStatus": "用户截图已发布"
   }
 ]
