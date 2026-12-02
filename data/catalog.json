@@ -10795,6 +10795,15 @@
         "type": "official_launch",
         "source": "https://gundam-official.com/news/i/news/gunpla/01_18444",
         "retrievedAt": "2026-11-29"
+      },
+      {
+        "amount": 4510,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_reissue",
+        "source": "https://p-bandai.jp/item/item-1000261453/",
+        "retrievedAt": "2026-12-03",
+        "evidence": "owner supplied detail-page extract"
       }
     ],
     "releaseDate": "2025-12",
@@ -10846,7 +10855,8 @@
       "sourceUrl": "https://gundam-official.com/news/i/news/gunpla/01_18444",
       "compiledAt": "2026-11-29",
       "stableId": "hg-griepe-2025",
-      "sourceScreenshot": "IMG_8239.jpeg"
+      "sourceScreenshot": "IMG_8239.jpeg",
+      "pbandaiId": "1000261453"
     },
     "publicImage": {
       "path": "assets/models/hg/hg-griepe-2025/public-912fef51338ee6c2.webp",
@@ -10878,11 +10888,17 @@
         "date": "2027-02",
         "status": "confirmed",
         "label": "2027年2月发货",
-        "sourceUrl": "https://online.bandai-hobby.net/products/202702_shipping/",
+        "sourceUrl": "https://p-bandai.jp/item/item-1000261453/",
         "sourceType": "official_pbandai",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "note": "官方预订发货月，非一般店铺到货日",
-        "kind": "restock"
+        "kind": "restock",
+        "monthUrl": "https://online.bandai-hobby.net/products/202702_shipping/",
+        "officialPriceJPY": 4510,
+        "priceTaxIncluded": true,
+        "priceSource": "https://p-bandai.jp/item/item-1000261453/",
+        "sourceClassification": "官方",
+        "evidence": "owner supplied detail-page extract; live fetch pending"
       }
     ]
   },
@@ -11323,6 +11339,15 @@
         "type": "official_product_page",
         "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
         "retrievedAt": "2026-11-29"
+      },
+      {
+        "amount": 5610,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "secondary_reported_reissue",
+        "source": "https://notify.gunpla-info.net/p/4573102567673",
+        "retrievedAt": "2026-12-03",
+        "evidence": "owner supplied detail-page extract"
       }
     ],
     "releaseDate": "2019-03-22",
@@ -11375,12 +11400,13 @@
       "scale": "1/100",
       "edition": "standard",
       "seriesNumber": null,
-      "jan": null,
+      "jan": "4573102567673",
       "janCandidate": "4573102567673",
       "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
       "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102567673000",
       "compiledAt": "2026-11-29",
-      "stableId": "mg-dynames"
+      "stableId": "mg-dynames",
+      "gunplaZukanId": "k00565"
     },
     "publicImage": {
       "path": "assets/models/mg/mg-dynames/public-c3c25849212a0b23.webp",
@@ -11399,11 +11425,16 @@
         "status": "tentative",
         "sourceClassification": "非官方",
         "label": "2027年2月非官方再版计划",
-        "sourceUrl": "https://notify.gunpla-info.net/p?m=2027-02",
+        "sourceUrl": "https://notify.gunpla-info.net/p/4573102567673",
         "sourceType": "secondary_schedule",
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "kind": "restock",
-        "note": "ガンプラクエスト根据零售商供货及预约信息整理，非 Bandai 官方确认；型号对应：MG 1/100 208 ガンダムデュナメス"
+        "note": "ガンプラクエスト根据零售商供货及预约信息整理，非 Bandai 官方确认；型号对应：MG 1/100 208 ガンダムデュナメス",
+        "monthUrl": "https://notify.gunpla-info.net/p?m=2027-02",
+        "officialPriceJPY": 5610,
+        "priceTaxIncluded": true,
+        "priceSource": "https://notify.gunpla-info.net/p/4573102567673",
+        "evidence": "owner supplied detail-page extract; live fetch pending"
       }
     ]
   },
