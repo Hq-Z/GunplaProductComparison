@@ -190,14 +190,16 @@ say('请求已受理。如果邮箱已注册，请检查收件箱及垃圾邮件
 }catch(e){say('重置邮件请求失败：'+e.message)}finally{btn.disabled=false;btn.textContent='忘记密码？'}
 }
 async function saveNewPassword(){
+const btn=$('savePassword'),panel=$('passwordReset');let status=$('resetStatus');if(!status){status=document.createElement('p');status.id='resetStatus';status.setAttribute('role','status');status.setAttribute('aria-live','polite');panel.append(status)}
+const say=t=>{status.textContent=t;showMessage(t)};
 const password=$('newPassword').value,confirm=$('confirmPassword').value;
-if(password.length<8)return showMessage('新密码至少需要8位字符');
-if(password!==confirm)return showMessage('两次输入的新密码不一致');
-if(!state.session?.access_token)return showMessage('重置登录状态已失效，请重新请求邮件');
-try{await request('/auth/v1/user',{method:'PUT',body:JSON.stringify({password})});
-$('newPassword').value='';$('confirmPassword').value='';$('passwordReset').classList.add('hidden');
-showMessage('密码已更新，请把新密码保存在你的密码管理器中。');
-}catch(e){showMessage('密码修改失败：'+e.message)}
+if(password.length<8)return say('新密码至少需要8位字符');
+if(password!==confirm)return say('两次输入的新密码不一致');
+if(!state.session?.access_token)return say('重置登录状态已失效，请重新请求邮件');
+btn.disabled=true;btn.textContent='保存中…';say('正在向服务器保存新密码…');
+try{await withTimeout(request('/auth/v1/user',{method:'PUT',body:JSON.stringify({password})}),20000,'修改密码');
+$('newPassword').value='';$('confirmPassword').value='';say('✓ 密码已成功修改。请退出登录，再使用新密码登录验证。');btn.textContent='已保存';return;
+}catch(e){say('密码修改未确认：'+e.message);btn.disabled=false;btn.textContent='保存新密码'}
 }
 async function refresh(){const u=await currentUser();if(u&&state.session){state.session.user=u;saveSession(state.session)}else if(!u)saveSession(null);await getProfiles();accountView();await Promise.all([loadTopics(),loadMemberCount(),...(state.profile?.is_admin?[loadAdminMembers()]:[])])}
 async function createProfile(){const name=$('username').value.trim(),invite=$('profileInvite').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]{2,19}$/.test(name))return showMessage('论坛 ID：3–20 位，以英文字母开头，只使用字母、数字、下划线');if(!invite)return showMessage('请输入论坛邀请码才能加入');try{await request('/rest/v1/rpc/forum_join',{method:'POST',body:JSON.stringify({p_username:name,p_invite:invite})});$('profileInvite').value='';await getProfiles();accountView();await loadTopics();showMessage('邀请码有效，论坛 ID 已建立，欢迎加入！')}catch(e){showMessage('加入失败（请检查邀请码、邮箱验证或用户名是否重名）：'+e.message)}}
