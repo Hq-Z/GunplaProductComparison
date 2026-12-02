@@ -20,7 +20,7 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 #memberTools{float:right;position:relative}#memberTools summary{cursor:pointer;background:#28516a;padding:8px 14px;border-radius:8px}#memberTools a{display:block;padding:12px;background:#fff;color:#137d77;border-radius:8px;position:absolute;right:0;white-space:nowrap;z-index:5}</style></head>
 <body><header><details id="memberTools" class="hidden"><summary>功能</summary><a href="restocks.html">最新再版信息 ↗</a></details><a href="index.html">← 返回模型比较</a><h1>畅所欲言</h1><p>分享模型经验，提出建议，也可以释放生活中的小情绪。</p></header>
 <main><aside><h2>交流身份</h2><div id="account"><p class="muted">加载中…</p></div>
-<div id="authForm" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"><label>密码（至少 6 位）</label><input id="password" type="password" autocomplete="current-password" minlength="6"><label>论坛邀请码（首次注册必填）</label><input id="signupInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><div class="actions"><button id="register">发送验证邮件</button><button id="login" class="secondary">登录</button><button id="forgotPassword" class="secondary">忘记密码？</button></div><small>注册须输入邀请码及验证真实邮箱；验证后再次输入邀请码创建论坛 ID。仅通过邀请的会员可阅读正文与回复。</small></div>
+<div id="authForm" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"><label>密码（至少 6 位）</label><input id="password" type="password" autocomplete="current-password" minlength="6"><label>论坛邀请码（首次注册必填）</label><input id="signupInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><div class="actions"><button id="register">发送验证邮件</button><button id="login" class="secondary">登录</button><button id="forgotPassword" class="secondary">忘记密码？</button></div><p id="authStatus" role="status" aria-live="polite" style="margin:8px 0;color:#0b736c;overflow-wrap:anywhere"></p><small>注册须输入邀请码及验证真实邮箱；验证后再次输入邀请码创建论坛 ID。仅通过邀请的会员可阅读正文与回复。</small></div>
 <div id="passwordReset" class="hidden">
 <label for="newPassword">设置新密码（至少8位）</label>
 <input id="newPassword" type="password" autocomplete="new-password" minlength="8">
@@ -179,11 +179,15 @@ info.append(copyAccount);box.append(info);
 async function signup(){const email=$('email').value.trim(),password=$('password').value,invite=$('signupInvite').value.trim();if(!email||password.length<6)return showMessage('请输入有效邮箱及至少6位密码');if(!invite)return showMessage('首次注册需要填写论坛邀请码');try{const redirectTo=location.origin+location.pathname;await request('/auth/v1/signup?redirect_to='+encodeURIComponent(redirectTo),{method:'POST',body:JSON.stringify({email,password})});$('signupInvite').value='';showMessage('验证邮件已发送。请完成邮箱确认，之后在创建论坛 ID 时再次输入邀请码。邀请码由数据库验证，未通过邀请码不能进入论坛。')}catch(e){showMessage('注册失败：'+e.message)}}
 async function login(){try{const d=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('email').value.trim(),password:$('password').value})});saveSession(d);await refresh();showMessage(state.profile?'登录成功，欢迎回来，'+state.profile.username+'！':'邮箱登录成功，请完成论坛邀请码和用户名登记')}catch(e){showMessage('登录失败：'+e.message)}}
 async function forgotPassword(){
-const email=$('email').value.trim();if(!email)return showMessage('请先填写注册邮箱，再点击“忘记密码？”');
+const email=$('email').value.trim(),btn=$('forgotPassword'),status=$('authStatus');
+const say=t=>{status.textContent=t;showMessage(t)};
+if(!email||!$('email').checkValidity())return say('请先填写有效的注册邮箱，无需密码或邀请码。');
+btn.disabled=true;btn.textContent='发送中…';say('正在请求密码重置邮件…');
 try{const redirectTo=location.origin+location.pathname;
-await request('/auth/v1/recover?redirect_to='+encodeURIComponent(redirectTo),{method:'POST',body:JSON.stringify({email})});
-showMessage('如果这个邮箱已注册，系统会发送密码重置邮件。请查看最新邮件，并注意链接会返回论坛页面。');
-}catch(e){showMessage('暂时无法发送重置邮件：'+e.message)}
+const res=await fetch(BASE+'/auth/v1/recover?redirect_to='+encodeURIComponent(redirectTo),{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({email}),signal:AbortSignal.timeout(20000)});
+if(!res.ok){const d=await res.json().catch(()=>({}));throw Error(d.msg||d.message||d.error_description||('HTTP '+res.status))}
+say('请求已受理。如果邮箱已注册，请检查收件箱及垃圾邮件，使用最新重置链接。');
+}catch(e){say('重置邮件请求失败：'+e.message)}finally{btn.disabled=false;btn.textContent='忘记密码？'}
 }
 async function saveNewPassword(){
 const password=$('newPassword').value,confirm=$('confirmPassword').value;
@@ -316,7 +320,7 @@ function readAuthCallback(){
   const isRecovery=params.get('type')==='recovery';
   saveSession({access_token:params.get('access_token'),refresh_token:params.get('refresh_token'),token_type:params.get('token_type')||'bearer',expires_in:Number(params.get('expires_in')||3600)});
   history.replaceState(null,'',location.pathname);
-  if(isRecovery){$('passwordReset').classList.remove('hidden');return '已验证密码重置链接。请在下方设置新密码。'}
+  if(isRecovery){$('passwordReset').classList.remove('hidden');$('passwordReset').scrollIntoView({block:'center'});return '已验证密码重置链接。请在下方设置新密码。'}
   return '邮箱验证已返回论坛，正在读取登录身份。';
  }
  return '';
