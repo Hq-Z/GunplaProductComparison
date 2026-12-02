@@ -12,35 +12,32 @@ def parse_price(html):
     soup=BeautifulSoup(html,"html.parser")
     for tag in soup(["script","style","nav","footer"]):
         tag.decompose()
-    candidates=[]
-    # Table rows, definition lists, paragraphs and section text.
-    for el in soup.select("tr, dl, p, li, section, article, div"):
-        text=el.get_text(" ",strip=True)
-        if "定価" not in text or len(text)>800:continue
-        pos=text.find("定価")
-        near=text[pos:pos+280]
-        m=re.search(r"([\d,]{3,8})\s*円",near)
-        if m:candidates.append((len(near),int(m.group(1).replace(",","")),near))
-    if not candidates:
-        text=soup.get_text(" ",strip=True)
-        for m in re.finditer("定価",text):
-            near=text[m.end():m.end()+160]
-            p=re.search(r"([\d,]{3,8})\s*円",near)
-            if p:candidates.append((160,int(p.group(1).replace(",","")),near))
-    if not candidates:return None
-    _,value,near=min(candidates,key=lambda x:x[0])
-    year_match=re.search(r"((?:19|20)\d{2})年\s*発売",near)
-    return dict(officialPriceJPY=value,referencePriceCNY=round(value*.04,2),
-                priceYear=int(year_match.group(1)) if year_match else None,
-                priceYearMeaning="release_year_not_confirmed_price_year" if year_match else None,
-                priceNote=near[:250])
+    root=soup.select_one("main") or soup
+    text=root.get_text(" ",strip=True)
+    # Strict label + value. Do NOT match discount labels like "定価−962円".
+    rx=r"定価(?:\s*[（(][^）)]{0,40}[）)])?\s*[:：]?\s*([\d,]{3,8})\s*円"
+    m=re.search(rx,text)
+    if not m:return None
+    v=int(m.group(1).replace(",",""))
+    if not 100<=v<=200000:return None
+    near=text[m.start():m.end()+120]
+    tax=bool(re.match(r"\s*[（(](?:税\d+%込|税込)[）)]",text[m.end():]))
+    release=re.search(r"発売日\s*((?:19|20)\d{2})年",text)
+    release_year=int(release.group(1)) if release else None
+    # When tax/current-price basis is unclear, the annotation is release year,
+    # not an assertion that the listed figure was the launch MSRP.
+    yr=release_year if not tax and release_year and release_year<=2015 else None
+    return dict(officialPriceJPY=v,referencePriceCNY=round(v*.04,2),
+                priceYear=yr,priceYearMeaning="release_year_not_confirmed_price_year" if yr else None,
+                priceTaxIncluded=tax or None,priceNote=near[:250])
 
 def fixture_test():
     assert parse_price("<table><tr><th>定価（税込）</th><td>4,180円</td></tr></table>")["officialPriceJPY"]==4180
     v=parse_price("<dl><dt>定価（公式の表示）</dt><dd>2,090円（2005年発売。発売時の価格か、値上げ後の価格かは区別できません）</dd></dl>")
     assert v["officialPriceJPY"]==2090 and v["priceYear"]==2005
     assert parse_price("<main><p>無関係な文章</p></main>") is None
-    print("Fixture tests: 3/3 PASS",flush=True)
+    assert parse_price("<main><p>定価−962円</p><p>定価 4,180円 （税10%込）</p></main>")["officialPriceJPY"]==4180
+    print("Fixture tests: 4/4 PASS",flush=True)
 
 def live_test():
     ok=0
