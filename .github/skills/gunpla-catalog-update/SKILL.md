@@ -28,3 +28,10 @@ description: Update Gunpla Lab model catalog, photo assets, RG frame generations
 10. **Daily reissue routines:** Match EVERY documented future source to exact model/grade/scale/edition. Include official AND unofficial schedules. Official labels only for exact Bandai/Bandai Hobby/Premium Bandai SKU shipping notices; independently gathered retailer/community dates are `tentative` and visibly `非官方`, even if month/day appears precise. Monitor future months through at least Dec 2027 and later published dates; never infer a day from a month. Do not mix new releases with reissues, price revisions with confirmed shipments, or different kit variants. Keep sourceUrl/checkedAt and changes. Email results including zero-change days after successful update check; no TinyFish/paid scraping.
 
 11. Domestic / sale workflow: Classify non-Bandai Chinese kits as CN / 国产模型, identify the actual maker and option. Do not assign Bandai MSRP to domestic kits or include in MSRP-based rankings. Store screen-advertised originalDisplayed, discountBasis and discountPercent only when the user screenshot supports it. A derived original (current + advertised discount) must be labeled derived; no historical-low claims. Pinned offer threshold >=20% on latest quote; pin in default sort only, explicit sorts remain usable. Crop user-supplied photos, upload real WebP Git blobs, verify Git SHAs, preserve price history and re-check official future restock for all added models.
+
+
+## 人民币历史报价与降价（2026-12-02）
+- 仅使用用户截图实际报价或审核通过的用户贡献报价；禁止将划线价、原拼团价、促销比较价或反推价格作为历史报价或计算降价。
+- 降价仅比较当前有效报价与此前不同登记日期的最近有效人民币报价（同日取最低）；不足两条可确定先后关系的记录不显示降价、不置顶；保留20%置顶门槛。
+- 历史走势只展示日期、来源平台（及贡献者，如有）、人民币价格；原图名称等仅可用于内部溯源。
+- 上传包含报价的新模型必须同时登记有效人民币报价，提交后读取远端逐项核对；不得把推荐清单无报价候选混同于已报价模型，不得用网络报价补缺，不覆盖已有有效历史。
