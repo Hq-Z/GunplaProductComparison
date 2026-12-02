@@ -3131,6 +3131,24 @@
           "observedAt": "2026-11-29",
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-12-02",
+        "dateStatus": "截图未显示日历日期，按上传日归档",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 62,
+        "condition": "限时惊喜价；原拼团价¥70，直降¥8；满199减1未计入",
+        "source": "IMG_8299.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02"
+        },
+        "originalDisplayed": 70,
+        "discountBasis": "截图原拼团价",
+        "discountAmount": 8,
+        "discountPercent": 11.43
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -3144,15 +3162,15 @@
     "photoSearch": "https://www.google.com/search?tbm=isch&q=HGUC%201%2F144%20Gundam%20F91%20F91%20standard",
     "assetFolder": "assets/models/hg/hg-f91/",
     "imageSlots": {
-      "thumbnail": "assets/models/hg/hg-f91/thumbnail.webp",
-      "preview": "assets/models/hg/hg-f91/preview.webp",
+      "thumbnail": "assets/models/hg/hg-f91/public-7627a0a424a24109.webp",
+      "preview": "assets/models/hg/hg-f91/public-7627a0a424a24109.webp",
       "front": "assets/models/hg/hg-f91/front.webp",
       "rear": "assets/models/hg/hg-f91/rear.webp",
       "frame": "assets/models/hg/hg-f91/frame.webp",
-      "box": "assets/models/hg/hg-f91/box.webp"
+      "box": "assets/models/hg/hg-f91/public-7627a0a424a24109.webp"
     },
     "interest": "历史价格比较",
-    "imageStatus": "用户截图已裁剪；可导入私有图片包",
+    "imageStatus": "已公开归档截图裁剪图；GitHub Blob SHA 已核对",
     "imageReference": "IMG_8197.jpeg",
     "officialTax": "included",
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851420000",
@@ -3271,16 +3289,33 @@
       "stableId": "hg-f91"
     },
     "publicImage": {
-      "path": "assets/models/hg/hg-f91/public-f1f4c7aae04e00ac.webp",
-      "hash": "f1f4c7aae04e00acd2557ff82b4468e2393e549a60eb90d59fb7603450e0f993",
-      "publishedAt": "2026-11-29T19:55:16.894Z",
-      "sourceUrl": null
+      "path": "assets/models/hg/hg-f91/public-7627a0a424a24109.webp",
+      "hash": "7627a0a424a24109f12781923c35eca56113dbe318f4cbdf937249b2363f93e7",
+      "gitBlobSha": "0239da6e26328e1865895e8ed821968a681f507d",
+      "publishedAt": "2026-12-02",
+      "sourceFile": "IMG_8299.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "width": 640,
+      "height": 412,
+      "maxDimension": 640,
+      "bytes": 65644
     },
     "catalogNumber": 18,
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "高达 F91",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "imageHistory": [
+      {
+        "path": "assets/models/hg/hg-f91/public-f1f4c7aae04e00ac.webp",
+        "hash": "f1f4c7aae04e00acd2557ff82b4468e2393e549a60eb90d59fb7603450e0f993",
+        "publishedAt": "2026-11-29T19:55:16.894Z",
+        "sourceUrl": null
+      }
+    ],
+    "userScreenshotSources": [
+      "IMG_8299.jpeg"
+    ]
   },
   {
     "id": "hg-leo",
@@ -13379,26 +13414,46 @@
           "observedAt": "2026-11-30",
           "retrievedAt": "2026-11-30"
         }
+      },
+      {
+        "date": "2026-12-02",
+        "dateStatus": "截图未显示日历日期，按上传日归档",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 51.99,
+        "condition": "12.12八折价；截图划线¥65，已降¥13.01",
+        "source": "IMG_8301.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02"
+        },
+        "originalDisplayed": 65,
+        "discountBasis": "截图明示划线价",
+        "discountAmount": 13.01,
+        "discountPercent": 20.02
       }
     ],
     "images": [],
     "assetFolder": "assets/models/hg/hg-exia-repair-ii/",
     "imageSlots": {
-      "thumbnail": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp",
-      "preview": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp",
-      "box": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp"
+      "thumbnail": "assets/models/hg/hg-exia-repair-ii/public-ee1a6d8862f5b438.webp",
+      "preview": "assets/models/hg/hg-exia-repair-ii/public-ee1a6d8862f5b438.webp",
+      "box": "assets/models/hg/hg-exia-repair-ii/public-ee1a6d8862f5b438.webp"
     },
     "publicImage": {
-      "path": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp",
-      "hash": "253e01f989b286b940c9b73de9a6d425716df24576fe4abe57d0ec2812725a4a",
-      "gitBlobSha": "57d569406445a5e6fb6d92802ec4d3b1c4ae6337",
-      "publishedAt": "2026-11-30",
-      "sourceFile": "IMG_8254.jpeg",
+      "path": "assets/models/hg/hg-exia-repair-ii/public-ee1a6d8862f5b438.webp",
+      "hash": "ee1a6d8862f5b438190eadf718e1b3447bb052b54a5496e65a1c87beeaa8fc9e",
+      "gitBlobSha": "9049ce41982d04f3d04678671b5e7d486c71fff0",
+      "publishedAt": "2026-12-02",
+      "sourceFile": "IMG_8301.jpeg",
       "sourceType": "user_screenshot_crop",
-      "sourceUrl": null,
-      "maxDimension": 80
+      "width": 640,
+      "height": 413,
+      "maxDimension": 640,
+      "bytes": 70078
     },
-    "imageStatus": "已归档用户截图裁剪图（缩略预览）",
+    "imageStatus": "已公开归档截图裁剪图；GitHub Blob SHA 已核对",
     "identity": {
       "stableId": "hg-exia-repair-ii",
       "manufacturer": "Bandai / Bandai Spirits",
@@ -13454,7 +13509,8 @@
       }
     },
     "userScreenshotSources": [
-      "IMG_8254.jpeg"
+      "IMG_8254.jpeg",
+      "IMG_8301.jpeg"
     ],
     "universeCode": "AD",
     "universe": "Anno Domini",
@@ -13481,6 +13537,18 @@
         "checkedAt": "2026-12-02",
         "note": "第三方日程预测；非官方确认",
         "kind": "restock"
+      }
+    ],
+    "imageHistory": [
+      {
+        "path": "assets/models/hg/hg-exia-repair-ii/public-253e01f989b286b9.webp",
+        "hash": "253e01f989b286b940c9b73de9a6d425716df24576fe4abe57d0ec2812725a4a",
+        "gitBlobSha": "57d569406445a5e6fb6d92802ec4d3b1c4ae6337",
+        "publishedAt": "2026-11-30",
+        "sourceFile": "IMG_8254.jpeg",
+        "sourceType": "user_screenshot_crop",
+        "sourceUrl": null,
+        "maxDimension": 80
       }
     ]
   },
@@ -15467,5 +15535,294 @@
       "bytes": 45682
     },
     "imageStatus": "已公开归档用户截图裁剪图；GitHub Blob SHA 已核对"
+  },
+  {
+    "id": "domestic-baobao-jesta-cannon-j2",
+    "catalogNumber": 98,
+    "name": "爆爆模型 杰斯塔加农 J2（国产）",
+    "en": "Bao Bao Model Jesta Cannon J2",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": null,
+    "score": null,
+    "scoreStatus": "待实拼评测",
+    "officialJPY": null,
+    "officialTax": null,
+    "officialSource": null,
+    "officialStatus": "国产第三方产品，无万代官方日元价；不参与四算及四算排名",
+    "referencePricing": {
+      "policy": "not_applicable_domestic_product",
+      "amount": null,
+      "tax": null,
+      "sourceUrl": null,
+      "retrievedAt": "2026-12-02",
+      "status": "not_applicable"
+    },
+    "prices": [
+      {
+        "date": "2026-12-02",
+        "dateStatus": "截图未显示日历日期，按上传日归档",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 21.8,
+        "condition": "国产第三方 J2 杰斯塔加农；选中 J2 水贴＋支架组合；惊喜价；非万代产品",
+        "source": "IMG_8302.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/domestic/domestic-baobao-jesta-cannon-j2/",
+    "imageSlots": {
+      "thumbnail": "assets/models/domestic/domestic-baobao-jesta-cannon-j2/public-f04e153402adccde.webp",
+      "preview": "assets/models/domestic/domestic-baobao-jesta-cannon-j2/public-f04e153402adccde.webp",
+      "box": "assets/models/domestic/domestic-baobao-jesta-cannon-j2/public-f04e153402adccde.webp"
+    },
+    "identity": {
+      "stableId": "domestic-baobao-jesta-cannon-j2",
+      "manufacturer": "爆爆模型（非Bandai）",
+      "fullNameEN": "Bao Bao Model Jesta Cannon J2",
+      "fullNameZH": "爆爆模型 杰斯塔加农 J2（国产）",
+      "productLine": "国产 HG 风格",
+      "modelCode": "RGM-96X 题材 J2",
+      "seriesNumber": "J2",
+      "edition": "standard",
+      "scale": "1/144",
+      "identityStatus": "user_screenshot_non_bandai_license_unverified",
+      "sourceUrl": null,
+      "compiledAt": "2026-12-02"
+    },
+    "officialPriceHistory": [],
+    "reissues": [],
+    "futureRestocks": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "pending"
+    },
+    "userScreenshotSources": [
+      "IMG_8302.jpeg"
+    ],
+    "universeCode": "CN",
+    "universe": "国产模型",
+    "series": "国产第三方机甲模型",
+    "classificationStatus": "domestic_third_party",
+    "publicImage": {
+      "path": "assets/models/domestic/domestic-baobao-jesta-cannon-j2/public-f04e153402adccde.webp",
+      "hash": "f04e153402adccdeff8eae48e31c59680cf8e87fb8a71dc0f2aba5d4db469edb",
+      "gitBlobSha": "d87435a6d1453618be4a9b5c3552dd7db7f0cc92",
+      "publishedAt": "2026-12-02",
+      "sourceFile": "IMG_8302.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "width": 481,
+      "height": 640,
+      "maxDimension": 640,
+      "bytes": 36894
+    },
+    "imageStatus": "已公开归档截图裁剪图；GitHub Blob SHA 已核对"
+  },
+  {
+    "id": "hgce-strike-freedom-201",
+    "catalogNumber": 99,
+    "name": "HGCE 201 强袭自由高达",
+    "en": "ZGMF-X20A Strike Freedom Gundam HGCE",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2016,
+    "score": null,
+    "scoreStatus": "待实拼评测",
+    "officialJPY": 2200,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660094272000",
+    "officialStatus": "Bandai 官方商品页含税价；再版价可能变化",
+    "referencePricing": {
+      "policy": "manufacturer_price",
+      "amount": 2200,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660094272000",
+      "retrievedAt": "2026-12-02",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-02",
+        "dateStatus": "截图未显示日历日期，按上传日归档",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 68,
+        "condition": "12.12促销价；截图划线¥98.88，已降¥30.88，不重复扣券",
+        "source": "IMG_8300.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02"
+        },
+        "originalDisplayed": 98.88,
+        "discountBasis": "截图明示划线价",
+        "discountAmount": 30.88,
+        "discountPercent": 31.23
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hgce-strike-freedom-201/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hgce-strike-freedom-201/public-71f29d0cb4b2e8aa.webp",
+      "preview": "assets/models/hg/hgce-strike-freedom-201/public-71f29d0cb4b2e8aa.webp",
+      "box": "assets/models/hg/hgce-strike-freedom-201/public-71f29d0cb4b2e8aa.webp"
+    },
+    "identity": {
+      "stableId": "hgce-strike-freedom-201",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "ZGMF-X20A Strike Freedom Gundam HGCE",
+      "fullNameZH": "HGCE 201 强袭自由高达",
+      "productLine": "HGCE",
+      "modelCode": "ZGMF-X20A",
+      "seriesNumber": "201",
+      "edition": "standard",
+      "scale": "1/144",
+      "identityStatus": "manufacturer_product_reference",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660094272000",
+      "compiledAt": "2026-12-02"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 2200,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660094272000",
+        "retrievedAt": "2026-12-02"
+      }
+    ],
+    "reissues": [],
+    "futureRestocks": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "pending"
+    },
+    "userScreenshotSources": [
+      "IMG_8300.jpeg"
+    ],
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "机动战士高达 SEED DESTINY",
+    "classificationStatus": "manufacturer_product_reference",
+    "publicImage": {
+      "path": "assets/models/hg/hgce-strike-freedom-201/public-71f29d0cb4b2e8aa.webp",
+      "hash": "71f29d0cb4b2e8aa1080b8ab6129ea085c3b10c2b29671afff97fde75a25a647",
+      "gitBlobSha": "01ce7a1f0ce08fee6f76697db30364c18e068e18",
+      "publishedAt": "2026-12-02",
+      "sourceFile": "IMG_8300.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "width": 640,
+      "height": 415,
+      "maxDimension": 640,
+      "bytes": 60610
+    },
+    "imageStatus": "已公开归档截图裁剪图；GitHub Blob SHA 已核对"
+  },
+  {
+    "id": "hguc-exs-gundam-029",
+    "catalogNumber": 100,
+    "name": "HGUC 029 Ex-S 高达",
+    "en": "MSA-0011[Ext] Ex-S Gundam",
+    "grade": "HG",
+    "scale": "1/144",
+    "year": 2002,
+    "score": null,
+    "scoreStatus": "待实拼评测",
+    "officialJPY": 2750,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112094636000",
+    "officialStatus": "Bandai 官方商品页含税价；再版价可能变化",
+    "referencePricing": {
+      "policy": "manufacturer_price",
+      "amount": 2750,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112094636000",
+      "retrievedAt": "2026-12-02",
+      "type": "official_product_page",
+      "status": "manufacturer_price"
+    },
+    "prices": [
+      {
+        "date": "2026-12-02",
+        "dateStatus": "截图未显示日历日期，按上传日归档",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 95.9,
+        "condition": "促销价；截图直降¥103.10，比较基准¥199由95.90+103.10推算，非历史成交价",
+        "source": "IMG_8298.jpeg",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02"
+        },
+        "originalDisplayed": 199,
+        "discountBasis": "截图直降额反推（不是直接标示原价）",
+        "discountAmount": 103.1,
+        "discountPercent": 51.81
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hguc-exs-gundam-029/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hguc-exs-gundam-029/public-517c6fb9b84b2943.webp",
+      "preview": "assets/models/hg/hguc-exs-gundam-029/public-517c6fb9b84b2943.webp",
+      "box": "assets/models/hg/hguc-exs-gundam-029/public-517c6fb9b84b2943.webp"
+    },
+    "identity": {
+      "stableId": "hguc-exs-gundam-029",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "MSA-0011[Ext] Ex-S Gundam",
+      "fullNameZH": "HGUC 029 Ex-S 高达",
+      "productLine": "HGUC",
+      "modelCode": "MSA-0011[Ext]",
+      "seriesNumber": "029",
+      "edition": "standard",
+      "scale": "1/144",
+      "identityStatus": "manufacturer_product_reference",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112094636000",
+      "compiledAt": "2026-12-02"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 2750,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_page",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112094636000",
+        "retrievedAt": "2026-12-02"
+      }
+    ],
+    "reissues": [],
+    "futureRestocks": [],
+    "reviews": [],
+    "detailResearch": {
+      "status": "pending"
+    },
+    "userScreenshotSources": [
+      "IMG_8298.jpeg"
+    ],
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达 Sentinel",
+    "classificationStatus": "manufacturer_product_reference",
+    "publicImage": {
+      "path": "assets/models/hg/hguc-exs-gundam-029/public-517c6fb9b84b2943.webp",
+      "hash": "517c6fb9b84b29431efc62abb65055ba16212fb5be3ecdfd2bfbf82a4b1ffb12",
+      "gitBlobSha": "74cb83948aea12f31bc171c03c9ca71f99087e0f",
+      "publishedAt": "2026-12-02",
+      "sourceFile": "IMG_8298.jpeg",
+      "sourceType": "user_screenshot_crop",
+      "width": 640,
+      "height": 416,
+      "maxDimension": 640,
+      "bytes": 63392
+    },
+    "imageStatus": "已公开归档截图裁剪图；GitHub Blob SHA 已核对"
   }
 ]
