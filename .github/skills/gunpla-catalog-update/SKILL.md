@@ -46,3 +46,5 @@ description: Update Gunpla Lab model catalog, photo assets, RG frame generations
 - 开始截图任务时先确认本地裁剪结果能以 Base64 传入已授权 GitHub 接口；优先直接传递或逐张传递，不要求用户另行输入 Token 或运行人工上传工具。不得将 Base64 文本当作 WebP 文件上传。
 - publicImage.path/hash 必须对应实际 WebP，回读远端二进制并核对哈希；images 空数组本身不代表无主图。检查最新 HEAD 防止覆盖用户并发修改。
 - 如执行环境无法传递字节，明确指出具体失败步骤，不声称 GitHub 权限失效，不把手动上传作为默认流程；保留原始文件和待发布状态。
+
+- 已验证补救路径（commit 17b3d2499ca53a6ff51ede350c517af41e70b0d9）：将裁剪 WebP 的 Base64 和元数据保存为对话 HTML/JSON 附件，通过 files.read 读取文本，在同一工具执行中解析并直接调用 GitHub create_blob；无需用户运行 HTML 或提供 Token。fetch_blob 对 WebP 可能报 UTF-8 解码错误，使用提交文件清单、目录关联及支持二进制的读取方式验证，不将文本解码失败误判为上传失败。
