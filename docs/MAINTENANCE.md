@@ -148,3 +148,6 @@
 
 ### 会员再版专区图片例外
 用户授权引用第三方产品图片、盒绘及来源站缩略图，无需逐张人工验证；优先对应产品详情页图片，记录来源，允许未核实状态。此例外覆盖此前针对再版专区的第三方图片限制，不改变主页自有图片规则，不授权付费抓取或绕过访问限制。
+
+### Gunpla Zukan 缩略图快速规则
+对 https://gunpla-zukan.com/kit/k00586/ 类型详情链接提取 k 编号，生成 https://gunpla-zukan.com/kits/k00586.webp；批量填入会员 feed 的 thumbnail，thumbnailSource 标注 ID pattern (unverified)。保留已有自有图片。月度链接无编号时从月页 li[data-kit] 或产品索引恢复真实编号，不猜编号。网页 CSS object-fit:cover 居中裁剪、80px/移动端64px缩放，lazy loading，失败显示暂无图片，点击原图。无需下载或付费工具；回读统计有 URL 和无 URL 数量，不能把未验证 URL 当成已成功加载图片。
