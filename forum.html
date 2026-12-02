@@ -21,7 +21,7 @@ h2{font-size:19px;margin:0 0 14px}h3{margin:3px 0 9px;font-size:17px}p{overflow-
 <body><header><details id="memberTools" class="hidden"><summary>功能</summary><a href="restocks.html">最新再版信息 ↗</a></details><a href="index.html">← 返回模型比较</a><h1>畅所欲言</h1><p>分享模型经验，提出建议，也可以释放生活中的小情绪。</p></header>
 <main><aside><h2>交流身份</h2><div id="account"><p class="muted">加载中…</p></div>
 <div id="authForm" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com"><label>密码（至少 6 位）</label><input id="password" type="password" autocomplete="current-password" minlength="6"><label>论坛邀请码（首次注册必填）</label><input id="signupInvite" type="text" maxlength="80" autocomplete="off" placeholder="请输入邀请码"><div class="actions"><button id="register">发送验证邮件</button><button id="login" class="secondary">登录</button><button id="forgotPassword" class="secondary">忘记密码？</button></div><p id="authStatus" role="status" aria-live="polite" style="margin:8px 0;color:#0b736c;overflow-wrap:anywhere"></p><small>注册须输入邀请码及验证真实邮箱；验证后再次输入邀请码创建论坛 ID。仅通过邀请的会员可阅读正文与回复。</small></div>
-<div id="passwordReset" class="hidden">
+<div id="passwordReset" class="hidden"><h3>修改密码</h3><p class="muted">仅修改当前登录账号。无需邀请码；如服务器要求重新认证，请按提示操作。</p><button id="cancelPassword" type="button" class="secondary">关闭</button>
 <label for="newPassword">设置新密码（至少8位）</label>
 <input id="newPassword" type="password" autocomplete="new-password" minlength="8">
 <label for="confirmPassword">再次输入新密码</label>
@@ -162,7 +162,8 @@ function accountView(){$('memberTools').classList.toggle('hidden',!canUploadImag
  if(!admin)$('adminMembers').replaceChildren();
  const box=$('account');box.replaceChildren();const logged=!!state.session?.user?.id;
  $('authForm').classList.toggle('hidden',logged);$('profileForm').classList.toggle('hidden',!logged||!!state.profile);
- if(!logged){box.append(el('p','游客只能查看公开话题标题。请验证邮箱并使用邀请码加入，解锁正文与回复。'));return}
+ if(!logged){$('passwordReset').classList.add('hidden');$('newPassword').value='';$('confirmPassword').value='';box.append(el('p','游客只能查看公开话题标题。请验证邮箱并使用邀请码加入，解锁正文与回复。'));return}
+ const change=el('button','修改密码','secondary');change.type='button';change.onclick=()=>{const panel=$('passwordReset');$('newPassword').value='';$('confirmPassword').value='';$('savePassword').disabled=false;$('savePassword').textContent='保存新密码';if($('resetStatus'))$('resetStatus').textContent='';panel.classList.remove('hidden');panel.scrollIntoView({block:'center'});$('newPassword').focus()};box.append(change);
  if(!state.profile){box.append(el('p','邮箱已登录。请使用邀请码创建唯一论坛 ID，加入后才可阅读全文。'));return}
  box.append(el('h3',state.profile.username+(state.profile.is_admin?' · 管理员':' · Lv.'+state.profile.level)));
  box.append(el('p','每日额度：'+(state.profile.level===1?5:state.profile.level===2?20:100)+' 条（含主题与回复）'));
@@ -195,9 +196,9 @@ const say=t=>{status.textContent=t;showMessage(t)};
 const password=$('newPassword').value,confirm=$('confirmPassword').value;
 if(password.length<8)return say('新密码至少需要8位字符');
 if(password!==confirm)return say('两次输入的新密码不一致');
-if(!state.session?.access_token)return say('重置登录状态已失效，请重新请求邮件');
+if(!state.session?.access_token||!state.session?.user?.id)return say('登录状态已失效，请重新登录或使用密码恢复邮件');
 btn.disabled=true;btn.textContent='保存中…';say('正在向服务器保存新密码…');
-try{await withTimeout(request('/auth/v1/user',{method:'PUT',body:JSON.stringify({password})}),20000,'修改密码');
+try{const u=await currentUser();if(!u?.id||u.id!==state.session?.user?.id)throw Error('登录状态已失效，请重新登录');const updated=await withTimeout(request('/auth/v1/user',{method:'PUT',body:JSON.stringify({password})}),20000,'修改密码');if(updated?.id!==u.id)throw Error('服务器未返回当前账号确认');
 $('newPassword').value='';$('confirmPassword').value='';say('✓ 密码已成功修改。请退出登录，再使用新密码登录验证。');btn.textContent='已保存';return;
 }catch(e){say('密码修改未确认：'+e.message);btn.disabled=false;btn.textContent='保存新密码'}
 }
@@ -310,7 +311,7 @@ async function postTopic(){
  }finally{setPublishBusy(false)}
 }
 async function postReply(){if(!requireAccount())return;const body=$('replyBody').value.trim();const min=minimumChars(true),count=visibleChars(body);if(count<min)return showMessage('回复不满足字数要求：'+(state.profile?.is_admin?'管理员内容不能为空':'普通用户至少5个字')+'（目前 '+count+' 字）');const btn=$('submitReply');btn.disabled=true;try{await request('/rest/v1/forum_replies',{method:'POST',body:JSON.stringify({author_id:state.profile.user_id,topic_id:state.topic.id,body}),headers:{Prefer:'return=minimal'}});$('replyBody').value='';showMessage('回复已发布');await loadReplies()}catch(e){showMessage('回复失败：'+e.message)}finally{btn.disabled=false}}
-$('topicImage').addEventListener('change',()=>{prepareSelectedPhoto().catch(e=>composeStatus('处理图片失败：'+e.message,true))});$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('forgotPassword').onclick=forgotPassword;$('savePassword').onclick=saveNewPassword;$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
+$('topicImage').addEventListener('change',()=>{prepareSelectedPhoto().catch(e=>composeStatus('处理图片失败：'+e.message,true))});$('body').addEventListener('input',updateLengthHints);$('replyBody').addEventListener('input',updateLengthHints);$('reloadMembers').onclick=()=>{if(state.profile?.is_admin)loadAdminMembers()};$('forgotPassword').onclick=forgotPassword;$('savePassword').onclick=saveNewPassword;$('cancelPassword').onclick=()=>{$('passwordReset').classList.add('hidden');$('newPassword').value='';$('confirmPassword').value='';if($('resetStatus'))$('resetStatus').textContent=''};$('register').onclick=signup;$('login').onclick=login;$('createProfile').onclick=createProfile;
 $('newTopic').onclick=()=>{if(requireAccount()){showMessage('');$('composeStatus').textContent='填写标题和内容后点击「提交话题」。如附图，请等待压缩完成。';view('compose')}};
 $('composeBack').onclick=$('detailBack').onclick=()=>{view('list');showMessage('')};
 $('submitTopic').onclick=postTopic;$('submitReply').onclick=postReply;
