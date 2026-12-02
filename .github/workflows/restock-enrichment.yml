@@ -1,6 +1,8 @@
-name: Restock enrichment gated validation
+name: Restock enrichment (validated)
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '15 4 * * *'
   push:
     paths:
       - 'scripts/test_restock_parser.py'
@@ -12,19 +14,24 @@ concurrency:
   group: restock-enrichment
   cancel-in-progress: false
 jobs:
-  smoke:
+  enrich:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - name: Validate three live Japanese price pages
+      - name: Gate 1 - parse true source MSRP on three live product pages
         run: python scripts/test_restock_parser.py
-      - name: Read-only sample extraction from private feed
+      - name: Gate 2 - read-only sample from the full private feed
         run: python scripts/enrich_restocks.py --dry-run --limit 12 --require-prices 3
+        env:
+          SUPABASE_URL: https://hmambzewodzejdbxarjv.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      - name: Gate 3 - write prices and thumbnails, then verify Supabase readback
+        run: python scripts/enrich_restocks.py
         env:
           SUPABASE_URL: https://hmambzewodzejdbxarjv.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
