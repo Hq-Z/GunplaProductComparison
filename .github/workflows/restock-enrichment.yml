@@ -1,24 +1,30 @@
-name: Restock parser validation (read-only)
+name: Restock enrichment gated validation
 on:
   workflow_dispatch:
   push:
     paths:
       - 'scripts/test_restock_parser.py'
+      - 'scripts/enrich_restocks.py'
       - '.github/workflows/restock-enrichment.yml'
 permissions:
   contents: read
 concurrency:
-  group: restock-parser-validation
+  group: restock-enrichment
   cancel-in-progress: false
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - name: Validate prices against sample product pages before bulk
+      - name: Validate three live Japanese price pages
         run: python scripts/test_restock_parser.py
+      - name: Read-only sample extraction from private feed
+        run: python scripts/enrich_restocks.py --dry-run --limit 12 --require-prices 3
+        env:
+          SUPABASE_URL: https://hmambzewodzejdbxarjv.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
