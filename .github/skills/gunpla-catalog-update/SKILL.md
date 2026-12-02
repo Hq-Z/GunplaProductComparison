@@ -40,3 +40,9 @@ description: Update Gunpla Lab model catalog, photo assets, RG frame generations
 - 用户上传截图即按当下瑞典本地日期及时间登记报价（date 为 YYYY-MM-DD，submittedAt 为 ISO 时间）；无需核实截图显示日期。
 - 旧记录日期未核实时按补录日倒推，每条一天，已有明确录入日期保留，未知记录排在明确记录之前。补录日期不是商品成交日期。
 - 不再将缺少截图日期视为报价无效。
+
+## 图片自动发布执行规则（2026-12-02）
+- 已验证的历史成功提交：94e4889bc0e5fad2f57816006d8fc938b556e1e9（10张）及 ad86c14003f083317573315db5d75f16379e6059（3张）。使用授权 GitHub create_blob(encoding=base64) → create_tree → create_commit → update_ref，图片与 catalog.json 同一提交。
+- 开始截图任务时先确认本地裁剪结果能以 Base64 传入已授权 GitHub 接口；优先直接传递或逐张传递，不要求用户另行输入 Token 或运行人工上传工具。不得将 Base64 文本当作 WebP 文件上传。
+- publicImage.path/hash 必须对应实际 WebP，回读远端二进制并核对哈希；images 空数组本身不代表无主图。检查最新 HEAD 防止覆盖用户并发修改。
+- 如执行环境无法传递字节，明确指出具体失败步骤，不声称 GitHub 权限失效，不把手动上传作为默认流程；保留原始文件和待发布状态。
