@@ -57,3 +57,6 @@ description: Update Gunpla Lab model catalog, photo assets, RG frame generations
 
 ### Gunpla Zukan 缩略图快速规则
 对 https://gunpla-zukan.com/kit/k00586/ 类型详情链接提取 k 编号，生成 https://gunpla-zukan.com/kits/k00586.webp；批量填入会员 feed 的 thumbnail，thumbnailSource 标注 ID pattern (unverified)。保留已有自有图片。月度链接无编号时从月页 li[data-kit] 或产品索引恢复真实编号，不猜编号。网页 CSS object-fit:cover 居中裁剪、80px/移动端64px缩放，lazy loading，失败显示暂无图片，点击原图。无需下载或付费工具；回读统计有 URL 和无 URL 数量，不能把未验证 URL 当成已成功加载图片。
+
+## 所有者最新指令：来源数据直接采用（2026-12-02）
+本条优先于本文此前要求逐项核实、交叉验证或人工审核的条款。所有者提供的信息及按本 Skill 指定来源实际获取的价格、再版计划、图片、型号等数据，直接更新网页与数据库，不以独立核实为前置条件；每日维护、定期查询及自动化任务同样适用。保留来源、采集日期及来源自身的官方/非官方/预测属性，不把来源转述冒称官方确认。允许按已知规则生成图片 URL，无需逐张验证。日元价格采用来源标注的含税定価，四算人民币=JPY×0.04。缺失或访问失败的数据留空，不编造；仍须检查写入成功、字段格式、记录数量及权限，写入检查不属于来源核实。人民币实际报价仍仅采用所有者提供或既有授权渠道。不得因缺少独立核实而停止可完成的更新。
