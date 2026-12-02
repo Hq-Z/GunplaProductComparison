@@ -1,70 +1,175 @@
-import os,re,time,datetime,unicodedata
+#!/usr/bin/env python3
+"""Private Supabase restock enrichment. Live parser is tested separately."""
+import argparse
+import concurrent.futures
+import datetime
+import os
+import re
+import time
+import unicodedata
+from collections import defaultdict
+from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
-BASE="https://gunpla-zukan.com"
-def norm(s): return re.sub(r"\s+","",unicodedata.normalize("NFKC",s)).lower()
-def price(html):
-    soup=BeautifulSoup(html,"html.parser")
-    for row in soup.select("tr"):
-        cells=row.find_all(["th","td"],recursive=False)
-        if len(cells)<2 or "定価" not in cells[0].get_text(): continue
-        t=cells[1].get_text(" ",strip=True)
-        m=re.search(r"([\d,]+)\s*円",t)
-        if not m: continue
-        y=re.search(r"((?:19|20)\d{2})年",t)
-        v=int(m[1].replace(",",""))
-        return dict(officialPriceJPY=v,referencePriceCNY=round(v*.04,2),priceYear=int(y[1]) if y else None,priceNote=t,priceTaxIncluded=True if "税込" in t or "税10%込" in t else None)
-    return {}
-def main():
-    key=os.environ["SUPABASE_SERVICE_ROLE_KEY"]
-    api=os.environ["SUPABASE_URL"].rstrip("/")+"/rest/v1/member_restock_feed"
-    h={"apikey":key}
-    if not key.startswith("sb_secret_"): h["Authorization"]="Bearer "+key
-    session=requests.Session()
-    session.headers["User-Agent"]="GunplaLab catalog maintenance/1.0"
-    def get(url):
-        time.sleep(.5)
-        r=session.get(url,timeout=25);r.raise_for_status();return r.text
-    r=requests.get(api,headers=h,params={"id":"eq.1","select":"payload"},timeout=30);r.raise_for_status()
-    feed=r.json()[0]["payload"]; rows=feed["records"]
-    index={}
+from test_restock_parser import parse_price, BASE
+
+PROJECT="https://hmambzewodzejdbxarjv.supabase.co"
+FIELDS=("officialPriceJPY","referencePriceCNY","priceYear","priceNote",
+        "priceTaxIncluded","priceSource","priceCheckedAt")
+def norm(s):
+    return re.sub(r"\s+","",unicodedata.normalize("NFKC",str(s or ""))).lower().replace("・","")
+
+def name_keys(s):
+    key=norm(s)
+    variants={key}
+    grades=r"(?:HGCE|HGUC|HGAGE|HGAC|HGBF|HGBD|MG|HG|RG|PG|SD|FM|FULLMECHANICS)"
+    # Only reduce repeated grade and scale boilerplate; never discard variants.
+    for _ in range(2):
+        variants|={re.sub(r"^"+grades+r"(?="+grades+r"|1/|[^a-z])","",v,flags=re.I) for v in list(variants)}
+    variants|={re.sub(r"^1/(?:144|100|60)","",v) for v in list(variants)}
+    return {x for x in variants if x}
+
+def valid_kit(k):
+    return k if re.fullmatch(r"k\d{3,8}",str(k or "")) else None
+
+def kit_from_url(url):
+    m=re.fullmatch(r"https://gunpla-zukan\.com/kit/(k\d{3,8})/?",str(url or ""))
+    return m.group(1) if m else None
+
+def retrieve(url):
+    # Requests guesses ISO-8859-1 for these HTML pages; force UTF-8 bytes.
+    time.sleep(.20)
+    r=requests.get(url,timeout=(8,20),headers={"User-Agent":"Mozilla/5.0 (compatible; GunplaLabCatalog/1.0)"})
+    r.raise_for_status()
+    return r.content.decode("utf-8",errors="replace")
+
+def enrich_index(rows):
+    index=defaultdict(set)
     for x in rows:
-        m=re.fullmatch(BASE+r"/kit/(k\d+)/?",x.get("url",""))
-        if m:index.setdefault(norm(x["name"]),set()).add(m[1])
-    for url in sorted({x.get("monthUrl") or x.get("url") for x in rows if not x.get("thumbnail")}):
-        if not url or not url.startswith(BASE+"/saihan/"):continue
+        k=valid_kit(x.get("kitId")) or kit_from_url(x.get("url"))
+        if k:
+            for n in name_keys(x.get("name")):index[n].add(k)
+    urls=sorted({x.get("monthUrl") or x.get("url") for x in rows
+                 if not x.get("thumbnail") and str(x.get("monthUrl") or x.get("url") or "").startswith(BASE+"/saihan/")})
+    for url in urls:
         try:
-            for li in BeautifulSoup(get(url),"html.parser").select("li[data-kit]"):
-                k=li.get("data-kit","")
-                if not re.fullmatch(r"k\d+",k):continue
-                for a in li.select("a"):
-                    name=a.get_text(" ",strip=True)
-                    if name:index.setdefault(norm(name),set()).add(k)
-        except Exception as e: print("month failed",url,type(e).__name__)
+            soup=BeautifulSoup(retrieve(url),"html.parser")
+            found=0
+            for el in soup.select("[data-kit]"):
+                k=valid_kit(el.get("data-kit"))
+                if not k:continue
+                names=[a.get_text(" ",strip=True) for a in el.select("a")]
+                names.append(el.get_text(" ",strip=True))
+                for label in names:
+                    for n in name_keys(label):index[n].add(k)
+                found+=1
+            for a in soup.select('a[href*="/kit/k"]'):
+                href=a.get("href","")
+                m=re.search(r"/kit/(k\d{3,8})/?",href)
+                if not m:continue
+                for n in name_keys(a.get_text(" ",strip=True)):index[n].add(m.group(1))
+                found+=1
+            print(f"month {url}: index elements={found}",flush=True)
+        except Exception as exc:
+            print(f"month {url}: ERROR {type(exc).__name__} {str(exc)[:160]}",flush=True)
+    return index
+
+def resolve(row,index):
+    k=valid_kit(row.get("kitId")) or kit_from_url(row.get("url"))
+    if k:return k
+    hits=set()
+    for name in name_keys(row.get("name")):hits|=index.get(name,set())
+    return next(iter(hits)) if len(hits)==1 else None
+
+def fetch_one(k):
+    try:
+        p=parse_price(retrieve(BASE+"/kit/"+k+"/"))
+        if p:
+            p.update(priceSource=BASE+"/kit/"+k+"/",priceCheckedAt=datetime.date.today().isoformat())
+            return k,p,None
+        return k,None,"NO_MSRP_LABEL"
+    except Exception as e:
+        return k,None,type(e).__name__+":"+str(e)[:100]
+
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--dry-run",action="store_true",help="Fetch and parse samples; never write to DB")
+    ap.add_argument("--limit",type=int,default=0,help="Limit unique unpriced product pages")
+    ap.add_argument("--require-prices",type=int,default=0,help="Fail if too few sample prices parsed")
+    args=ap.parse_args()
+    secret=os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+    url=os.environ.get("SUPABASE_URL",PROJECT).rstrip("/")
+    headers={"apikey":secret}
+    if not secret.startswith("sb_secret_"):headers["Authorization"]="Bearer "+secret
+    endpoint=url+"/rest/v1/member_restock_feed"
+    response=requests.get(endpoint,headers=headers,params={"id":"eq.1","select":"payload"},timeout=35)
+    response.raise_for_status()
+    payload=response.json()[0]["payload"]
+    rows=payload["records"]
+    if len(rows)<900:raise RuntimeError("Unexpectedly incomplete private feed: refusing changes")
+    original=[dict(x) for x in rows]
+    print(f"private feed records={len(rows)}",flush=True)
+    index=enrich_index(rows)
+    mapping={}
+    unknown=0
+    for i,x in enumerate(rows):
+        k=resolve(x,index)
+        if k:mapping[i]=k
+        else:unknown+=1
+    print(f"mapped records={len(mapping)} missing or ambiguous={unknown}",flush=True)
     cache={}
-    for x in rows:
-        m=re.fullmatch(BASE+r"/kit/(k\d+)/?",x.get("url",""))
-        if m and x.get("officialPriceJPY"):cache[m[1]]={k:x[k] for k in ("officialPriceJPY","referencePriceCNY","priceYear","priceNote","priceTaxIncluded","priceSource","priceCheckedAt") if k in x}
-    attempted=set()
-    for x in rows:
-        m=re.fullmatch(BASE+r"/kit/(k\d+)/?",x.get("url",""))
-        ids=index.get(norm(x["name"]),set())
-        k=m[1] if m else next(iter(ids)) if len(ids)==1 else None
-        if not k:continue
-        url=BASE+"/kit/"+k+"/"
-        x["kitId"]=k
-        if not x.get("thumbnail"):x.update(thumbnail=BASE+"/kits/"+k+".webp",thumbnailSource="gunpla-zukan ID pattern")
-        if k not in cache and k not in attempted:
-            attempted.add(k)
-            try:
-                v=price(get(url))
-                if v:cache[k]=dict(v,priceSource=url,priceCheckedAt=datetime.date.today().isoformat())
-            except Exception as e:print("kit failed",k,type(e).__name__)
-        if k in cache:x.update(cache[k])
-    # Optimistic concurrency: avoid overwriting a concurrently refreshed feed.
-    original=r.json()[0]["payload"]
-    resp=requests.post(os.environ["SUPABASE_URL"].rstrip("/")+"/rest/v1/rpc/merge_restock_enrichment",headers=h,json={"items":rows},timeout=60)
-    resp.raise_for_status()
-    print("database readback",resp.json())
-    print("rows",len(rows),"images",sum(bool(x.get("thumbnail")) for x in rows),"prices",sum(bool(x.get("officialPriceJPY")) for x in rows))
-if __name__=="__main__":main()
+    for i,k in mapping.items():
+        x=rows[i]
+        if x.get("officialPriceJPY"):
+            cache[k]={field:x[field] for field in FIELDS if field in x}
+    targets=sorted(set(mapping.values())-set(cache))
+    if args.limit>0:targets=targets[:args.limit]
+    success=0;failure={}
+    print(f"unique unpriced products to fetch={len(targets)} workers=3",flush=True)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        for i,(k,p,error) in enumerate(pool.map(fetch_one,targets),1):
+            if p:cache[k]=p;success+=1
+            else:failure[k]=error
+            if i%50==0 or i==len(targets):
+                print(f"fetched {i}/{len(targets)} parsed={success} failures={len(failure)}",flush=True)
+    print("error samples:",list(failure.items())[:12],flush=True)
+    if success<args.require_prices:raise RuntimeError(f"Only {success}/{args.require_prices} sample prices parsed; database unchanged")
+    changed=[]
+    for i,k in mapping.items():
+        x=rows[i]; before=original[i]
+        if not x.get("kitId"):x["kitId"]=k
+        if not x.get("thumbnail"):
+            x["thumbnail"]=BASE+"/kits/"+k+".webp"
+            x["thumbnailSource"]="gunpla-zukan ID pattern (not image HTTP-verified)"
+        if not x.get("officialPriceJPY") and k in cache:
+            for field,value in cache[k].items():
+                if value is not None and (x.get(field) is None or x.get(field)==""):x[field]=value
+        if x!=before:changed.append(x)
+    print(f"proposed changed rows={len(changed)}, new thumbnail addresses={sum(not o.get('thumbnail') and n.get('thumbnail') is not None for o,n in zip(original,rows))}, new prices={sum(not o.get('officialPriceJPY') and n.get('officialPriceJPY') is not None for o,n in zip(original,rows))}",flush=True)
+    if args.dry_run:
+        print("DRY RUN: no Supabase writes",flush=True)
+        return
+    if not changed:
+        print("No changes to apply",flush=True);return
+    rpc=url+"/rest/v1/rpc/merge_restock_enrichment"
+    for start in range(0,len(changed),100):
+        batch=changed[start:start+100]
+        r=requests.post(rpc,headers=headers,json={"items":batch},timeout=60)
+        r.raise_for_status()
+        result=r.json()
+        if result.get("total")!=len(rows):raise RuntimeError(f"Unexpected merge response: {result}")
+        print(f"merged batch {start//100+1}: {len(batch)} records",flush=True)
+    r=requests.get(endpoint,headers=headers,params={"id":"eq.1","select":"payload"},timeout=35)
+    r.raise_for_status()
+    actual=r.json()[0]["payload"]["records"]
+    if len(actual)!=len(rows):raise RuntimeError("Record count changed after enrichment")
+    key=lambda x:(x.get("date"),x.get("name"),x.get("url"))
+    actual_map={key(x):x for x in actual}
+    for x in changed:
+        a=actual_map.get(key(x))
+        if a is None or any(a.get(field)!=x.get(field) for field in ("kitId","thumbnail","officialPriceJPY") if x.get(field) is not None):
+            raise RuntimeError(f"Supabase readback disagrees for {key(x)}")
+    print(f"SUCCESS verified records={len(actual)} thumbnail_urls={sum(bool(x.get('thumbnail')) for x in actual)} prices={sum(bool(x.get('officialPriceJPY')) for x in actual)}",flush=True)
+
+if __name__=="__main__":
+    main()
