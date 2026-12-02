@@ -3138,17 +3138,13 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 62,
-        "condition": "限时惊喜价；原拼团价¥70，直降¥8；满199减1未计入",
+        "condition": "用户截图实际报价",
         "source": "IMG_8299.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
           "observedAt": "2026-12-02",
           "retrievedAt": "2026-12-02"
-        },
-        "originalDisplayed": 70,
-        "discountBasis": "截图原拼团价",
-        "discountAmount": 8,
-        "discountPercent": 11.43
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -13421,17 +13417,13 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 51.99,
-        "condition": "12.12八折价；截图划线¥65，已降¥13.01",
+        "condition": "用户截图实际报价",
         "source": "IMG_8301.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
           "observedAt": "2026-12-02",
           "retrievedAt": "2026-12-02"
-        },
-        "originalDisplayed": 65,
-        "discountBasis": "截图明示划线价",
-        "discountAmount": 13.01,
-        "discountPercent": 20.02
+        }
       }
     ],
     "images": [],
@@ -13581,7 +13573,7 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 168.89,
-        "condition": "12.12活动促销价，页面显示5.8折，划线价¥295；拼团价可能随活动变化",
+        "condition": "用户截图实际报价",
         "source": "IMG_8253.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
@@ -13740,7 +13732,7 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 80.99,
-        "condition": "12.12大促优惠价；截图标注原价大促直降和现货；不视为长期普通价",
+        "condition": "用户截图实际报价",
         "source": "IMG_8255.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
@@ -14549,7 +14541,7 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 2668,
-        "condition": "12.12券后价；截图另示划线价¥2700及直降¥27；不额外重复扣减",
+        "condition": "用户截图实际报价",
         "source": "IMG_8276.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
@@ -15128,7 +15120,7 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 829.99,
-        "condition": "12.12促销价；截图划线¥849，直降¥19.01，不额外重复扣减",
+        "condition": "用户截图实际报价",
         "source": "IMG_8271.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
@@ -15653,17 +15645,13 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 68,
-        "condition": "12.12促销价；截图划线¥98.88，已降¥30.88，不重复扣券",
+        "condition": "用户截图实际报价",
         "source": "IMG_8300.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
           "observedAt": "2026-12-02",
           "retrievedAt": "2026-12-02"
-        },
-        "originalDisplayed": 98.88,
-        "discountBasis": "截图明示划线价",
-        "discountAmount": 30.88,
-        "discountPercent": 31.23
+        }
       }
     ],
     "images": [],
@@ -15754,17 +15742,13 @@
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 95.9,
-        "condition": "促销价；截图直降¥103.10，比较基准¥199由95.90+103.10推算，非历史成交价",
+        "condition": "用户截图实际报价",
         "source": "IMG_8298.jpeg",
         "provenance": {
           "sourceType": "user_screenshot",
           "observedAt": "2026-12-02",
           "retrievedAt": "2026-12-02"
-        },
-        "originalDisplayed": 199,
-        "discountBasis": "截图直降额反推（不是直接标示原价）",
-        "discountAmount": 103.1,
-        "discountPercent": 51.81
+        }
       }
     ],
     "images": [],
