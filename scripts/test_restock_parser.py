@@ -6,7 +6,7 @@ import requests
 from bs4 import BeautifulSoup
 
 BASE="https://gunpla-zukan.com"
-CASES={"k00586":4180,"k01399":2090,"k00357":None}
+CASES={"k00586":4180,"k01399":2090,"k00357":4070}
 
 def parse_price(html):
     soup=BeautifulSoup(html,"html.parser")
@@ -22,8 +22,8 @@ def parse_price(html):
     if not 100<=v<=200000:return None
     near=text[m.start():m.end()+120]
     tax=bool(re.match(r"\s*[（(](?:税\d+%込|税込)[）)]",text[m.end():]))
-    release=re.search(r"発売日\s*((?:19|20)\d{2})年",text)
-    release_year=int(release.group(1)) if release else None
+    release=re.search(r"発売日\s*((?:19|20)\d{2})年|((?:19|20)\d{2})年\s*発売",text)
+    release_year=int(release.group(1) or release.group(2)) if release else None
     # When tax/current-price basis is unclear, the annotation is release year,
     # not an assertion that the listed figure was the launch MSRP.
     yr=release_year if not tax and release_year and release_year<=2015 else None
