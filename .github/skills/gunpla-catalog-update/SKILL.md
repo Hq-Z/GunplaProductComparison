@@ -79,3 +79,9 @@ description: Update Gunpla Lab model catalog, photo assets, RG frame generations
 
 ## 会员列表图片 fallback
 通过永久 catalogId / 来源 kitId / 唯一标准化名称匹配主库；优先 publicImage.path 或 images[0]，失败逐个尝试来源 thumbnail、来源 ID 推导链接，全部失败才显示暂无图片。主库生成的再版记录必须携带 catalogId。不得替换主库原图。G-Self 完美背包绑定 k02018。
+
+## 多来源再版采集规范（2026-12-03，真实网页测试待完成）
+- Gunpla Info: 从 https://notify.gunpla-info.net/p?m=YYYY-MM 遍历所有等级下真实 /p/{13位JAN} 商品链接；详情读取 定価、直近の発売月、ブランド、バーコード，保存详情链接和索引月份。回归样本 4573102567673，2027-02，5610 JPY（用户提供）。非官方来源不得冒称官方。
+- Bandai: 从 https://online.bandai-hobby.net/products/YYYYMM_shipping/ 自动发现同路径所有 page 参数，遍历到无新页，去重链接并记录分页覆盖；进入 p-bandai.jp/item/item-{ID}/ 读取价格、发货月、批次及再版标记。回归样本 202702 第5页 item-1000261453，4510 JPY，第三批发货；用户报告共7页，不能固定用于其他月份。
+- 通用：UTF-8 原始字节解码；索引与详情分开；按来源实际结构设计适配器，记录每页、商品数、失败及覆盖。详情价格和月份不可用则保留空值或旧有效值。先通过 scripts/test_restock_sources.py 真实回归测试，再批量采集；失败不得清空 feed。当前测试尚未通过，不得称已完成全量接入。
+- 跨来源按永久 catalogId、JAN、PB ID、Zukan ID 及唯一等级/比例/版本匹配建立映射；同一产品同月只显示一条，保留来源数组、价格冲突及批次/日期历史；不同版本不得合并。官方计划优先，价格按适用月份和来源证据选择，不简单覆盖历史。详情链接优先于月索引；已收录图片优先，不替换原图。网页去重只是展示层，后续生产采集必须在数据库层统一身份并回读计数。
