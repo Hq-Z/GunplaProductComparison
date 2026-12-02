@@ -1,24 +1,24 @@
-name: Restock enrichment
+name: Restock parser validation (read-only)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '15 4 * * *'
+  push:
+    paths:
+      - 'scripts/test_restock_parser.py'
+      - '.github/workflows/restock-enrichment.yml'
 permissions:
   contents: read
 concurrency:
-  group: restock-enrichment
+  group: restock-parser-validation
   cancel-in-progress: false
 jobs:
-  enrich:
+  smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - run: python scripts/enrich_restocks.py
-        env:
-          SUPABASE_URL: https://hmambzewodzejdbxarjv.supabase.co
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      - name: Validate prices against sample product pages before bulk
+        run: python scripts/test_restock_parser.py
