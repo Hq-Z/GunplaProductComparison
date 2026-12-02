@@ -15845,5 +15845,177 @@
       "bytes": 63392
     },
     "imageStatus": "已公开归档截图裁剪图；GitHub Blob SHA 已核对"
+  },
+  {
+    "id": "mg-ground-gundam",
+    "name": "陆战型高达",
+    "en": "RX-79[G] Gundam Ground Type",
+    "grade": "MG",
+    "scale": "1/100",
+    "catalogNumber": 101,
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "待核实",
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达 第08MS小队",
+    "identity": {
+      "stableId": "mg-ground-gundam",
+      "manufacturer": "Bandai",
+      "modelCode": "RX-79[G]",
+      "fullNameZH": "陆战型高达",
+      "fullNameEN": "RX-79[G] Gundam Ground Type",
+      "scale": "1/100",
+      "productLine": "MG"
+    },
+    "prices": [
+      {
+        "date": "2026-12-02",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 148,
+        "condition": "用户截图报价",
+        "source": "用户上传截图",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02"
+        }
+      }
+    ],
+    "images": [],
+    "futureRestocks": [],
+    "reissues": [],
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%99%86%E6%88%98%E5%9E%8B%E9%AB%98%E8%BE%BE%20RX-79%5BG%5D%20Gundam%20Ground%20Type"
+  },
+  {
+    "id": "domestic-eddas-nom-ngmpm01",
+    "name": "伊达斯 诺姆机甲 第四弹",
+    "en": "EDDAS Nom NGMPM01",
+    "grade": "Other",
+    "scale": "1/100",
+    "catalogNumber": 102,
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "国产模型，不适用万代日元价",
+    "universeCode": "CN",
+    "universe": "国产模型",
+    "series": "伊达斯科技",
+    "identity": {
+      "stableId": "domestic-eddas-nom-ngmpm01",
+      "manufacturer": "EDDAS",
+      "modelCode": "NGMPM01",
+      "fullNameZH": "伊达斯 诺姆机甲 第四弹",
+      "fullNameEN": "EDDAS Nom NGMPM01",
+      "scale": "1/100",
+      "productLine": "Other"
+    },
+    "prices": [
+      {
+        "date": "2026-12-02",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 184,
+        "condition": "预售",
+        "source": "用户上传截图",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02"
+        }
+      }
+    ],
+    "images": [],
+    "futureRestocks": [],
+    "reissues": [],
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E8%AF%BA%E5%A7%86%E6%9C%BA%E7%94%B2%20%E7%AC%AC%E5%9B%9B%E5%BC%B9%20EDDAS%20Nom%20NGMPM01"
+  },
+  {
+    "id": "domestic-eddas-nom-heavy",
+    "name": "伊达斯 诺姆重火力型 第五弹",
+    "en": "EDDAS Nom Heavy Firepower",
+    "grade": "Other",
+    "scale": "1/100",
+    "catalogNumber": 103,
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "国产模型，不适用万代日元价",
+    "universeCode": "CN",
+    "universe": "国产模型",
+    "series": "伊达斯科技",
+    "identity": {
+      "stableId": "domestic-eddas-nom-heavy",
+      "manufacturer": "EDDAS",
+      "modelCode": "",
+      "fullNameZH": "伊达斯 诺姆重火力型 第五弹",
+      "fullNameEN": "EDDAS Nom Heavy Firepower",
+      "scale": "1/100",
+      "productLine": "Other"
+    },
+    "prices": [
+      {
+        "date": "2026-12-02",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 167.99,
+        "condition": "用户截图报价",
+        "source": "用户上传截图",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02"
+        }
+      }
+    ],
+    "images": [],
+    "futureRestocks": [],
+    "reissues": [],
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E8%AF%BA%E5%A7%86%E9%87%8D%E7%81%AB%E5%8A%9B%E5%9E%8B%20%E7%AC%AC%E4%BA%94%E5%BC%B9%20EDDAS%20Nom%20Heavy%20Firepower"
+  },
+  {
+    "id": "domestic-eddas-lilt-flight",
+    "name": "伊达斯 希露德驭空型",
+    "en": "EDDAS Lilt Flight Type",
+    "grade": "Other",
+    "scale": "1/144",
+    "catalogNumber": 104,
+    "year": null,
+    "score": null,
+    "officialJPY": null,
+    "officialTax": null,
+    "officialStatus": "国产模型，不适用万代日元价",
+    "universeCode": "CN",
+    "universe": "国产模型",
+    "series": "伊达斯科技",
+    "identity": {
+      "stableId": "domestic-eddas-lilt-flight",
+      "manufacturer": "EDDAS",
+      "modelCode": "",
+      "fullNameZH": "伊达斯 希露德驭空型",
+      "fullNameEN": "EDDAS Lilt Flight Type",
+      "scale": "1/144",
+      "productLine": "Other"
+    },
+    "prices": [
+      {
+        "date": "2026-12-02",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 128,
+        "condition": "用户截图报价",
+        "source": "用户上传截图",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-02"
+        }
+      }
+    ],
+    "images": [],
+    "futureRestocks": [],
+    "reissues": [],
+    "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E8%BE%BE%E6%96%AF%20%E5%B8%8C%E9%9C%B2%E5%BE%B7%E9%A9%AD%E7%A9%BA%E5%9E%8B%20EDDAS%20Lilt%20Flight%20Type"
   }
 ]
