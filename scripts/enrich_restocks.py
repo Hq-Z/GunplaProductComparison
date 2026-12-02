@@ -18,7 +18,8 @@ def price(html):
 def main():
     key=os.environ["SUPABASE_SERVICE_ROLE_KEY"]
     api=os.environ["SUPABASE_URL"].rstrip("/")+"/rest/v1/member_restock_feed"
-    h={"apikey":key,"Authorization":"Bearer "+key}
+    h={"apikey":key}
+    if not key.startswith("sb_secret_"): h["Authorization"]="Bearer "+key
     session=requests.Session()
     session.headers["User-Agent"]="GunplaLab catalog maintenance/1.0"
     def get(url):
