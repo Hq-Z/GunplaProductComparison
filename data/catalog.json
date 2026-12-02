@@ -12,8 +12,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 195,
@@ -22,12 +22,12 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       },
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 214,
@@ -36,9 +36,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4549660048831000",
@@ -239,8 +240,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 194.9,
@@ -249,7 +250,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -428,8 +429,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 176.99,
@@ -438,7 +439,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -616,8 +617,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 178,
@@ -626,7 +627,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -786,8 +787,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 124,
@@ -796,7 +797,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -978,8 +979,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 199,
@@ -988,12 +989,12 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       },
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 200,
@@ -1002,9 +1003,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -1163,8 +1165,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 153.9,
@@ -1173,12 +1175,12 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       },
       {
-        "date": null,
+        "date": "2026-11-30",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 153,
@@ -1187,13 +1189,14 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-11-30",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-01",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 164,
@@ -1202,7 +1205,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
         }
       }
@@ -1374,8 +1377,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-11-28",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 141.3,
@@ -1384,7 +1387,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-11-28",
           "retrievedAt": null
         }
       },
@@ -1574,8 +1577,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 88,
@@ -1584,7 +1587,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -1735,8 +1738,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 75,
@@ -1745,7 +1748,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -1904,8 +1907,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 65,
@@ -1914,7 +1917,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -2073,8 +2076,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 47,
@@ -2083,7 +2086,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -2242,8 +2245,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 77,
@@ -2252,7 +2255,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -2400,8 +2403,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 58,
@@ -2410,7 +2413,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -2569,8 +2572,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-11-28",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 93,
@@ -2579,7 +2582,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-11-28",
           "retrievedAt": null
         }
       },
@@ -2768,8 +2771,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 44.5,
@@ -2778,7 +2781,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -2940,8 +2943,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 66.5,
@@ -2950,7 +2953,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -3118,8 +3121,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-01",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 62,
@@ -3128,7 +3131,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-01",
           "retrievedAt": null
         }
       },
@@ -3326,8 +3329,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 53,
@@ -3336,7 +3339,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -3510,8 +3513,8 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
-        "dateStatus": "聊天记录日期，截图未显示日期",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 68.8,
@@ -3520,7 +3523,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -3688,7 +3691,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 156.75,
@@ -3697,9 +3700,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -3867,7 +3871,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 108,
@@ -3876,9 +3880,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -4038,7 +4043,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 139.9,
@@ -4047,9 +4052,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -4223,7 +4229,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 190,
@@ -4232,9 +4238,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -4394,7 +4401,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-11-27",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 160,
@@ -4403,12 +4410,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-11-27",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-11-28",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 167,
@@ -4417,9 +4425,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-11-28",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
         "date": "2026-11-29",
@@ -4635,7 +4644,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 245,
@@ -4644,9 +4653,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -4808,7 +4818,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 170,
@@ -4817,12 +4827,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 160,
@@ -4831,9 +4842,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -4987,7 +4999,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 820,
@@ -4996,9 +5008,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -5180,7 +5193,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 370,
@@ -5189,12 +5202,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 364.8,
@@ -5203,9 +5217,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -5349,7 +5364,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 230,
@@ -5358,9 +5373,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -5504,7 +5520,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 264,
@@ -5513,12 +5529,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 265,
@@ -5527,9 +5544,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -5679,7 +5697,7 @@
     "assessmentStatus": "初步结构印象，待核实",
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 309,
@@ -5688,9 +5706,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -5847,7 +5866,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 373,
@@ -5856,9 +5875,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -6034,7 +6054,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 271,
@@ -6043,9 +6063,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -6215,7 +6236,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 289,
@@ -6224,9 +6245,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -6385,7 +6407,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 228,
@@ -6394,9 +6416,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -6586,7 +6609,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 144.99,
@@ -6595,12 +6618,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 191,
@@ -6609,9 +6633,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -6774,7 +6799,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 289,
@@ -6783,12 +6808,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 260,
@@ -6797,9 +6823,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -6948,7 +6975,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 123.5,
@@ -6957,9 +6984,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -7114,7 +7142,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 160,
@@ -7123,9 +7151,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -7278,7 +7307,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 200,
@@ -7287,9 +7316,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -7442,7 +7472,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 168,
@@ -7451,9 +7481,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -7624,7 +7655,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 160,
@@ -7633,12 +7664,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "未核实",
         "currency": "CNY",
         "amount": 175,
@@ -7647,9 +7679,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -7819,7 +7852,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-01",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 138,
@@ -7828,12 +7861,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-01",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       },
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 163,
@@ -7843,8 +7877,9 @@
           "sourceType": "user_screenshot",
           "evidence": "IMG_8232.jpeg",
           "retrievedAt": "2026-11-29",
-          "observedAt": null
-        }
+          "observedAt": "2026-12-02"
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -8005,7 +8040,7 @@
     "images": [],
     "prices": [
       {
-        "date": null,
+        "date": "2026-12-02",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 100.9,
@@ -8015,8 +8050,9 @@
           "sourceType": "user_screenshot",
           "evidence": "IMG_8233.jpeg",
           "retrievedAt": "2026-11-29",
-          "observedAt": null
-        }
+          "observedAt": "2026-12-02"
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -8176,7 +8212,7 @@
     "images": [],
     "prices": [
       {
-        "date": "2026-11-29",
+        "date": "2026-12-02",
         "currency": "CNY",
         "amount": 225,
         "platform": "平台未注明",
@@ -8185,9 +8221,10 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": "2026-11-29",
+          "observedAt": "2026-12-02",
           "retrievedAt": null
-        }
+        },
+        "dateStatus": "历史报价统一补录日期"
       }
     ],
     "assessment": "待核实",
@@ -9401,8 +9438,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 239,
@@ -9411,7 +9448,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -10650,8 +10687,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-11-27",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 300,
@@ -10660,13 +10697,13 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-11-27",
           "retrievedAt": null
         }
       },
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-11-28",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 301,
@@ -10675,7 +10712,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-11-28",
           "retrievedAt": null
         }
       },
@@ -10861,8 +10898,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-11-30",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 191,
@@ -10871,7 +10908,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-11-30",
           "retrievedAt": null
         }
       },
@@ -11047,8 +11084,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 310.4,
@@ -11057,7 +11094,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -11208,8 +11245,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 329,
@@ -11218,7 +11255,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -11382,8 +11419,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 268,
@@ -11392,7 +11429,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -11528,8 +11565,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 66.4,
@@ -11538,7 +11575,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -11682,8 +11719,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 83,
@@ -11692,7 +11729,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -11828,8 +11865,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 58,
@@ -11838,7 +11875,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
@@ -11983,8 +12020,8 @@
     "images": [],
     "prices": [
       {
-        "date": null,
-        "dateStatus": "截图日期未显示",
+        "date": "2026-12-02",
+        "dateStatus": "历史报价统一补录日期",
         "platform": "拼多多",
         "currency": "CNY",
         "amount": 212,
@@ -11993,7 +12030,7 @@
         "provenance": {
           "sourceType": "user_or_legacy_record",
           "sourceUrl": null,
-          "observedAt": null,
+          "observedAt": "2026-12-02",
           "retrievedAt": null
         }
       }
