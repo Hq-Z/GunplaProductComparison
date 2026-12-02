@@ -48,3 +48,6 @@ description: Update Gunpla Lab model catalog, photo assets, RG frame generations
 - 如执行环境无法传递字节，明确指出具体失败步骤，不声称 GitHub 权限失效，不把手动上传作为默认流程；保留原始文件和待发布状态。
 
 - 已验证补救路径（commit 17b3d2499ca53a6ff51ede350c517af41e70b0d9）：将裁剪 WebP 的 Base64 和元数据保存为对话 HTML/JSON 附件，通过 files.read 读取文本，在同一工具执行中解析并直接调用 GitHub create_blob；无需用户运行 HTML 或提供 Token。fetch_blob 对 WebP 可能报 UTF-8 解码错误，使用提交文件清单、目录关联及支持二进制的读取方式验证，不将文本解码失败误判为上传失败。
+
+## Lv.3 会员再版功能（v0.26）
+完整再版 feed 仅写 Supabase public.member_restock_feed id=1 payload JSONB；RLS 只允许未封禁 Lv.3+ 或管理员 SELECT。禁止重新发布 data/restocks.json。主页只保留单款简短提示。论坛功能菜单与页面权限均需检查，图片优先精确匹配已有 publicImage，其他仅使用已核实且允许使用的缩略图 URL，不猜测、不混版本。每日任务保留所有来源和历史并更新受保护 feed，核验记录数及权限。
