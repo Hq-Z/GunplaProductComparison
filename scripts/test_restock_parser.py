@@ -50,8 +50,9 @@ def live_test():
             url=f"{BASE}/kit/{kit}/"
             try:
                 r=session.get(url,timeout=(8,18))
-                parsed=parse_price(r.text) if r.ok else None
-                soup=BeautifulSoup(r.text,"html.parser")
+                decoded=r.content.decode("utf-8",errors="replace")
+                parsed=parse_price(decoded) if r.ok else None
+                soup=BeautifulSoup(decoded,"html.parser")
                 labels=[soup.get_text(" ",strip=True)[max(0,m.start()-20):m.start()+150] for m in list(re.finditer("定価",soup.get_text(" ",strip=True)))[:2]]
                 good=r.ok and parsed is not None and (expected is None or parsed["officialPriceJPY"]==expected)
                 print(f"{kit}: HTTP={r.status_code} bytes={len(r.content)} title={str(soup.title.get_text(' ',strip=True) if soup.title else '')[:90]!r} parsed={parsed} expected={expected} {'PASS' if good else 'FAIL'}",flush=True)
