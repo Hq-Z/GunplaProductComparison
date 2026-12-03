@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - name: Merge current and next twelve months
+      - name: Merge current and next twelve months (empty-month fix and identity audit)
         run: |
           python - <<'PY'
           import datetime, subprocess, time
