@@ -1,6 +1,9 @@
 name: Restock source merge
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/restock-merge-validation.yml'
   schedule:
     - cron: '30 5 * * *'
 concurrency:
