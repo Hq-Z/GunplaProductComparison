@@ -30,6 +30,19 @@ def name_keys(s):
     variants|={re.sub(r"1/(?:144|100|60)$","",v) for v in list(variants)}
     return {x for x in variants if x}
 
+def core_key(s, grade=""):
+    t=unicodedata.normalize("NFKC",str(s or "")).upper()
+    g=re.match(r"^(HG[A-Z]*|MG|RG|PG|SD|FM)\b",t)
+    grade=(grade or (g.group(1) if g else "")).upper()
+    if grade.startswith("HG"):grade="HG"
+    if not grade:return None
+    t=re.sub(r"^(HG[A-Z]*|MG|RG|PG|SD|FM)\s*","",t)
+    t=re.sub(r"1\s*/\s*(144|100|60|48)\b","",t)
+    if re.search(r"限定|クリア|メッキ|専用|装備|チタニウム|コーティング",t):return None
+    t=re.sub(r"[^A-Z0-9.]","",t)
+    if len(re.sub(r"VER\.?[A-Z0-9.]+$","",t))<3:return None
+    return grade+"|"+t
+
 def valid_kit(k):
     return k if re.fullmatch(r"k\d{3,8}",str(k or "")) else None
 
@@ -47,6 +60,7 @@ def retrieve(url):
 def enrich_index(rows):
     index=defaultdict(set)
     monthly_prices={}
+    cores=defaultdict(set)
     for x in rows:
         k=valid_kit(x.get("kitId")) or kit_from_url(x.get("url"))
         if k:
@@ -71,6 +85,8 @@ def enrich_index(rows):
                 if img:names.append(img.get("alt",""))
                 for label in names:
                     for n in name_keys(label):index[n].add(k)
+                    c=core_key(label,grade)
+                    if c:cores[c].add(k)
                 pl=el.select_one(".price-line")
                 price=parse_price(str(pl)) if pl else None
                 if price:
@@ -90,7 +106,7 @@ def enrich_index(rows):
             print(f"month {url}: index elements={found}",flush=True)
         except Exception as exc:
             print(f"month {url}: ERROR {type(exc).__name__} {str(exc)[:160]}",flush=True)
-    return index,monthly_prices
+    return index,monthly_prices,cores
 
 def resolve(row,index):
     k=valid_kit(row.get("kitId")) or kit_from_url(row.get("url"))
@@ -127,14 +143,21 @@ def main():
     if len(rows)<900:raise RuntimeError("Unexpectedly incomplete private feed: refusing changes")
     original=[dict(x) for x in rows]
     print(f"private feed records={len(rows)}",flush=True)
-    index,monthly_prices=enrich_index(rows)
+    index,monthly_prices,cores=enrich_index(rows)
     print("MONTHLY LIST PRICES",len(monthly_prices),flush=True)
     mapping={}
+    tentative=set()
     unknown=0
     for i,x in enumerate(rows):
         k=resolve(x,index)
         if k:mapping[i]=k
-        else:unknown+=1
+        else:
+            c=core_key(x.get("name"),x.get("grade") or "")
+            hits=cores.get(c,set())
+            if len(hits)==1 and not x.get("officialPriceJPY"):
+                mapping[i]=next(iter(hits));tentative.add(i)
+            else:unknown+=1
+    print("TENTATIVE MATCHES",len(tentative),flush=True)
     print(f"mapped records={len(mapping)} missing or ambiguous={unknown}",flush=True)
     cache=dict(monthly_prices)
     for i,k in mapping.items():
@@ -156,13 +179,17 @@ def main():
     changed=[]
     for i,k in mapping.items():
         x=rows[i]; before=original[i]
-        if not x.get("kitId"):x["kitId"]=k
-        if not x.get("thumbnail"):
+        if i not in tentative and not x.get("kitId"):x["kitId"]=k
+        if i not in tentative and not x.get("thumbnail"):
             x["thumbnail"]=BASE+"/kits/"+k+".webp"
             x["thumbnailSource"]="gunpla-zukan ID pattern (not image HTTP-verified)"
         if not x.get("officialPriceJPY") and k in cache:
             for field,value in cache[k].items():
                 if value is not None and (x.get(field) is None or x.get(field)==""):x[field]=value
+        if not before.get("officialPriceJPY") and x.get("officialPriceJPY"):
+            x["priceMatchStatus"]="待定" if i in tentative else "确定"
+            x["priceMatchMethod"]="unique English core" if i in tentative else "ID or normalized name"
+            if i in tentative:x["priceNote"]="[待定：核心名称唯一匹配] "+str(x.get("priceNote") or "")
         if x!=before:changed.append(x)
     print(f"proposed changed rows={len(changed)}, new thumbnail addresses={sum(not o.get('thumbnail') and n.get('thumbnail') is not None for o,n in zip(original,rows))}, new prices={sum(not o.get('officialPriceJPY') and n.get('officialPriceJPY') is not None for o,n in zip(original,rows))}",flush=True)
     if args.dry_run:
