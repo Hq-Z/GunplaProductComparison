@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - name: Compile and test normalization before any database writes
+      - name: Compile complete repaired source and test normalization before any database writes
         run: |
           python -m py_compile scripts/merge_restock_sources.py
           PYTHONPATH=scripts python -c "from merge_restock_sources import namekey; assert namekey({'grade':'HG','name':'HG 1/144 257 ガンダム【再販】'}) == namekey({'grade':'HG','name':'HGCE 1/144 ガンダム'}); assert namekey({'grade':'MG','name':'MG ガンダム Ver.Ka'}) != namekey({'grade':'MG','name':'MG ガンダム'})"
