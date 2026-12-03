@@ -52,7 +52,13 @@ def ids(x):
 def namekey(x):
  n=norm(x.get('name')).lower()
  n=re.sub(r'^(?:画像なし|🆕\s*新作|プレバン限定|ホビーオンラインショップ)\s*','',n)
- n=re.sub(r'\s+(?:mgex|mgsd|mg|hg|rg|pg|sd|full mechanics)・.*
+ n=re.sub(r'\s+(?:mgex|mgsd|mg|hg|rg|pg|sd|full mechanics)・.*$','',n)
+ n=re.sub(r'(?:【|\[)(?:再販|再版|(?:\d+次[:：])?\s*\d{4}年\d{1,2}月発送)(?:】|\])','',n)
+ n=re.sub(r'^(?:hguc|hgce|hgac|hgage|hgbf|hgbd|hg|mg|rg|pg|sd)\s+','',n)
+ n=re.sub(r'^1/(?:144|100|60|48)\s+','',n)
+ n=re.sub(r'^\d{1,3}\s+','',n)
+ return (x.get('grade'),re.sub(r'\s+','',n).strip())
+def merge(rows,catalog):
  aliases={}
  for m in catalog:
   i=m.get('identity',{});ks=ids(dict(catalogId=m['id'],jan=i.get('jan'),pbandaiId=i.get('pbandaiId'),kitId=i.get('gunplaZukanId')))
