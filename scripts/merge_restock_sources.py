@@ -129,6 +129,15 @@ def main():
  # Keep new products separate from reissue list unless already present in prior feed.
  for x in incoming:x['releaseType']='new' if x.get('newProduct') else 'restock'
  rows=merge([x for x in old+incoming if not re.search(r'アルトアイゼン',x.get('name') or '')],c)
+ evidence={v['jan']:v for v in json.load(open('data/restock-price-evidence.json'))}
+ filled=0
+ for x in rows:
+  if x.get('officialPriceJPY'):continue
+  v=evidence.get(x.get('jan'))
+  if not v:continue
+  x.update(officialPriceJPY=v['price'],referencePriceCNY=round(v['price']*.04,2),priceSource=v['url'],priceCheckedAt=v['checkedAt'],priceTaxIncluded=v['taxIncluded'],priceNote='Gunpla Info detail evidence; non-official source, not month-specific confirmation')
+  filled+=1
+ print('HISTORICAL PRICE FILLED',filled,flush=True)
  # Reuse only same-month or exact identity cached prices, preserving provenance.
  cache={}
  for x in rows:
