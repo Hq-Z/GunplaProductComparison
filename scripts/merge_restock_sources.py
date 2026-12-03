@@ -148,7 +148,7 @@ def main():
   candidates=[v for k in ids(x) for v in cache.get(k,[]) if v['date']<=x['date']]
   if candidates:
    v=max(candidates,key=lambda v:(v['date'],v.get('source')=='官方'))
-   for k in ('officialPriceJPY','referencePriceCNY','priceSource','priceTaxIncluded','priceCheckedAt'):
+   for k in ('officialPriceJPY','referencePriceCNY','priceSource','priceTaxIncluded','priceCheckedAt','priceMatchStatus','priceMatchMethod'):
     if v.get(k) is not None:x[k]=v[k]
    x['priceNote']='Cached identity price from '+v['date']+'; not a new month-specific confirmation'
  if a.detail_limit:
@@ -158,22 +158,26 @@ def main():
    if not x.get('officialPriceJPY') and x.get('jan'):
     pending.setdefault(x['jan'],[]).append(x)
   print('DETAIL UNIQUE PENDING',len(pending),flush=True)
-  for jan,targets in list(pending.items())[:a.detail_limit]:
+  attempts=dict(p.get('priceDetailAttempts') or {})
+  today=datetime.date.today().isoformat()
+  eligible=sorted(pending.items(),key=lambda item:attempts.get(item[0],''))
+  for jan,targets in [(j,t) for j,t in eligible if attempts.get(j)!=today][:a.detail_limit]:
    url='https://notify.gunpla-info.net/p/'+jan
    v=detail((url,targets[0]['name']))
    print('DETAIL RESULT',json.dumps(v,ensure_ascii=False),flush=True)
    if v.get('status')==429:
     print('RATE LIMITED; stop source',flush=True);break
+   attempts[jan]=today
    if not v.get('price'):continue
    for x in targets:
-    x.update(officialPriceJPY=v['price'],referencePriceCNY=round(v['price']*.04,2),priceSource=url,priceCheckedAt=datetime.date.today().isoformat(),priceTaxIncluded='税込' in v.get('text',''),priceNote='Gunpla Info detail; non-official, not month-specific confirmation')
+    x.update(officialPriceJPY=v['price'],referencePriceCNY=round(v['price']*.04,2),priceSource=url,priceCheckedAt=datetime.date.today().isoformat(),priceTaxIncluded='税込' in v.get('text',''),priceNote='Gunpla Info detail; non-official, not month-specific confirmation',priceMatchStatus='确定',priceMatchMethod='exact JAN')
  print('new products',sum(bool(x.get('newProduct') or x.get('releaseType')=='new') for x in rows),flush=True)
  print('before',len(old),'incoming',len(incoming),'after',len(rows),'priced',sum(bool(x.get('officialPriceJPY')) for x in rows),flush=True)
  assert len(rows)>0 and all(x.get('date') and x.get('name') for x in rows)
  if not a.write:return
  # Compare original payload to prevent overwriting concurrent maintenance.
  if read()!=p:raise RuntimeError('Concurrent update; retry later')
- q={**p,'records':rows,'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+ q={**p,**({'priceDetailAttempts':attempts} if a.detail_limit else {}),'records':rows,'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
  r=requests.patch(u,headers={**h,'Prefer':'return=representation'},params={'id':'eq.1'},json={'payload':q},timeout=60)
  r.raise_for_status()
  if read()['records']!=rows:raise RuntimeError('Write readback mismatch')
