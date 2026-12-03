@@ -44,7 +44,7 @@ def ids(x):
  out=set()
  for field in ('catalogId','jan','pbandaiId','kitId'):
   if x.get(field):out.add(field+':'+str(x[field]))
- u=x.get('url','')
+ u=x.get('url') or ''
  for pat,f in [(r'notify\.gunpla-info\.net/p/(\d{13})','jan'),(r'notify\.gunpla-info\.net/p/pb(\d+)','pbandaiId'),(r'p-bandai\.jp/item/item-(\d+)','pbandaiId'),(r'gunpla-zukan\.com/kit/(k\d+)','kitId')]:
   m=re.search(pat,u)
   if m:out.add(f+':'+m[1])
@@ -85,12 +85,15 @@ def main():
  def read():
   r=requests.get(u,headers=h,params={'id':'eq.1','select':'payload'},timeout=40);r.raise_for_status();return r.json()[0]['payload']
  p=read();old=p['records'];c=json.load(open('data/catalog.json'))
- incoming=[]
+ incoming=[];errors=[]
  for fn in (index,official):
   try:
    rr=fn(a.month);incoming.extend(rr);print(fn.__name__,len(rr),flush=True)
-  except Exception as e:print(fn.__name__,'FAILED',str(e),flush=True)
- if not incoming:raise RuntimeError('No source data')
+  except Exception as e:
+   errors.append(fn.__name__);print(fn.__name__,'FAILED',str(e),flush=True)
+ if not incoming:
+  if errors:raise RuntimeError('No source data; failed sources: '+','.join(errors))
+  print('EMPTY RESULT',a.month,'both sources returned zero; existing records retained',flush=True);return
  if a.month=='2027-02':
   assert any(x.get('pbandaiId')=='1000261453' and x.get('officialPriceJPY')==4510 for x in incoming), 'Official Griepe regression failed'
   assert any(x.get('jan')=='4573102567673' for x in incoming), 'Info Dynames regression failed'
@@ -122,4 +125,5 @@ def main():
  r.raise_for_status()
  if read()['records']!=rows:raise RuntimeError('Write readback mismatch')
  print('VERIFIED',len(rows),flush=True)
+ if errors:raise RuntimeError('Partial data saved; failed sources: '+','.join(errors))
 if __name__=='__main__':main()
