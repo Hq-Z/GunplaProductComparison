@@ -25,7 +25,7 @@ jobs:
         run: |
           python -m py_compile scripts/merge_restock_sources.py
           PYTHONPATH=scripts python -c "from merge_restock_sources import namekey; assert namekey({'grade':'HG','name':'HG 1/144 257 ガンダム【再販】'}) == namekey({'grade':'HG','name':'HGCE 1/144 ガンダム'}); assert namekey({'grade':'MG','name':'MG ガンダム Ver.Ka'}) != namekey({'grade':'MG','name':'MG ガンダム'})"
-      - name: Merge current and next twelve months (empty-month fix and identity audit)
+      - name: Merge current and next twelve months (conservative identity merge)
         run: |
           python - <<'PY'
           import datetime, subprocess, time
