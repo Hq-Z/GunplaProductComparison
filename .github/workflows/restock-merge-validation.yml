@@ -35,7 +35,9 @@ jobs:
               y,m=divmod(today.year*12+today.month-1+i,12)
               month=f'{y}-{m+1:02}'
               print('MONTH START',month,flush=True)
-              r=subprocess.run(['python','scripts/merge_restock_sources.py','--month',month,'--write'])
+              args=['python','scripts/merge_restock_sources.py','--month',month,'--write']
+              if i==0:args+=['--detail-limit','20']
+              r=subprocess.run(args)
               if r.returncode:failed.append(month)
               print('MONTH RESULT',month,r.returncode,flush=True)
               time.sleep(3)
