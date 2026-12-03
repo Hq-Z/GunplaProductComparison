@@ -32,7 +32,8 @@ def official(month):
  b,pages=bandai(month);out=[]
  for u,v in b.items():
   t=norm(v['text'])
-  if '再販' not in t and '再版' not in t:continue
+  is_restock='再販' in t or '再版' in t
+  if not is_restock:continue
   name=(norm(v['name']) or t).split('価格')[0].strip()
   grade,name=classify(name)
   if not grade or 'ゴルディーマーグ' in name:print('EXCLUDED OFFICIAL',name,flush=True);continue
@@ -97,12 +98,26 @@ def main():
  # Keep new products separate from reissue list unless already present in prior feed.
  for x in incoming:x['releaseType']='new' if x.get('newProduct') else 'restock'
  rows=merge(old+incoming,c)
+ # Reuse only same-month or exact identity cached prices, preserving provenance.
+ cache={}
+ for x in rows:
+  if x.get('officialPriceJPY'):
+   for k in ids(x):cache.setdefault(k,[]).append(x)
+ for x in rows:
+  if x.get('officialPriceJPY'):continue
+  candidates=[v for k in ids(x) for v in cache.get(k,[]) if v['date']<=x['date']]
+  if candidates:
+   v=max(candidates,key=lambda v:(v['date'],v.get('source')=='官方'))
+   for k in ('officialPriceJPY','referencePriceCNY','priceSource','priceTaxIncluded','priceCheckedAt'):
+    if v.get(k) is not None:x[k]=v[k]
+   x['priceNote']='Cached identity price from '+v['date']+'; not a new month-specific confirmation'
+ print('new products',sum(bool(x.get('newProduct') or x.get('releaseType')=='new') for x in rows),flush=True)
  print('before',len(old),'incoming',len(incoming),'after',len(rows),'priced',sum(bool(x.get('officialPriceJPY')) for x in rows),flush=True)
  assert len(rows)>0 and all(x.get('date') and x.get('name') for x in rows)
  if not a.write:return
  # Compare original payload to prevent overwriting concurrent maintenance.
  if read()!=p:raise RuntimeError('Concurrent update; retry later')
- q={**p,'records':rows}
+ q={**p,'records':rows,'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
  r=requests.patch(u,headers={**h,'Prefer':'return=representation'},params={'id':'eq.1'},json={'payload':q},timeout=60)
  r.raise_for_status()
  if read()['records']!=rows:raise RuntimeError('Write readback mismatch')
