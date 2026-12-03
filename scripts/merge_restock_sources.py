@@ -15,8 +15,8 @@ def index(month):
   if month not in months:continue
   name=re.sub(r'\s+(?:MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)・.*$','',t)
   name=re.sub(r'^(?:🆕\s*新作|プレバン限定)\s*','',name)
-  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)',name)
-  if not grade:continue
+  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS|RE/100|ENTRY GRADE|EG|BB戦士|30MM|30MS|Figure-rise)',name)
+  if not grade:print('UNCLASSIFIED INDEX',name,flush=True);continue
   imgs=[urljoin(u,i.get('src') or i.get('data-src')) for i in a.select('img') if i.get('src') or i.get('data-src')]
   rows[k]=dict(date=month,name=name,grade=grade[1],url=w,monthUrl=u,source='非官方',provider='gunpla-info',raw=t,releaseMonths=months,newProduct='新作' in t,thumbnail=imgs[0] if imgs else None,**({'pbandaiId':k[2:]} if k.startswith('pb') else {'jan':k}))
  return list(rows.values())
@@ -25,9 +25,9 @@ def official(month):
  for u,v in b.items():
   t=norm(v['text'])
   if '再販' not in t and '再版' not in t:continue
-  name=norm(v['name']) or t.split('価格')[0].strip()
-  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)',name)
-  if not grade:continue
+  name=re.sub(r'^.*?(?=(?:MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)\s*(?:1/|ガンダム))','',norm(v['name']) or t).split('価格')[0].strip()
+  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS|RE/100|ENTRY GRADE|EG|BB戦士|30MM|30MS|Figure-rise)',name)
+  if not grade:print('UNCLASSIFIED OFFICIAL',name,flush=True);continue
   p=v['price'];out.append(dict(date=month,name=name,grade=grade[1],url=u,monthUrl=v['page'],source='官方',provider='pbandai',pbandaiId=re.search(r'item-(\d+)',u)[1],officialPriceJPY=p,referencePriceCNY=round(p*.04,2) if p else None,priceSource=v['page'],raw=t))
  print('official pages',len(pages),'reissue',len(out),flush=True)
  return out
@@ -82,6 +82,9 @@ def main():
    rr=fn(a.month);incoming.extend(rr);print(fn.__name__,len(rr),flush=True)
   except Exception as e:print(fn.__name__,'FAILED',str(e),flush=True)
  if not incoming:raise RuntimeError('No source data')
+ if a.month=='2027-02':
+  assert any(x.get('pbandaiId')=='1000261453' and x.get('officialPriceJPY')==4510 for x in incoming), 'Official Griepe regression failed'
+  assert any(x.get('jan')=='4573102567673' for x in incoming), 'Info Dynames regression failed'
  # Keep new products separate from reissue list unless already present in prior feed.
  incoming=[x for x in incoming if not x.get('newProduct')]
  rows=merge(old+incoming,c)
