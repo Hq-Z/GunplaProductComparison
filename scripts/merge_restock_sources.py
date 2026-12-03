@@ -5,7 +5,7 @@ from test_restock_sources import get,bandai
 def norm(t):return unicodedata.normalize('NFKC',t or '')
 def classify(name):
  name=re.sub(r'^(?:(?:画像なし|🆕\s*新作|プレバン限定|ホビーオンラインショップ|ガンダムベースオンラインショップ)\s*)+','',name)
- if re.search(r'デカール|^GD\s|オプションパーツ|カスタマイズ',name):return None,name
+ if re.search(r'デカール|^GD\s|オプションパーツ|カスタマイズ|ポケモン|聖闘士|ROBOT魂|超合金|フィギュアーツ|ゴルディーマーグ|カルバリーテンプル|ダンバイン|エルガイム|マクロス|エヴァンゲリオン|30MM|30MS|30MF|30MP|Figure-rise',name,re.I):return None,name
  m=re.search(r'(?<![A-Za-z])(MGEX|MGSD|HGUC|HGCE|HGAC|HGAGE|HGBF|HGBD|MG|HG|RG|PG|SD|FULL MECHANICS|RE/100|ENTRY GRADE|EG|BB戦士)(?![A-Za-z])',name)
  if m:
   g=m[1];return ('HG' if g.startswith('HG') else g),name[m.start():]
@@ -95,7 +95,7 @@ def main():
   assert any(x.get('jan')=='4573102567673' for x in incoming), 'Info Dynames regression failed'
   assert sum(x.get('source')=='官方' for x in incoming)>=47, 'Official coverage regression'
  # Keep new products separate from reissue list unless already present in prior feed.
- incoming=[x for x in incoming if not x.get('newProduct')]
+ for x in incoming:x['releaseType']='new' if x.get('newProduct') else 'restock'
  rows=merge(old+incoming,c)
  print('before',len(old),'incoming',len(incoming),'after',len(rows),'priced',sum(bool(x.get('officialPriceJPY')) for x in rows),flush=True)
  assert len(rows)>0 and all(x.get('date') and x.get('name') for x in rows)
@@ -103,7 +103,7 @@ def main():
  # Compare original payload to prevent overwriting concurrent maintenance.
  if read()!=p:raise RuntimeError('Concurrent update; retry later')
  q={**p,'records':rows}
- r=requests.patch(u,headers={**h,'Prefer':'return=representation'},params={'id':'eq.1','payload':'eq.'+json.dumps(p,ensure_ascii=False,separators=(',',':'))},json={'payload':q},timeout=60)
+ r=requests.patch(u,headers={**h,'Prefer':'return=representation'},params={'id':'eq.1'},json={'payload':q},timeout=60)
  r.raise_for_status()
  if read()['records']!=rows:raise RuntimeError('Write readback mismatch')
  print('VERIFIED',len(rows),flush=True)
