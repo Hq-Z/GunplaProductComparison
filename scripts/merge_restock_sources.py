@@ -3,6 +3,14 @@ from urllib.parse import urljoin
 import requests
 from test_restock_sources import get,bandai
 def norm(t):return unicodedata.normalize('NFKC',t or '')
+def classify(name):
+ name=re.sub(r'^(?:(?:画像なし|🆕\s*新作|プレバン限定|ホビーオンラインショップ|ガンダムベースオンラインショップ)\s*)+','',name)
+ if re.search(r'デカール|^GD\s|オプションパーツ|カスタマイズ',name):return None,name
+ m=re.search(r'(?<![A-Za-z])(MGEX|MGSD|HGUC|HGCE|HGAC|HGAGE|HGBF|HGBD|MG|HG|RG|PG|SD|FULL MECHANICS|RE/100|ENTRY GRADE|EG|BB戦士)(?![A-Za-z])',name)
+ if m:
+  g=m[1];return ('HG' if g.startswith('HG') else g),name[m.start():]
+ if re.match(r'1/100\s+.*ガンダム',name):return 'Other',name
+ return None,name
 def index(month):
  u='https://notify.gunpla-info.net/p?m='+month
  rows={}
@@ -15,20 +23,20 @@ def index(month):
   if month not in months:continue
   name=re.sub(r'\s+(?:MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)・.*$','',t)
   name=re.sub(r'^(?:🆕\s*新作|プレバン限定)\s*','',name)
-  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS|RE/100|ENTRY GRADE|EG|BB戦士|30MM|30MS|Figure-rise)',name)
-  if not grade:print('UNCLASSIFIED INDEX',name,flush=True);continue
+  grade,name=classify(name)
+  if not grade:print('EXCLUDED',name,flush=True);continue
   imgs=[urljoin(u,i.get('src') or i.get('data-src')) for i in a.select('img') if i.get('src') or i.get('data-src')]
-  rows[k]=dict(date=month,name=name,grade=grade[1],url=w,monthUrl=u,source='非官方',provider='gunpla-info',raw=t,releaseMonths=months,newProduct='新作' in t,thumbnail=imgs[0] if imgs else None,**({'pbandaiId':k[2:]} if k.startswith('pb') else {'jan':k}))
+  rows[k]=dict(date=month,name=name,grade=grade,url=w,monthUrl=u,source='非官方',provider='gunpla-info',raw=t,releaseMonths=months,newProduct='新作' in t,thumbnail=imgs[0] if imgs else None,**({'pbandaiId':k[2:]} if k.startswith('pb') else {'jan':k}))
  return list(rows.values())
 def official(month):
  b,pages=bandai(month);out=[]
  for u,v in b.items():
   t=norm(v['text'])
   if '再販' not in t and '再版' not in t:continue
-  name=re.sub(r'^.*?(?=(?:MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)\s*(?:1/|ガンダム))','',norm(v['name']) or t).split('価格')[0].strip()
-  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS|RE/100|ENTRY GRADE|EG|BB戦士|30MM|30MS|Figure-rise)',name)
-  if not grade:print('UNCLASSIFIED OFFICIAL',name,flush=True);continue
-  p=v['price'];out.append(dict(date=month,name=name,grade=grade[1],url=u,monthUrl=v['page'],source='官方',provider='pbandai',pbandaiId=re.search(r'item-(\d+)',u)[1],officialPriceJPY=p,referencePriceCNY=round(p*.04,2) if p else None,priceSource=v['page'],raw=t))
+  name=(norm(v['name']) or t).split('価格')[0].strip()
+  grade,name=classify(name)
+  if not grade or 'ゴルディーマーグ' in name:print('EXCLUDED OFFICIAL',name,flush=True);continue
+  p=v['price'];out.append(dict(date=month,name=name,grade=grade,url=u,monthUrl=v['page'],source='官方',provider='pbandai',pbandaiId=re.search(r'item-(\d+)',u)[1],officialPriceJPY=p,referencePriceCNY=round(p*.04,2) if p else None,priceSource=v['page'],raw=t))
  print('official pages',len(pages),'reissue',len(out),flush=True)
  return out
 def ids(x):
@@ -85,6 +93,7 @@ def main():
  if a.month=='2027-02':
   assert any(x.get('pbandaiId')=='1000261453' and x.get('officialPriceJPY')==4510 for x in incoming), 'Official Griepe regression failed'
   assert any(x.get('jan')=='4573102567673' for x in incoming), 'Info Dynames regression failed'
+  assert sum(x.get('source')=='官方' for x in incoming)>=47, 'Official coverage regression'
  # Keep new products separate from reissue list unless already present in prior feed.
  incoming=[x for x in incoming if not x.get('newProduct')]
  rows=merge(old+incoming,c)
