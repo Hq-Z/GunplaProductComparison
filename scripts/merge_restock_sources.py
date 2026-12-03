@@ -106,7 +106,7 @@ def merge(rows,catalog):
   out.append(y)
  return out
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--month',default='2027-02');ap.add_argument('--write',action='store_true');a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--month',default='2027-02');ap.add_argument('--write',action='store_true');ap.add_argument('--detail-limit',type=int,default=0);a=ap.parse_args()
  key=os.environ['SUPABASE_SERVICE_ROLE_KEY'];h={'apikey':key}
  if not key.startswith('sb_secret_'):h['Authorization']='Bearer '+key
  u='https://hmambzewodzejdbxarjv.supabase.co/rest/v1/member_restock_feed'
@@ -151,6 +151,22 @@ def main():
    for k in ('officialPriceJPY','referencePriceCNY','priceSource','priceTaxIncluded','priceCheckedAt'):
     if v.get(k) is not None:x[k]=v[k]
    x['priceNote']='Cached identity price from '+v['date']+'; not a new month-specific confirmation'
+ if a.detail_limit:
+  from test_restock_month import detail
+  pending={}
+  for x in rows:
+   if not x.get('officialPriceJPY') and x.get('jan'):
+    pending.setdefault(x['jan'],[]).append(x)
+  print('DETAIL UNIQUE PENDING',len(pending),flush=True)
+  for jan,targets in list(pending.items())[:a.detail_limit]:
+   url='https://notify.gunpla-info.net/p/'+jan
+   v=detail((url,targets[0]['name']))
+   print('DETAIL RESULT',json.dumps(v,ensure_ascii=False),flush=True)
+   if v.get('status')==429:
+    print('RATE LIMITED; stop source',flush=True);break
+   if not v.get('price'):continue
+   for x in targets:
+    x.update(officialPriceJPY=v['price'],referencePriceCNY=round(v['price']*.04,2),priceSource=url,priceCheckedAt=datetime.date.today().isoformat(),priceTaxIncluded='税込' in v.get('text',''),priceNote='Gunpla Info detail; non-official, not month-specific confirmation')
  print('new products',sum(bool(x.get('newProduct') or x.get('releaseType')=='new') for x in rows),flush=True)
  print('before',len(old),'incoming',len(incoming),'after',len(rows),'priced',sum(bool(x.get('officialPriceJPY')) for x in rows),flush=True)
  assert len(rows)>0 and all(x.get('date') and x.get('name') for x in rows)
