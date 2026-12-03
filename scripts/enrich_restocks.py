@@ -27,6 +27,7 @@ def name_keys(s):
     for _ in range(2):
         variants|={re.sub(r"^"+grades+r"(?="+grades+r"|1/|[^a-z])","",v,flags=re.I) for v in list(variants)}
     variants|={re.sub(r"^1/(?:144|100|60)","",v) for v in list(variants)}
+    variants|={re.sub(r"1/(?:144|100|60)$","",v) for v in list(variants)}
     return {x for x in variants if x}
 
 def valid_kit(k):
@@ -45,12 +46,13 @@ def retrieve(url):
 
 def enrich_index(rows):
     index=defaultdict(set)
+    monthly_prices={}
     for x in rows:
         k=valid_kit(x.get("kitId")) or kit_from_url(x.get("url"))
         if k:
             for n in name_keys(x.get("name")):index[n].add(k)
     urls=sorted({x.get("monthUrl") or x.get("url") for x in rows
-                 if not x.get("thumbnail") and str(x.get("monthUrl") or x.get("url") or "").startswith(BASE+"/saihan/")})
+                 if (not x.get("kitId") or not x.get("officialPriceJPY")) and str(x.get("monthUrl") or x.get("url") or "").startswith(BASE+"/saihan/")})
     for url in urls:
         try:
             soup=BeautifulSoup(retrieve(url),"html.parser")
@@ -59,6 +61,10 @@ def enrich_index(rows):
                 k=valid_kit(el.get("data-kit"))
                 if not k:continue
                 names=[a.get_text(" ",strip=True) for a in el.select("a")]
+                price=parse_price(str(el))
+                if price:
+                    price.update(priceSource=url,priceCheckedAt=datetime.date.today().isoformat(),priceNote="Gunpla Zukan monthly list MSRP")
+                    monthly_prices[k]=price
                 names.append(el.get_text(" ",strip=True))
                 for label in names:
                     for n in name_keys(label):index[n].add(k)
@@ -72,7 +78,7 @@ def enrich_index(rows):
             print(f"month {url}: index elements={found}",flush=True)
         except Exception as exc:
             print(f"month {url}: ERROR {type(exc).__name__} {str(exc)[:160]}",flush=True)
-    return index
+    return index,monthly_prices
 
 def resolve(row,index):
     k=valid_kit(row.get("kitId")) or kit_from_url(row.get("url"))
@@ -109,7 +115,8 @@ def main():
     if len(rows)<900:raise RuntimeError("Unexpectedly incomplete private feed: refusing changes")
     original=[dict(x) for x in rows]
     print(f"private feed records={len(rows)}",flush=True)
-    index=enrich_index(rows)
+    index,monthly_prices=enrich_index(rows)
+    print("MONTHLY LIST PRICES",len(monthly_prices),flush=True)
     mapping={}
     unknown=0
     for i,x in enumerate(rows):
@@ -117,7 +124,7 @@ def main():
         if k:mapping[i]=k
         else:unknown+=1
     print(f"mapped records={len(mapping)} missing or ambiguous={unknown}",flush=True)
-    cache={}
+    cache=dict(monthly_prices)
     for i,k in mapping.items():
         x=rows[i]
         if x.get("officialPriceJPY"):
