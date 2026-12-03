@@ -5,7 +5,7 @@ from test_restock_sources import get,bandai
 def norm(t):return unicodedata.normalize('NFKC',t or '')
 def classify(name):
  name=re.sub(r'^(?:(?:画像なし|🆕\s*新作|プレバン限定|ホビーオンラインショップ|ガンダムベースオンラインショップ)\s*)+','',name)
- if re.search(r'デカール|^GD\s|オプションパーツ|カスタマイズ|ポケモン|聖闘士|ROBOT魂|超合金|フィギュアーツ|ゴルディーマーグ|カルバリーテンプル|ダンバイン|エルガイム|マクロス|エヴァンゲリオン|30MM|30MS|30MF|30MP|Figure-rise',name,re.I):return None,name
+ if re.search(r'デカール|^GD\s|オプションパーツ|カスタマイズ|ポケモン|聖闘士|ROBOT魂|超合金|フィギュアーツ|ゴルディーマーグ|アルトアイゼン|カルバリーテンプル|ダンバイン|エルガイム|マクロス|エヴァンゲリオン|30MM|30MS|30MF|30MP|Figure-rise',name,re.I):return None,name
  m=re.search(r'(?<![A-Za-z])(MGEX|MGSD|HGUC|HGCE|HGAC|HGAGE|HGBF|HGBD|MG|HG|RG|PG|SD|FULL MECHANICS|RE/100|ENTRY GRADE|EG|BB戦士)(?![A-Za-z])',name)
  if m:
   g=m[1];return ('HG' if g.startswith('HG') else g),name[m.start():]
@@ -87,8 +87,9 @@ def merge(rows,catalog):
   if any(len({k for k in a[1]|b[1] if k.startswith(f+':')})>1 for f in ('catalogId','jan','pbandaiId','kitId')):continue
   if {x.get('provider') for x in a[2]} & {x.get('provider') for x in b[2]}:continue
   print('NAME MATCH CANDIDATE',a[0],a[2][0]['name'],b[2][0]['name'],flush=True)
-  matched+=1
- print('NAME MATCH CANDIDATES',matched,flush=True)
+  a[1].update(b[1]);a[2].extend(b[2]);removed.add(id(b));matched+=1
+ groups=[g for g in groups if id(g) not in removed]
+ print('NAME MATCH MERGED',matched,flush=True)
  out=[]
  for month,ks,items in groups:
   best=max(items,key=lambda x:(x.get('source')=='官方',bool(x.get('officialPriceJPY'))))
@@ -127,7 +128,7 @@ def main():
   assert sum(x.get('source')=='官方' for x in incoming)>=47, 'Official coverage regression'
  # Keep new products separate from reissue list unless already present in prior feed.
  for x in incoming:x['releaseType']='new' if x.get('newProduct') else 'restock'
- rows=merge(old+incoming,c)
+ rows=merge([x for x in old+incoming if not re.search(r'アルトアイゼン',x.get('name') or '')],c)
  # Reuse only same-month or exact identity cached prices, preserving provenance.
  cache={}
  for x in rows:
