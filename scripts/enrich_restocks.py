@@ -57,17 +57,29 @@ def enrich_index(rows):
         try:
             soup=BeautifulSoup(retrieve(url),"html.parser")
             found=0
-            for el in soup.select("[data-kit]"):
-                k=valid_kit(el.get("data-kit"))
-                if not k:continue
-                names=[a.get_text(" ",strip=True) for a in el.select("a")]
-                price=parse_price(str(el))
-                if price:
-                    price.update(priceSource=url,priceCheckedAt=datetime.date.today().isoformat(),priceNote="Gunpla Zukan monthly list MSRP")
-                    monthly_prices[k]=price
-                names.append(el.get_text(" ",strip=True))
+            for el in soup.select("li.row"):
+                a=el.select_one('.name a[href*="/kit/k"]')
+                if not a:continue
+                m=re.search(r"/kit/(k\d{3,8})/",a.get("href",""))
+                if not m:continue
+                k=m.group(1)
+                img=el.select_one("img[alt]")
+                grade=el.get("data-grade","")
+                scale=el.select_one(".top .data")
+                label=a.get_text(" ",strip=True)
+                names=[label,grade+" "+(scale.get_text("",strip=True) if scale else "")+" "+label]
+                if img:names.append(img.get("alt",""))
                 for label in names:
                     for n in name_keys(label):index[n].add(k)
+                pl=el.select_one(".price-line")
+                price=parse_price(str(pl)) if pl else None
+                if price:
+                    price.update(priceSource=url,priceCheckedAt=datetime.date.today().isoformat(),priceNote=("Gunpla Zukan monthly reference MSRP; tax basis not stated" if "参考定価" in pl.get_text() else "Gunpla Zukan monthly list MSRP; tax basis not stated"))
+                    monthly_prices[k]=price
+                if k=="k00930":
+                    print("FAZZ MONTHLY",k,price,flush=True)
+                    if url.rstrip("/").endswith("/2026-12"):
+                        assert price and price["officialPriceJPY"]==12540
                 found+=1
             for a in soup.select('a[href*="/kit/k"]'):
                 href=a.get("href","")
