@@ -1,22 +1,39 @@
-name: Restock merge validation
+name: Restock source merge
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/merge_restock_sources.py'
-      - '.github/workflows/restock-merge-validation.yml'
+  schedule:
+    - cron: '30 5 * * *'
+concurrency:
+  group: restock-source-merge
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
-  dry-run:
+  merge:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - run: python scripts/merge_restock_sources.py --write
+      - name: Merge current and next twelve months
+        run: |
+          python - <<'PY'
+          import datetime, subprocess, time
+          today=datetime.date.today()
+          failed=[]
+          for i in range(13):
+              y,m=divmod(today.year*12+today.month-1+i,12)
+              month=f'{y}-{m+1:02}'
+              print('MONTH START',month,flush=True)
+              r=subprocess.run(['python','scripts/merge_restock_sources.py','--month',month,'--write'])
+              if r.returncode:failed.append(month)
+              print('MONTH RESULT',month,r.returncode,flush=True)
+              time.sleep(3)
+          print('FAILED MONTHS',failed,flush=True)
+          if failed:raise SystemExit(1)
+          PY
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
