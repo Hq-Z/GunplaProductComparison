@@ -1,0 +1,98 @@
+import argparse,datetime,json,os,re,unicodedata,time
+from urllib.parse import urljoin
+import requests
+from test_restock_sources import get,bandai
+def norm(t):return unicodedata.normalize('NFKC',t or '')
+def index(month):
+ u='https://notify.gunpla-info.net/p?m='+month
+ rows={}
+ for a in get(u).select('a[href]'):
+  w=urljoin(u,a['href']);m=re.fullmatch(r'https://notify\.gunpla-info\.net/p/(\d{13}|pb\d+)/?',w)
+  if not m:continue
+  t=norm(a.get_text(' ',strip=True));k=m[1]
+  if len(t)<=len(rows.get(k,{}).get('raw','')):continue
+  months=sorted(set(f'{y}-{int(n):02}' for y,n in re.findall(r'(\d{4})年\s*(\d{1,2})月',t)))
+  if month not in months:continue
+  name=re.sub(r'\s+(?:MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)・.*$','',t)
+  name=re.sub(r'^(?:🆕\s*新作|プレバン限定)\s*','',name)
+  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)',name)
+  if not grade:continue
+  imgs=[urljoin(u,i.get('src') or i.get('data-src')) for i in a.select('img') if i.get('src') or i.get('data-src')]
+  rows[k]=dict(date=month,name=name,grade=grade[1],url=w,monthUrl=u,source='非官方',provider='gunpla-info',raw=t,releaseMonths=months,newProduct='新作' in t,thumbnail=imgs[0] if imgs else None,**({'pbandaiId':k[2:]} if k.startswith('pb') else {'jan':k}))
+ return list(rows.values())
+def official(month):
+ b,pages=bandai(month);out=[]
+ for u,v in b.items():
+  t=norm(v['text'])
+  if '再販' not in t and '再版' not in t:continue
+  name=norm(v['name']) or t.split('価格')[0].strip()
+  grade=re.match(r'(MGEX|MGSD|MG|HG|RG|PG|SD|FULL MECHANICS)',name)
+  if not grade:continue
+  p=v['price'];out.append(dict(date=month,name=name,grade=grade[1],url=u,monthUrl=v['page'],source='官方',provider='pbandai',pbandaiId=re.search(r'item-(\d+)',u)[1],officialPriceJPY=p,referencePriceCNY=round(p*.04,2) if p else None,priceSource=v['page'],raw=t))
+ print('official pages',len(pages),'reissue',len(out),flush=True)
+ return out
+def ids(x):
+ out=set()
+ for field in ('catalogId','jan','pbandaiId','kitId'):
+  if x.get(field):out.add(field+':'+str(x[field]))
+ u=x.get('url','')
+ for pat,f in [(r'notify\.gunpla-info\.net/p/(\d{13})','jan'),(r'notify\.gunpla-info\.net/p/pb(\d+)','pbandaiId'),(r'p-bandai\.jp/item/item-(\d+)','pbandaiId'),(r'gunpla-zukan\.com/kit/(k\d+)','kitId')]:
+  m=re.search(pat,u)
+  if m:out.add(f+':'+m[1])
+ return out
+def merge(rows,catalog):
+ aliases={}
+ for m in catalog:
+  i=m.get('identity',{});ks=ids(dict(catalogId=m['id'],jan=i.get('jan'),pbandaiId=i.get('pbandaiId'),kitId=i.get('gunplaZukanId')))
+  for k in ks:aliases.setdefault(k,set()).update(ks)
+ groups=[]
+ for x in rows:
+  ks=ids(x)
+  for k in list(ks):ks.update(aliases.get(k,set()))
+  hits=[g for g in groups if g[0]==x['date'][:7] and ks and g[1]&ks]
+  if not hits:groups.append([x['date'][:7],ks,[x]]);continue
+  g=hits[0];g[1].update(ks);g[2].append(x)
+  for h in hits[1:]:g[1].update(h[1]);g[2].extend(h[2]);groups.remove(h)
+ out=[]
+ for month,ks,items in groups:
+  best=max(items,key=lambda x:(x.get('source')=='官方',bool(x.get('officialPriceJPY'))))
+  y=dict(best);sources=[]
+  for x in items:
+   sources.extend(x.get('sources',[]));sources.append({k:x[k] for k in ('url','source','provider','officialPriceJPY','priceSource','raw') if x.get(k) is not None})
+   for k,v in x.items():
+    if v is not None and not y.get(k):y[k]=v
+  for k in ks:
+   f,v=k.split(':',1)
+   if len([a for a in ks if a.startswith(f+':')])==1:y[f]=v
+  y['sources']=list({json.dumps(s,sort_keys=True,ensure_ascii=False):s for s in sources}.values())
+  if y.get('officialPriceJPY'):y['referencePriceCNY']=round(y['officialPriceJPY']*.04,2)
+  out.append(y)
+ return out
+def main():
+ ap=argparse.ArgumentParser();ap.add_argument('--month',default='2027-02');ap.add_argument('--write',action='store_true');a=ap.parse_args()
+ key=os.environ['SUPABASE_SERVICE_ROLE_KEY'];h={'apikey':key}
+ if not key.startswith('sb_secret_'):h['Authorization']='Bearer '+key
+ u='https://hmambzewodzejdbxarjv.supabase.co/rest/v1/member_restock_feed'
+ def read():
+  r=requests.get(u,headers=h,params={'id':'eq.1','select':'payload'},timeout=40);r.raise_for_status();return r.json()[0]['payload']
+ p=read();old=p['records'];c=json.load(open('data/catalog.json'))
+ incoming=[]
+ for fn in (index,official):
+  try:
+   rr=fn(a.month);incoming.extend(rr);print(fn.__name__,len(rr),flush=True)
+  except Exception as e:print(fn.__name__,'FAILED',str(e),flush=True)
+ if not incoming:raise RuntimeError('No source data')
+ # Keep new products separate from reissue list unless already present in prior feed.
+ incoming=[x for x in incoming if not x.get('newProduct')]
+ rows=merge(old+incoming,c)
+ print('before',len(old),'incoming',len(incoming),'after',len(rows),'priced',sum(bool(x.get('officialPriceJPY')) for x in rows),flush=True)
+ assert len(rows)>0 and all(x.get('date') and x.get('name') for x in rows)
+ if not a.write:return
+ # Compare original payload to prevent overwriting concurrent maintenance.
+ if read()!=p:raise RuntimeError('Concurrent update; retry later')
+ q={**p,'records':rows}
+ r=requests.patch(u,headers={**h,'Prefer':'return=representation'},params={'id':'eq.1','payload':'eq.'+json.dumps(p,ensure_ascii=False,separators=(',',':'))},json={'payload':q},timeout=60)
+ r.raise_for_status()
+ if read()['records']!=rows:raise RuntimeError('Write readback mismatch')
+ print('VERIFIED',len(rows),flush=True)
+if __name__=='__main__':main()
