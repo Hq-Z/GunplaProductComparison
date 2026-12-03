@@ -17,6 +17,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - run: python scripts/merge_restock_sources.py
+      - run: python scripts/merge_restock_sources.py --write
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
