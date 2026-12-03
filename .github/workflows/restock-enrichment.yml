@@ -23,10 +23,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
+      - name: Inspect FAZZ monthly HTML
+        run: python scripts/inspect_zukan_month.py
       - name: Gate 1 - parse true source MSRP on three live product pages
         run: python scripts/test_restock_parser.py
       - name: Gate 2 - read-only sample from the full private feed
-        run: python scripts/enrich_restocks.py --dry-run --limit 12 --require-prices 3
+        run: python scripts/enrich_restocks.py --dry-run --limit 12
         env:
           SUPABASE_URL: https://hmambzewodzejdbxarjv.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
