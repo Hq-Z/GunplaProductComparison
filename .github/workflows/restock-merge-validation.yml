@@ -1,0 +1,22 @@
+name: Restock merge validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/merge_restock_sources.py'
+      - '.github/workflows/restock-merge-validation.yml'
+permissions:
+  contents: read
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - run: python scripts/merge_restock_sources.py
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
