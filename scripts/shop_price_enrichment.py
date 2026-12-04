@@ -71,7 +71,7 @@ def jan_enrich(rows,catalog,restocks):
     checked=found=0
     for x in missing:
         j=x.get("jan")
-        if not valid_jan(j) and checked<100 and urlparse(x.get("url","")).hostname=="plamo.se":
+        if not valid_jan(j) and checked<5 and urlparse(x.get("url","")).hostname=="plamo.se":
             try:
                 time.sleep(.65)
                 res=session.get(x["url"],timeout=(5,12))
@@ -89,8 +89,59 @@ def jan_enrich(rows,catalog,restocks):
             x.update(officialPriceJPY=p,referencePriceCNY=round(p*.04,2),priceSource=u,priceMatchStatus="确定",priceMatchMethod="exact validated JAN shared cache")
     print("JAN DETAIL",checked,"JAN FOUND",found,"PRICED",sum(bool(x.get("officialPriceJPY")) for x in rows),flush=True)
 
+
+from urllib.parse import urljoin
+
+def english_index(rows):
+    index=defaultdict(list)
+    session=requests.Session()
+    session.headers["User-Agent"]="GunplaLabCatalog/1.0"
+    grades={"HG":["hg"],"MG":["mg","mg-ver-ka","mgex","mgsd"],"RG":["rg"],"PG":["pg"],"SD":["sd"],"FM":["full-mechanics","fm"],"RE/100":["re-100"]}
+    for grade in sorted({grade_key(x.get("grade")) for x in rows if not x.get("officialPriceJPY")}):
+        for slug in grades.get(grade,[]):
+            url="https://www.plamodesk.com/grades/"+slug
+            try:
+                res=session.get(url,timeout=(8,25))
+                if res.status_code in (403,429):
+                    print("ENGLISH INDEX stopped",res.status_code,flush=True);return index
+                res.raise_for_status()
+                soup=BeautifulSoup(res.content.decode("utf-8",errors="replace"),"html.parser")
+                count=0
+                for tr in soup.select("tr"):
+                    a=tr.select_one('a[href*="/kits/"]')
+                    if not a:continue
+                    cells=tr.select("td")
+                    if not cells:continue
+                    title=a.get_text(" ",strip=True)
+                    text=" ".join(c.get_text(" ",strip=True) for c in cells)
+                    m=re.search(r"[¥￥]\s*([\d,]+)\s*(before tax|incl\.?\s*10%\s*tax|including\s*10%\s*tax)",text,re.I)
+                    if not m:continue
+                    price=int(m[1].replace(",",""))
+                    if m[2].lower()=="before tax":price=(price*110+50)//100
+                    if not 200<=price<=100000:continue
+                    link=urljoin(url,a["href"])
+                    for k in keys(title,grade):index[k].append((price,link,title))
+                    count+=1
+                print("ENGLISH INDEX",slug,"rows",count,flush=True)
+                time.sleep(.5)
+            except requests.RequestException as e:print("ENGLISH INDEX error",slug,str(e)[:140],flush=True)
+    return index
+
+def apply_english(rows):
+    index=english_index(rows)
+    added=0
+    for x in rows:
+        if x.get("officialPriceJPY"):continue
+        for k in keys(x.get("name"),x.get("grade")):
+            matches=list(set(index.get(k,[])))
+            if len({v[1] for v in matches})!=1 or len({v[0] for v in matches})!=1:continue
+            p,u,n=matches[0]
+            x.update(officialPriceJPY=p,referencePriceCNY=round(p*.04,2),priceSource=u,priceMatchStatus="待定",priceMatchMethod="unique English catalog name",priceTaxIncluded=True,priceNote="PlamoDesk listed Japan price incl tax (pre-tax labels converted at 10%); "+n)
+            added+=1
+            break
+    print("ENGLISH MATCH",added,"PRICED",sum(bool(x.get("officialPriceJPY")) for x in rows),flush=True)
+
 def enrich_shop(rows,catalog,restocks):
-    jan_enrich(rows,catalog,restocks)
     lookup=defaultdict(list)
     def add(names,g,price,source,identity,extra):
         if not price or not source:return
@@ -119,6 +170,7 @@ def enrich_shop(rows,catalog,restocks):
                     if v and not x.get(f):x[f]=v
                 break
     print("SHARED CACHE",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
+    apply_english(rows)
     index,prices,cores=enrich_index(restocks)
     targets=defaultdict(list)
     for x in rows:
@@ -137,3 +189,4 @@ def enrich_shop(rows,catalog,restocks):
             x.update(p)
             x.update(referencePriceCNY=round(x["officialPriceJPY"]*.04,2),priceMatchStatus="待定",priceMatchMethod="shared Zukan index",priceSource=p.get("priceSource") or "https://gunpla-zukan.com/kit/"+k+"/")
     print("SHARED INDEX",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
+    jan_enrich(rows,catalog,restocks)
