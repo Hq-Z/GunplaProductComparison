@@ -1,6 +1,7 @@
 import requests,re,json,os,datetime,unicodedata
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin,urlparse
+from shop_price_enrichment import enrich_shop
 
 def parse(c):
     a=c.select_one("a.product-item-link")
@@ -79,13 +80,20 @@ def main():
             v.update(catalogId=m["id"],catalogImage=m.get("publicImage",{}).get("path"),officialPriceJPY=m.get("officialJPY"))
         v["firstSeen"]=old.get(v["url"],{}).get("firstSeen",stamp)
         v["checkedAt"]=stamp
-        if not v.get("thumbnail"):v["thumbnail"]=old.get(v["url"],{}).get("thumbnail")
+        prior=old.get(v["url"],{})
+        if not v.get("thumbnail"):v["thumbnail"]=prior.get("thumbnail")
+        for field in ("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","catalogId","catalogImage","referenceThumbnail"):
+            if not v.get(field) and prior.get(field) is not None:v[field]=prior[field]
     # Keep prior unseen records as stale, not current stock.
     for u,v in old.items():
         if u not in rows:rows[u]={**v,"status":"unknown","stale":True}
+    rest=requests.get("https://hmambzewodzejdbxarjv.supabase.co/rest/v1/member_restock_feed",headers=h,params={"id":"eq.1","select":"payload"},timeout=40);rest.raise_for_status()
+    enrich_shop(list(rows.values()),catalog,rest.json()[0]["payload"]["records"])
     payload={**previous,"records":list(rows.values()),"checkedAt":stamp,"status":"Plamo.se · 商品目录采集","pages":len(seen)}
     res=requests.patch(endpoint,headers=h,params={"id":"eq.sweden"},json={"payload":payload},timeout=60);res.raise_for_status()
     actual=read()
     assert len(actual["records"])==len(rows) and actual["checkedAt"]==stamp
-    print("VERIFIED",len(rows),"rows",sum(bool(v.get("thumbnail") or v.get("catalogImage")) for v in rows.values()),"image URLs",flush=True)
+    priced=sum(bool(v.get("officialPriceJPY")) for v in actual["records"])
+    print("VERIFIED",len(rows),"rows",sum(bool(v.get("thumbnail") or v.get("catalogImage")) for v in actual["records"]),"image URLs",priced,"JPY prices",flush=True)
+    if priced/len(rows)<.9:raise SystemExit("Price coverage below 90%; partial valid improvements saved")
 if __name__=="__main__":main()

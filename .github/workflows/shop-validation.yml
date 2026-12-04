@@ -6,13 +6,14 @@ on:
   push:
     paths:
       - 'scripts/test_shop_feed.py'
+      - 'scripts/shop_price_enrichment.py'
       - '.github/workflows/shop-validation.yml'
 permissions:
   contents: read
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
