@@ -16,7 +16,81 @@ def keys(s,g):
     reduced=re.sub(r"[^a-z0-9]","",reduced)
     return [(grade_key(g),v) for v in dict.fromkeys((exact,reduced)) if len(v)>=4]
 
+
+import json,time,requests
+from bs4 import BeautifulSoup
+from urllib.parse import urlparse
+
+def valid_jan(v):
+    v=str(v or "").strip()
+    return bool(re.fullmatch(r"(?:454|457|458|490|491|492|493|494|495|496|497|498|499)\d{10}",v)) and (sum(int(c)*(1 if i%2==0 else 3) for i,c in enumerate(v[:12]))+int(v[-1]))%10==0
+
+def product_jan(html):
+    soup=BeautifulSoup(html,"html.parser")
+    candidates=set()
+    def add(v):
+        v=str(v or "").strip()
+        if valid_jan(v):candidates.add(v)
+    def walk(v):
+        if isinstance(v,dict):
+            if "Product" in str(v.get("@type","")):
+                for k in ("gtin13","gtin","ean","barcode","sku","mpn"):add(v.get(k))
+            for z in v.values():walk(z)
+        elif isinstance(v,list):
+            for z in v:walk(z)
+    for el in soup.select('script[type="application/ld+json"]'):
+        try:walk(json.loads(el.get_text()))
+        except (ValueError,TypeError):pass
+    for el in soup.select('[itemprop="gtin13"],[itemprop="gtin"],[itemprop="sku"],[itemprop="mpn"]'):
+        add(el.get("content") or el.get_text(strip=True))
+    for el in soup.select("tr"):
+        cells=el.select("th,td")
+        if len(cells)>=2 and re.search(r"\b(EAN|JAN|GTIN|streckkod|artikelnummer|SKU)\b",cells[0].get_text(" ",strip=True),re.I):
+            add(cells[1].get_text(strip=True))
+    for el in soup.select(".product.attribute.sku .value"):
+        add(el.get_text(strip=True))
+    return next(iter(candidates)) if len(candidates)==1 else None
+
+def jan_enrich(rows,catalog,restocks):
+    lookup=defaultdict(list)
+    for m in catalog:
+        i=m.get("identity") or {}
+        j=i.get("jan")
+        if valid_jan(j) and m.get("officialJPY"):
+            lookup[j].append((m["officialJPY"],m.get("officialSource") or i.get("sourceUrl")))
+    for x in restocks:
+        j=x.get("jan")
+        if valid_jan(j) and x.get("officialPriceJPY"):
+            lookup[j].append((x["officialPriceJPY"],x.get("priceSource") or x.get("url")))
+    # Cache merchant identifiers, including negative observations for this run.
+    # Limit new requests per execution; stop on HTTP 429 or 403.
+    session=requests.Session()
+    session.headers["User-Agent"]="GunplaLabCatalog/1.0"
+    missing=[x for x in rows if not x.get("officialPriceJPY")]
+    missing.sort(key=lambda x:(x.get("status")!="in_stock",bool(x.get("janCheckedAt")),x.get("janCheckedAt") or "",x.get("url") or ""))
+    checked=found=0
+    for x in missing:
+        j=x.get("jan")
+        if not valid_jan(j) and checked<100 and urlparse(x.get("url","")).hostname=="plamo.se":
+            try:
+                time.sleep(.65)
+                res=session.get(x["url"],timeout=(5,12))
+                if res.status_code in (403,429):print("SHOP JAN source limited",res.status_code,flush=True);break
+                res.raise_for_status()
+                j=product_jan(res.content)
+                checked+=1
+                x["janCheckedAt"]=datetime.date.today().isoformat()
+                if valid_jan(j):x["jan"]=j;found+=1
+            except requests.RequestException:continue
+        if not valid_jan(j):continue
+        matches=[(int(p),u) for p,u in lookup.get(j,[]) if p and u]
+        if len({p for p,u in matches})==1:
+            p,u=matches[0]
+            x.update(officialPriceJPY=p,referencePriceCNY=round(p*.04,2),priceSource=u,priceMatchStatus="确定",priceMatchMethod="exact validated JAN shared cache")
+    print("JAN DETAIL",checked,"JAN FOUND",found,"PRICED",sum(bool(x.get("officialPriceJPY")) for x in rows),flush=True)
+
 def enrich_shop(rows,catalog,restocks):
+    jan_enrich(rows,catalog,restocks)
     lookup=defaultdict(list)
     def add(names,g,price,source,identity,extra):
         if not price or not source:return
@@ -38,7 +112,7 @@ def enrich_shop(rows,catalog,restocks):
         for k in keys(x.get("name"),x.get("grade")):
             matches=lookup.get(k,[])
             prices={v[0] for v in matches}
-            if len(prices)==1:
+            if len(prices)==1 and len({v[2] for v in matches})==1:
                 p,src,identity,extra=matches[0]
                 x.update(officialPriceJPY=p,referencePriceCNY=round(p*.04,2),priceSource=src,priceMatchStatus="待定",priceMatchMethod="shared catalog/restock unique normalized price")
                 for f,v in extra.items():
