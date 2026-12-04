@@ -16106,5 +16106,67 @@
       "box": "assets/models/other/domestic-eddas-lilt-flight/public-ac38adde9bdb993a.webp"
     },
     "imageStatus": "用户截图已发布"
+  },
+  {
+    "id": "hg-build-gundam-mk-ii",
+    "catalogNumber": 105,
+    "grade": "HG",
+    "name": "创制高达 Mk-II",
+    "en": "Build Gundam Mk-II",
+    "scale": "1/144",
+    "year": 2013,
+    "score": null,
+    "officialJPY": 1980,
+    "officialTax": "included",
+    "officialStatus": "日本零售商参考标价，最新官方再版价未确认",
+    "officialSource": "https://hokkaido.hs-tamtam.co.jp/product/detail/92766/",
+    "prices": [
+      {
+        "date": "2026-12-04",
+        "dateStatus": "截图提交日期；截图无日历日期",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 65,
+        "condition": "券后",
+        "displayedOriginal": 75,
+        "source": "IMG_8324.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-04",
+          "retrievedAt": "2026-12-04"
+        }
+      }
+    ],
+    "identity": {
+      "stableId": "hg-build-gundam-mk-ii",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HGBF 1/144 Build Gundam Mk-II",
+      "fullNameJA": "HGBF 1/144 ビルドガンダムMK-II",
+      "fullNameZH": "HGBF 创制高达 Mk-II",
+      "modelCode": "RX-178B",
+      "productLine": "HGBF",
+      "seriesNumber": 4,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4543112851475",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851475000"
+    },
+    "universeCode": "BUILD",
+    "universe": "Build 系列世界观",
+    "series": "高达 Build Fighters",
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-build-gundam-mk-ii/",
+    "imageStatus": "截图图片待上传",
+    "imageReference": "IMG_8324.webp",
+    "officialPriceHistory": [
+      {
+        "amount": 1980,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "retailer_reference",
+        "source": "https://hokkaido.hs-tamtam.co.jp/product/detail/92766/",
+        "retrievedAt": "2026-12-04"
+      }
+    ]
   }
 ]
