@@ -16156,7 +16156,7 @@
     "series": "高达 Build Fighters",
     "images": [],
     "assetFolder": "assets/models/hg/hg-build-gundam-mk-ii/",
-    "imageStatus": "截图图片待上传",
+    "imageStatus": "用户截图已发布",
     "imageReference": "IMG_8324.webp",
     "officialPriceHistory": [
       {
@@ -16167,6 +16167,21 @@
         "source": "https://hokkaido.hs-tamtam.co.jp/product/detail/92766/",
         "retrievedAt": "2026-12-04"
       }
-    ]
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-build-gundam-mk-ii/public-9ccb79b0a5877aea.webp",
+      "hash": "9ccb79b0a5877aeaa991905776d0b3bfbe3ec57ff82d5e3f3824deefc866866c",
+      "blobSha": "4683c4352ee4afd23d4950a69756229e98ca3232",
+      "publishedAt": "2026-12-04",
+      "sourceUrl": null,
+      "sourceFile": "IMG_8324.webp",
+      "width": 512,
+      "height": 314
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-build-gundam-mk-ii/public-9ccb79b0a5877aea.webp",
+      "preview": "assets/models/hg/hg-build-gundam-mk-ii/public-9ccb79b0a5877aea.webp",
+      "box": "assets/models/hg/hg-build-gundam-mk-ii/public-9ccb79b0a5877aea.webp"
+    }
   }
 ]

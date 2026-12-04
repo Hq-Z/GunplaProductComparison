@@ -215,3 +215,11 @@
 
 ## 所有者指令：简化价格身份匹配（2026-12-03）
 优先覆盖率和效率，不追求复杂边缘情况100%正确。编号或标准化完整名称唯一匹配标记 priceMatchStatus=确定；去除日语、作品前缀、重复比例后有意义的核心名称唯一匹配标记 priceMatchStatus=待定，直接写入价格并参与四算、排序、展示，不等待人工审核。多个无法区分的候选或无候选留空，明显等级、比例、版本或编号冲突不自动关联。保留来源和匹配方法；待定与再版预测、含税状态独立。不得覆盖已有确定价格或主库图片。后续有更强证据可升级为确定。避免反复请求详情页和过度复杂的规则。
+
+
+## 图片上传固定流程：Git Data 原始接口（2026-12-04）
+- 根因：fetch_commit 返回精简提交对象，不含 tree SHA。固定先调用 GitHub fetch GET `https://api.github.com/repos/Hq-Z/GunplaProductComparison/git/ref/heads/main`，解析 result.content 的 object.sha；再 GET `/git/commits/{HEAD}` 读取 tree.sha。禁止从 search_commits 或 fetch_commit 推测 tree SHA。
+- 图片字节跨工具传递：裁剪 WebP 保存为可检索 JSON 文本附件，字段 id/path/hash/b64/sourceFile/width/height。files.read 在同一个工具执行内解析 JSON，按永久 ID 选择新增或明确授权更换的图片，create_blob(encoding=base64)。已有成功 blob 可直接复用；重复创建相同字节应返回相同 Git SHA。
+- GitHub fetch GET `/git/blobs/{blobSha}` 和 fetch_blob 可能将二进制误作 UTF-8 拒绝，不是上传失败。优先 fetch_file(encoding=base64) 比较实际字节；若接口不支持，使用原始树条目的 blob SHA 与 create_blob 返回值比对。保留附件 SHA-256，不冒称已独立下载核验字节。
+- 从最新 HEAD 读取 catalog，保留其他条目及报价；create_tree(base_tree_sha=上述 tree.sha) 同时写图片 blob、catalog JSON；create_commit(parent_sha=HEAD)；update_ref(main, expected_sha=HEAD, force=false)。并发冲突时重新读 HEAD 后重建树，不强推。
+- 完成后 GET `/git/ref/heads/main` 和 `/git/trees/{treeSha}?recursive=1` 核对图片路径及 blob SHA，回读 catalog 核对 ID、publicImage、imageSlots；Pages 部署及浏览器加载独立报告。任何一步失败记录具体阶段，保留附件及已创建 blob，下一轮从失败点恢复，无需用户重新上传。已有模型图片不变。
