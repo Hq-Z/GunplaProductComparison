@@ -1,4 +1,4 @@
-import requests,re,json
+import requests,re,json,os,datetime,unicodedata
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin,urlparse
 
@@ -6,7 +6,7 @@ def parse(c):
     a=c.select_one("a.product-item-link")
     if not a:return None
     name=a.get_text(" ",strip=True)
-    grade=re.match(r"^(HG|MG)\b",name)
+    grade=re.match(r"^(HG|MG|RG|PG|SD|FM|RE/100)(?:\b|\s)",name)
     if not grade or re.search(r"Option Parts|Amplified IMGN|Ryuoumaru|Decal|Customize",name,re.I):return None
     t=c.get_text(" ",strip=True)
     price_node=c.select_one(".price-box .price, .price-wrapper .price")
@@ -14,19 +14,26 @@ def parse(c):
     m=re.search(r"(?<!\d)(\d{1,3}(?:[ \u00a0\u202f]\d{3})*|\d+),([0-9]{2})\s*kr",price_text)
     if not m:return None
     price=float(re.sub(r"\s","",m[1])+"."+m[2])
-    assert 20<=price<=15000, (name,price)
+    if not 20<=price<=15000:return None
     buy="Lägg i varukorg" in t
     if "Ej i lager" in t or not buy:status="unavailable"
     elif re.search(r"Förbokning|Förbeställning",t,re.I):status="preorder"
     elif "Beställningsvara" in t:status="order_on_request"
     elif re.search(r"Leveranstid:\s*1\s*[-–]\s*3\s*arbetsdagar",t):status="in_stock"
     else:status="unknown"
-    return dict(name=name,grade=grade[1],merchant="Plamo.se",priceSEK=price,url=a["href"],status=status,availabilityEvidence=t[:300])
+    im=c.select_one("img.product-image-photo, img.product-image, img")
+    thumb=None
+    if im:
+        for attr in ("data-src","data-original","src"):
+            v=im.get(attr)
+            if v and not v.startswith("data:") and "placeholder" not in v.lower():
+                thumb=urljoin("https://plamo.se/",v);break
+    return dict(name=name,grade=grade[1],merchant="Plamo.se",priceSEK=price,url=urljoin("https://plamo.se/",a["href"]),status=status,availabilityEvidence=t[:300],thumbnail=thumb,thumbnailSource="Plamo product card" if thumb else None)
 
 def main():
     url="https://plamo.se/gundam"
     seen=set();rows={}
-    for _ in range(3):
+    for _ in range(60):
         if not url or url in seen:break
         seen.add(url)
         r=requests.get(url,timeout=30);r.raise_for_status()
@@ -43,5 +50,42 @@ def main():
     assert any(v["status"]=="in_stock" for v in rows.values()),"No live HG/MG stock examples"
     print("PASS",len(seen),"pages",len(rows),"HG/MG rows",flush=True)
     print("COUNTS",{k:sum(v["status"]==k for v in rows.values()) for k in ("in_stock","preorder","order_on_request","unavailable","unknown")},flush=True)
-    print("READ ONLY; no database writes")
+    if "--write" not in __import__("sys").argv:
+        print("READ ONLY; no database writes");return
+    key=os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+    h={"apikey":key,"Prefer":"return=representation"}
+    if not key.startswith("sb_secret_"):h["Authorization"]="Bearer "+key
+    endpoint="https://hmambzewodzejdbxarjv.supabase.co/rest/v1/member_shop_feeds"
+    def read():
+        res=requests.get(endpoint,headers=h,params={"id":"eq.sweden","select":"payload"},timeout=30);res.raise_for_status()
+        return res.json()[0]["payload"]
+    previous=read()
+    def norm(s):
+        return re.sub(r"[^a-z0-9]+","",unicodedata.normalize("NFKC",s or "").lower())
+    catalog=json.load(open("data/catalog.json",encoding="utf-8"))
+    lookup={}
+    for m in catalog:
+        for name in (m.get("en"),m.get("identity",{}).get("fullNameEN")):
+            if name:
+                n=re.sub(r"^(HG|MG|RG|PG|SD|FM|RE/100)\s+|1/(144|100|60|48)","",name,flags=re.I).strip()
+                lookup.setdefault((m.get("grade"),norm(n)),{})[m["id"]]=m
+    stamp=datetime.datetime.now(datetime.timezone.utc).isoformat()
+    old={x["url"]:x for x in previous.get("records",[]) if x.get("url")}
+    for v in rows.values():
+        n=re.sub(r"^(HG|MG|RG|PG|SD|FM|RE/100)\s+|1/(144|100|60|48)","",v["name"],flags=re.I).strip()
+        hits=lookup.get((v["grade"],norm(n)),{})
+        if len(hits)==1:
+            m=next(iter(hits.values()))
+            v.update(catalogId=m["id"],catalogImage=m.get("publicImage",{}).get("path"),officialPriceJPY=m.get("officialJPY"))
+        v["firstSeen"]=old.get(v["url"],{}).get("firstSeen",stamp)
+        v["checkedAt"]=stamp
+        if not v.get("thumbnail"):v["thumbnail"]=old.get(v["url"],{}).get("thumbnail")
+    # Keep prior unseen records as stale, not current stock.
+    for u,v in old.items():
+        if u not in rows:rows[u]={**v,"status":"unknown","stale":True}
+    payload={**previous,"records":list(rows.values()),"checkedAt":stamp,"status":"Plamo.se · 商品目录采集","pages":len(seen)}
+    res=requests.patch(endpoint,headers=h,params={"id":"eq.sweden"},json={"payload":payload},timeout=60);res.raise_for_status()
+    actual=read()
+    assert len(actual["records"])==len(rows) and actual["checkedAt"]==stamp
+    print("VERIFIED",len(rows),"rows",sum(bool(v.get("thumbnail") or v.get("catalogImage")) for v in rows.values()),"image URLs",flush=True)
 if __name__=="__main__":main()

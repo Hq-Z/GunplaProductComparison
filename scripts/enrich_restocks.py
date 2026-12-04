@@ -154,7 +154,7 @@ def main():
         else:
             c=core_key(x.get("name"),x.get("grade") or "")
             hits=cores.get(c,set())
-            if len(hits)==1 and not x.get("officialPriceJPY"):
+            if len(hits)==1 and (not x.get("officialPriceJPY") or not x.get("thumbnail")):
                 mapping[i]=next(iter(hits));tentative.add(i)
             else:unknown+=1
     print("TENTATIVE MATCHES",len(tentative),flush=True)
@@ -180,9 +180,9 @@ def main():
     for i,k in mapping.items():
         x=rows[i]; before=original[i]
         if i not in tentative and not x.get("kitId"):x["kitId"]=k
-        if i not in tentative and not x.get("thumbnail"):
+        if not x.get("thumbnail"):
             x["thumbnail"]=BASE+"/kits/"+k+".webp"
-            x["thumbnailSource"]="gunpla-zukan ID pattern (not image HTTP-verified)"
+            x["thumbnailSource"]="gunpla-zukan unique core (tentative)" if i in tentative else "gunpla-zukan ID pattern (not image HTTP-verified)"
         if not x.get("officialPriceJPY") and k in cache:
             for field,value in cache[k].items():
                 if value is not None and (x.get(field) is None or x.get(field)==""):x[field]=value

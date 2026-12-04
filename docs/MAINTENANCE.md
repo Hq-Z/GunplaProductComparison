@@ -223,3 +223,8 @@
 - GitHub fetch GET `/git/blobs/{blobSha}` 和 fetch_blob 可能将二进制误作 UTF-8 拒绝，不是上传失败。优先 fetch_file(encoding=base64) 比较实际字节；若接口不支持，使用原始树条目的 blob SHA 与 create_blob 返回值比对。保留附件 SHA-256，不冒称已独立下载核验字节。
 - 从最新 HEAD 读取 catalog，保留其他条目及报价；create_tree(base_tree_sha=上述 tree.sha) 同时写图片 blob、catalog JSON；create_commit(parent_sha=HEAD)；update_ref(main, expected_sha=HEAD, force=false)。并发冲突时重新读 HEAD 后重建树，不强推。
 - 完成后 GET `/git/ref/heads/main` 和 `/git/trees/{treeSha}?recursive=1` 核对图片路径及 blob SHA，回读 catalog 核对 ID、publicImage、imageSlots；Pages 部署及浏览器加载独立报告。任何一步失败记录具体阶段，保留附件及已创建 blob，下一轮从失败点恢复，无需用户重新上传。已有模型图片不变。
+
+
+## 2026-12-04 瑞典专区正式采集与再版图片快速补齐
+- 瑞典专区此前只有测试日志，正式数据库为空。已将真实 Actions 47438917856 的24条 Plamo 报价写入 member_shop_feeds/sweden（22现货、2特殊订货）。采集脚本 --write 直接写入现有会员数据表，保留权限；每日06:15 UTC 执行。采集真实商品卡图片地址，无须下载或逐图核验；主库唯一匹配优先主图，保留原图；未再次发现商品标为待更新，不冒称现货。来源失败不清空旧数据。写后回读记录数、时间及图片 URL 数；不能把测试日志当成发布完成。
+- 再版图片优先主库、来源缩略图、kitId、priceSource 或 sources 内的详情 k 编号；同一核心名称唯一匹配允许直接使用第三方缩略图，注明待定，不改变既有确定价格或主库图片。合并时保留任一来源已有图片。无需逐张下载或人工审核；浏览器加载失败继续尝试其他来源。自动任务执行结果仍须回读确认。
