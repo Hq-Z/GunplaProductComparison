@@ -7,11 +7,14 @@ def parse(c):
     if not a:return None
     name=a.get_text(" ",strip=True)
     grade=re.match(r"^(HG|MG)\b",name)
-    if not grade:return None
+    if not grade or re.search(r"Option Parts|Amplified IMGN|Ryuoumaru|Decal|Customize",name,re.I):return None
     t=c.get_text(" ",strip=True)
-    m=re.search(r"(\d[\d\s\u00a0]*,\d{2})\s*kr",t)
+    price_node=c.select_one(".price-box .price, .price-wrapper .price")
+    price_text=price_node.get_text(" ",strip=True) if price_node else t.split(name,1)[-1]
+    m=re.search(r"(?<!\d)(\d{1,3}(?:[ \u00a0\u202f]\d{3})*|\d+),([0-9]{2})\s*kr",price_text)
     if not m:return None
-    price=float(re.sub(r"\s","",m[1]).replace(",","."))
+    price=float(re.sub(r"\s","",m[1])+"."+m[2])
+    assert 20<=price<=15000, (name,price)
     buy="Lägg i varukorg" in t
     if "Ej i lager" in t or not buy:status="unavailable"
     elif re.search(r"Förbokning|Förbeställning",t,re.I):status="preorder"
