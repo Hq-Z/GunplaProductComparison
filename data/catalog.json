@@ -15886,11 +15886,11 @@
     "grade": "MG",
     "scale": "1/100",
     "catalogNumber": 101,
-    "year": null,
+    "year": 2000,
     "score": null,
-    "officialJPY": null,
-    "officialTax": null,
-    "officialStatus": "待核实",
+    "officialJPY": 3740,
+    "officialTax": "included",
+    "officialStatus": "第三方目录含税定价",
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "机动战士高达 第08MS小队",
@@ -15934,7 +15934,8 @@
       "preview": "assets/models/mg/mg-ground-gundam/public-050e0f86e70311f0.webp",
       "box": "assets/models/mg/mg-ground-gundam/public-050e0f86e70311f0.webp"
     },
-    "imageStatus": "用户截图已发布"
+    "imageStatus": "用户截图已发布",
+    "officialSource": "https://gunpla-zukan.com/grade/mg/list/"
   },
   {
     "id": "domestic-eddas-nom-ngmpm01",
