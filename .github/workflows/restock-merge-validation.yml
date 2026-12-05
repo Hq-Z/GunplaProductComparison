@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/restock-merge-validation.yml'
+      - 'scripts/merge_restock_sources.py'
   schedule:
     - cron: '30 5 * * *'
 concurrency:

@@ -62,11 +62,13 @@ def enrich_index(rows):
     monthly_prices={}
     cores=defaultdict(set)
     for x in rows:
-        k=valid_kit(x.get("kitId")) or kit_from_url(x.get("url"))
+        k=valid_kit(x.get("kitId")) or kit_from_url(x.get("url")) or (kit_from_url(x.get("priceSource")) if x.get("priceMatchStatus")!="待定" else None)
         if k:
             for n in name_keys(x.get("name")):index[n].add(k)
     urls=sorted({x.get("monthUrl") or x.get("url") for x in rows
                  if (not x.get("kitId") or not x.get("officialPriceJPY")) and str(x.get("monthUrl") or x.get("url") or "").startswith(BASE+"/saihan/")})
+    # Full grade indexes complement monthly schedules; only real product links are used.
+    urls += [BASE+"/grade/"+g+"/list/" for g in ("hg","mg","rg","pg","sd")]
     for url in urls:
         try:
             soup=BeautifulSoup(retrieve(url),"html.parser")
@@ -109,7 +111,7 @@ def enrich_index(rows):
     return index,monthly_prices,cores
 
 def resolve(row,index):
-    k=valid_kit(row.get("kitId")) or kit_from_url(row.get("url"))
+    k=valid_kit(row.get("kitId")) or kit_from_url(row.get("url")) or (kit_from_url(row.get("priceSource")) if row.get("priceMatchStatus")!="待定" else None)
     if k:return k
     hits=set()
     for name in name_keys(row.get("name")):hits|=index.get(name,set())
@@ -162,7 +164,7 @@ def main():
     cache=dict(monthly_prices)
     for i,k in mapping.items():
         x=rows[i]
-        if x.get("officialPriceJPY"):
+        if x.get("officialPriceJPY") and i not in tentative and x.get("priceMatchStatus")!="待定":
             cache[k]={field:x[field] for field in FIELDS if field in x}
     targets=sorted(set(mapping.values())-set(cache))
     if args.limit>0:targets=targets[:args.limit]
