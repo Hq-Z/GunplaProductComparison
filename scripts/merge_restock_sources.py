@@ -105,6 +105,43 @@ def merge(rows,catalog):
   if y.get('officialPriceJPY'):y['referencePriceCNY']=round(y['officialPriceJPY']*.04,2)
   out.append(y)
  return out
+
+def incremental(old,incoming):
+ rows=[dict(x) for x in old]
+ added=updated=0
+ for x in incoming:
+  k=ids(x)
+  candidates=[y for y in rows if y['date'][:7]==x['date'][:7] and k and ids(y)&k]
+  if not candidates:
+   candidates=[y for y in rows if y['date'][:7]==x['date'][:7] and namekey(y)==namekey(x) and len(namekey(x)[1])>=4 and not any(len({z for z in ids(y)|k if z.startswith(f+':')})>1 for f in ('catalogId','jan','pbandaiId','kitId'))]
+  if len(candidates)>1:
+   print('AMBIGUOUS EXISTING; skipped',x['name'],flush=True);continue
+  if not candidates:
+   rows.append(dict(x));added+=1;continue
+  y=candidates[0];before=dict(y)
+  for f,v in x.items():
+   if v is not None and (y.get(f) is None or y.get(f)==''):y[f]=v
+  # Preserve original identity, price and picture. Record meaningful additional source once.
+  source={f:x[f] for f in ('url','source','provider','officialPriceJPY','priceSource') if x.get(f) is not None}
+  if source.get('url')!=y.get('url') and not any(s.get('url')==source.get('url') for s in y.get('sources',[])):
+   y['sources']=[*y.get('sources',[]),source]
+  if y!=before:updated+=1
+ print('INCREMENTAL SOURCE added',added,'updated',updated,'existing',len(old),flush=True)
+ return rows
+
+def rebase_enrichment(latest, proposed, original):
+ # Only apply newly obtained price fields to matching exact JAN, never overwrite existing prices.
+ evidence={}
+ for x in proposed:
+  if x.get('jan') and x.get('officialPriceJPY') and x.get('priceMatchMethod')=='exact JAN':
+   evidence[x['jan']]=x
+ for x in latest:
+  v=evidence.get(x.get('jan'))
+  if v and not x.get('officialPriceJPY'):
+   for f in ('officialPriceJPY','referencePriceCNY','priceSource','priceTaxIncluded','priceCheckedAt','priceNote','priceMatchStatus','priceMatchMethod'):
+    if v.get(f) is not None:x[f]=v[f]
+ return latest
+
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--month',default='2027-02');ap.add_argument('--write',action='store_true');ap.add_argument('--detail-limit',type=int,default=0);a=ap.parse_args()
  key=os.environ['SUPABASE_SERVICE_ROLE_KEY'];h={'apikey':key}
@@ -128,7 +165,7 @@ def main():
   assert sum(x.get('source')=='官方' for x in incoming)>=47, 'Official coverage regression'
  # Keep new products separate from reissue list unless already present in prior feed.
  for x in incoming:x['releaseType']='new' if x.get('newProduct') else 'restock'
- rows=merge([x for x in old+incoming if not re.search(r'アルトアイゼン',x.get('name') or '')],c)
+ rows=incremental(old,incoming)
  evidence={v['jan']:v for v in json.load(open('data/restock-price-evidence.json'))}
  filled=0
  for x in rows:
@@ -175,11 +212,16 @@ def main():
  print('before',len(old),'incoming',len(incoming),'after',len(rows),'priced',sum(bool(x.get('officialPriceJPY')) for x in rows),flush=True)
  assert len(rows)>0 and all(x.get('date') and x.get('name') for x in rows)
  if not a.write:return
- # Compare original payload to prevent overwriting concurrent maintenance.
- if read()!=p:raise RuntimeError('Concurrent update; retry later')
- q={**p,**({'priceDetailAttempts':attempts} if a.detail_limit else {}),'records':rows,'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
- r=requests.patch(u,headers={**h,'Prefer':'return=representation'},params={'id':'eq.1'},json={'payload':q},timeout=60)
- r.raise_for_status()
+ # Atomic compare-and-swap using request body; no giant query URL.
+ for retry in range(4):
+  q={**p,**({'priceDetailAttempts':{**p.get('priceDetailAttempts',{}),**attempts}} if a.detail_limit else {}),'records':rows,'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+  r=requests.post(u.rsplit('/',1)[0]+'/rpc/commit_restock_snapshot',headers=h,json={'expected':p,'replacement':q},timeout=60)
+  r.raise_for_status()
+  if r.json() is True:break
+  p=read()
+  rows=rebase_enrichment(incremental(p['records'],incoming),rows,old)
+  print('REBASE',retry+1,flush=True)
+ else:raise RuntimeError('Concurrent update retries exhausted; detail evidence retained in logs')
  if read()['records']!=rows:raise RuntimeError('Write readback mismatch')
  print('VERIFIED',len(rows),flush=True)
  if errors:raise RuntimeError('Partial data saved; failed sources: '+','.join(errors))
