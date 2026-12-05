@@ -145,12 +145,17 @@ def main():
     if len(rows)<900:raise RuntimeError("Unexpectedly incomplete private feed: refusing changes")
     original=[dict(x) for x in rows]
     print(f"private feed records={len(rows)}",flush=True)
-    index,monthly_prices,cores=enrich_index(rows)
+    pending=[i for i,x in enumerate(rows) if not x.get("officialPriceJPY") or not x.get("thumbnail")]
+    print(f"INCREMENTAL completed_skipped={len(rows)-len(pending)} pending={len(pending)}",flush=True)
+    if not pending:
+        print("No missing price or thumbnail fields; skip source requests",flush=True);return
+    index,monthly_prices,cores=enrich_index([rows[i] for i in pending])
     print("MONTHLY LIST PRICES",len(monthly_prices),flush=True)
     mapping={}
     tentative=set()
     unknown=0
-    for i,x in enumerate(rows):
+    for i in pending:
+        x=rows[i]
         k=resolve(x,index)
         if k:mapping[i]=k
         else:
@@ -162,11 +167,16 @@ def main():
     print("TENTATIVE MATCHES",len(tentative),flush=True)
     print(f"mapped records={len(mapping)} missing or ambiguous={unknown}",flush=True)
     cache=dict(monthly_prices)
+    # Completed rows supply stored identity/price evidence without re-matching or network requests.
+    for x in rows:
+        k=valid_kit(x.get("kitId")) or kit_from_url(x.get("url")) or (kit_from_url(x.get("priceSource")) if x.get("priceMatchStatus")!="待定" else None)
+        if k and x.get("officialPriceJPY") and x.get("priceMatchStatus")!="待定":
+            cache[k]={field:x[field] for field in FIELDS if field in x}
     for i,k in mapping.items():
         x=rows[i]
         if x.get("officialPriceJPY") and i not in tentative and x.get("priceMatchStatus")!="待定":
             cache[k]={field:x[field] for field in FIELDS if field in x}
-    targets=sorted(set(mapping.values())-set(cache))
+    targets=sorted({k for i,k in mapping.items() if not rows[i].get("officialPriceJPY")}-set(cache))
     if args.limit>0:targets=targets[:args.limit]
     success=0;failure={}
     print(f"unique unpriced products to fetch={len(targets)} workers=3",flush=True)
