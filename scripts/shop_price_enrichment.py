@@ -8,8 +8,8 @@ def grade_key(g):
 
 def keys(s,g):
     s=unicodedata.normalize("NFKC",str(s or "")).lower()
-    s=re.sub(r"^(?:hg[a-z]*|mg|rg|pg|sd|fm|full mechanics|re/100)\s+","",s)
-    s=re.sub(r"1\s*/\s*(144|100|60|48)\b","",s)
+    s=re.sub(r"1\s*/\s*(144|100|60|48)\b","",s).strip()
+    s=re.sub(r"^(?:hg[a-z]*(?::r)?|mg|rg|pg|sd|fm|full mechanics|re/100)\s+","",s)
     s=re.sub(r"\b(?:iron.blooded orphans|gundam build fighters|gundam seed destiny|gundam seed freedom|gundam seed|the witch from mercury|universal century)\b","",s)
     exact=re.sub(r"[^a-z0-9\u3040-\u30ff\u4e00-\u9fff]","",s)
     reduced=re.sub(r"\b[a-z]{1,6}-[a-z0-9]+(?:-[a-z0-9]+)*\b",lambda m:"" if any(c.isdigit() for c in m[0]) else m[0],s)
@@ -71,7 +71,7 @@ def jan_enrich(rows,catalog,restocks):
     checked=found=0
     for x in missing:
         j=x.get("jan")
-        if not valid_jan(j) and checked<5 and urlparse(x.get("url","")).hostname=="plamo.se":
+        if not valid_jan(j) and checked<0 and urlparse(x.get("url","")).hostname=="plamo.se":
             try:
                 time.sleep(.65)
                 res=session.get(x["url"],timeout=(5,12))
@@ -141,6 +141,51 @@ def apply_english(rows):
             break
     print("ENGLISH MATCH",added,"PRICED",sum(bool(x.get("officialPriceJPY")) for x in rows),flush=True)
 
+
+BILINGUAL_URL="https://raw.githubusercontent.com/stevenla/gunpla-db/ad22e468276ce96e5daaeab3c1aa4d2d1776679d/src/lib/data/products.json"
+def bilingual_bridge(rows,catalog,restocks):
+    try:
+        r=requests.get(BILINGUAL_URL,timeout=(8,30));r.raise_for_status()
+        products=r.json()
+        assert isinstance(products,list) and len(products)>500
+        print("BILINGUAL downloaded",len(products),"products",len(r.content),"bytes",flush=True)
+    except Exception as e:
+        print("BILINGUAL unavailable",str(e)[:160],flush=True);return
+    english=defaultdict(dict)
+    for p in products:
+        if not p.get("nameEn") or not p.get("nameJp"):continue
+        for k in keys(p["nameEn"],p.get("brand")):
+            english[k][p["id"]]=p
+    jp=defaultdict(list)
+    for x in restocks:
+        if not x.get("officialPriceJPY"):continue
+        for k in keys(x.get("name"),x.get("grade")):
+            # Exclude lossy ASCII-only keys for Japanese names.
+            if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]",k[1]):jp[k].append(x)
+    mapped=added=0
+    for x in rows:
+        if x.get("officialPriceJPY"):continue
+        p=None
+        for k in keys(x.get("name"),x.get("grade")):
+            hits=english.get(k,{})
+            if len(hits)==1:p=next(iter(hits.values()));break
+        if not p:continue
+        mapped+=1
+        x["nameJpCandidate"]=p["nameJp"]
+        x["bandaiPartNoCandidate"]=p.get("partNo")
+        x["identitySource"]=BILINGUAL_URL
+        candidates=[]
+        for k in keys(p["nameJp"],p.get("brand")):
+            candidates.extend(jp.get(k,[]))
+        prices={int(v["officialPriceJPY"]) for v in candidates if v.get("officialPriceJPY")}
+        if len(prices)!=1:continue
+        v=candidates[0];src=v.get("priceSource") or v.get("url")
+        if not src:continue
+        price=next(iter(prices))
+        x.update(officialPriceJPY=price,referencePriceCNY=round(price*.04,2),priceSource=src,priceMatchStatus="待定",priceMatchMethod="unique bilingual Bandai name + cached Japanese restock",referenceThumbnail=v.get("thumbnail"))
+        added+=1
+    print("BILINGUAL mapped",mapped,"new prices",added,flush=True)
+
 def enrich_shop(rows,catalog,restocks):
     lookup=defaultdict(list)
     def add(names,g,price,source,identity,extra):
@@ -170,6 +215,7 @@ def enrich_shop(rows,catalog,restocks):
                     if v and not x.get(f):x[f]=v
                 break
     print("SHARED CACHE",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
+    bilingual_bridge(rows,catalog,restocks)
     apply_english(rows)
     index,prices,cores=enrich_index(restocks)
     targets=defaultdict(list)

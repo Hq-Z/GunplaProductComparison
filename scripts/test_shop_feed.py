@@ -82,7 +82,7 @@ def main():
         v["checkedAt"]=stamp
         prior=old.get(v["url"],{})
         if not v.get("thumbnail"):v["thumbnail"]=prior.get("thumbnail")
-        for field in ("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","catalogId","catalogImage","referenceThumbnail","jan","janCheckedAt"):
+        for field in ("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","catalogId","catalogImage","referenceThumbnail","jan","janCheckedAt","nameJpCandidate","bandaiPartNoCandidate","identitySource"):
             if not v.get(field) and prior.get(field) is not None:v[field]=prior[field]
     # Keep prior unseen records as stale, not current stock.
     for u,v in old.items():
