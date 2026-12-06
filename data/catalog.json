@@ -12065,6 +12065,23 @@
           "observedAt": "2026-12-02",
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-12-06",
+        "dateStatus": "用户截图上传日（瑞典本地日期）",
+        "submittedAt": "2026-12-06T23:02:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 213,
+        "condition": "券后价",
+        "source": "IMG_8359.webp",
+        "provenance": {
+          "sourceType": "owner_screenshot",
+          "sourceUrl": null,
+          "observedAt": "2026-12-06T23:02:00+01:00",
+          "retrievedAt": "2026-12-06T23:02:00+01:00",
+          "note": "星模小店；截图显示券后213元，已优惠6元；不将优惠前价格记作历史报价。时间按截图显示23:02登记。"
+        }
       }
     ],
     "assessment": "待核实",
