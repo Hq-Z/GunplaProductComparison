@@ -2784,6 +2784,22 @@
           "observedAt": "2026-12-02",
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-12-10",
+        "dateStatus": "用户截图上传日（瑞典本地日期）",
+        "submittedAt": "2026-12-10T09:09:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 41.3,
+        "condition": "百亿补贴",
+        "source": "IMG_8386.webp",
+        "provenance": {
+          "sourceType": "owner_screenshot",
+          "sourceUrl": null,
+          "observedAt": "2026-12-10T09:09:00+01:00",
+          "retrievedAt": "2026-12-10T09:09:00+01:00"
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
