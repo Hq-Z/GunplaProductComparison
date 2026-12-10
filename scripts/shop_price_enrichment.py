@@ -245,7 +245,20 @@ def discover_shop_price_candidates(rows,catalog,restocks):
 PRICE_FIELDS=("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","priceCheckedAt","priceVerifiedOfficial","officialProductName","referenceThumbnail")
 def enrich_shop(rows,catalog,restocks):
     with open("data/shop-official-price-evidence.json",encoding="utf-8") as f:
-        evidence={(x["name"],x["grade"]):x for x in json.load(f)}
+        evidence={}
+        for v in json.load(f):
+            key=(v["name"],v["grade"])
+            official=unicodedata.normalize("NFKC",v["officialName"]).strip()
+            m=re.match(r"^(MGEX|MGSD|MG|HGUC|HGCE|HGAC|HGAGE|HGBF|HGBD|HG|RG|PG|SD|FM|FULL MECHANICS|RE/100)\s+",official,re.I)
+            grade=grade_key(m.group(1)) if m else None
+            if grade!=grade_key(v["grade"]):raise ValueError("Official evidence grade mismatch: "+str(key))
+            shop_scale=re.search(r"1\s*/\s*(48|60|100|144)\b",v["name"])
+            official_scale=re.search(r"1\s*/\s*(48|60|100|144)\b",official)
+            if shop_scale and (not official_scale or shop_scale.group(1)!=official_scale.group(1)):raise ValueError("Official evidence scale mismatch: "+str(key))
+            u=urlparse(v["source"])
+            if u.scheme!="https" or u.hostname not in {"www.bandaispirits.co.jp","bandaispirits.co.jp","online.bandai-hobby.net","bandai-hobby.net","www.bandai-hobby.net","p-bandai.jp","www.gundam-base.net"}:raise ValueError("Non-official price evidence: "+str(key))
+            if key in evidence or type(v["jpy"]) is not int or v["jpy"]<=0:raise ValueError("Invalid or duplicate official price: "+str(key))
+            evidence[key]=v
     for x in rows:
         v=evidence.get((x.get("name"),x.get("grade")))
         if x.get("officialPriceJPY") and not x.get("priceVerifiedOfficial"):
