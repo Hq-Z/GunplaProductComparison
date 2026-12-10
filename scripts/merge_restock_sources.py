@@ -178,8 +178,9 @@ def main():
  # Compare original payload to prevent overwriting concurrent maintenance.
  if read()!=p:raise RuntimeError('Concurrent update; retry later')
  q={**p,**({'priceDetailAttempts':attempts} if a.detail_limit else {}),'records':rows,'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
- r=requests.patch(u,headers={**h,'Prefer':'return=representation'},params={'id':'eq.1'},json={'payload':q},timeout=60)
+ r=requests.post(u.rsplit('/',1)[0]+'/rpc/commit_restock_snapshot',headers=h,json={'expected':p,'replacement':q},timeout=60)
  r.raise_for_status()
+ if r.json() is not True:raise RuntimeError('Atomic snapshot conflict; no data overwritten; retry from fresh read')
  if read()['records']!=rows:raise RuntimeError('Write readback mismatch')
  print('VERIFIED',len(rows),flush=True)
  if errors:raise RuntimeError('Partial data saved; failed sources: '+','.join(errors))

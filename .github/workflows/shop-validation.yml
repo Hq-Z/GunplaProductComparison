@@ -8,6 +8,9 @@ on:
       - 'scripts/test_shop_feed.py'
       - 'scripts/shop_price_enrichment.py'
       - '.github/workflows/shop-validation.yml'
+concurrency:
+  group: swedish-shop-database-writer
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:

@@ -222,6 +222,9 @@ def enrich_shop(rows,catalog,restocks):
     for x in rows:
         if x.get("officialPriceJPY"):continue
         k=resolve(x,index)
+        if not k and x.get("nameJpCandidate"):
+            # Reuse the unique bilingual identity with the Japanese Zukan index.
+            k=resolve({"name":x["nameJpCandidate"],"grade":x.get("grade")},index)
         if not k:
             hits=cores.get(core_key(x.get("name"),x.get("grade")),set())
             if len(hits)==1:k=next(iter(hits))
