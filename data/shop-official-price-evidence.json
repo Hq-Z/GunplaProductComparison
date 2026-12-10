@@ -3,28 +3,30 @@
     "name": "HG Blitz Gundam 1/144",
     "grade": "HG",
     "officialName": "HG 1/144 R04 ブリッツガンダム",
-    "jpy": 1320,
-    "source": "https://online.bandai-hobby.net/products/search?page=66&product_name=HG&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
-    "note": "官方在线目录",
-    "checkedAt": "2026-12-10"
+    "jpy": 1650,
+    "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112733696000",
+    "note": "万代产品页新标价；官方在线旧目录1320日元",
+    "checkedAt": "2026-12-10",
+    "previousOfficialJPY": 1320
   },
   {
     "name": "MG RX-0 Unicorn Gundam (Ver. Ka)",
     "grade": "MG",
     "officialName": "MG 1/100 ユニコーンガンダム Ver.Ka",
     "jpy": 5500,
-    "source": "https://online.bandai-hobby.net/products/search?page=11&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
-    "note": "官方在线目录",
+    "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112522450000",
+    "note": "万代官方产品页",
     "checkedAt": "2026-12-10"
   },
   {
     "name": "HG Geara Doga - 1/144",
     "grade": "HG",
     "officialName": "HGUC 1/144 ギラ・ドーガ",
-    "jpy": 1980,
+    "jpy": 2420,
     "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112566546000",
-    "note": "官方产品页标价；可能不是最新调价",
-    "checkedAt": "2026-12-10"
+    "note": "万代产品页较新标价；旧缓存1980日元",
+    "checkedAt": "2026-12-10",
+    "previousOfficialJPY": 1980
   },
   {
     "name": "HG RMS-106 Hi-Zack 1/144",
@@ -32,17 +34,18 @@
     "officialName": "HGUC 1/144 ハイザック",
     "jpy": 1320,
     "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4902425770710000",
-    "note": "官方产品页标价；可能不是最新调价",
+    "note": "万代官方产品页含税标价",
     "checkedAt": "2026-12-10"
   },
   {
     "name": "HG RGM-96X Jesta 1/144",
     "grade": "HG",
     "officialName": "HGUC 1/144 ジェスタ",
-    "jpy": 1760,
-    "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112710772000",
-    "note": "官方产品页标价；可能不是最新调价",
-    "checkedAt": "2026-12-10"
+    "jpy": 2200,
+    "source": "https://www.bandaispirits.co.jp/products/search/result.php?category=1&dsp_cnt=20&order=desc&paging=105&sort=salesdate",
+    "note": "万代商品列表新标价；旧产品页1760日元",
+    "checkedAt": "2026-12-10",
+    "previousOfficialJPY": 1760
   },
   {
     "name": "MG AMS-119 Geara Doga 1/100",
@@ -51,6 +54,15 @@
     "jpy": 5720,
     "source": "https://online.bandai-hobby.net/products/search?page=20&product_name=m&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
     "note": "官方在线目录",
+    "checkedAt": "2026-12-10"
+  },
+  {
+    "name": "HG RGM-96X Jesta Cannon 1/144",
+    "grade": "HG",
+    "officialName": "HGUC 1/144 ジェスタ・キャノン",
+    "jpy": 2200,
+    "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112813299000",
+    "note": "万代官方产品页",
     "checkedAt": "2026-12-10"
   }
 ]
