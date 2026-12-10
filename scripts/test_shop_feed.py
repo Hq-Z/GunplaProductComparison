@@ -77,12 +77,12 @@ def main():
         hits=lookup.get((v["grade"],norm(n)),{})
         if len(hits)==1:
             m=next(iter(hits.values()))
-            v.update(catalogId=m["id"],catalogImage=m.get("publicImage",{}).get("path"),officialPriceJPY=m.get("officialJPY"))
+            v.update(catalogId=m["id"],catalogImage=m.get("publicImage",{}).get("path"))
         v["firstSeen"]=old.get(v["url"],{}).get("firstSeen",stamp)
         v["checkedAt"]=stamp
         prior=old.get(v["url"],{})
         if not v.get("thumbnail"):v["thumbnail"]=prior.get("thumbnail")
-        for field in ("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","catalogId","catalogImage","referenceThumbnail","jan","janCheckedAt","nameJpCandidate","bandaiPartNoCandidate","identitySource"):
+        for field in ("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","catalogId","catalogImage","referenceThumbnail","jan","janCheckedAt","nameJpCandidate","bandaiPartNoCandidate","identitySource","priceAuditPrevious","priceVerifiedOfficial","officialProductName","priceCheckedAt"):
             if not v.get(field) and prior.get(field) is not None:v[field]=prior[field]
     # Keep prior unseen records as stale, not current stock.
     for u,v in old.items():

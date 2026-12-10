@@ -186,7 +186,7 @@ def bilingual_bridge(rows,catalog,restocks):
         added+=1
     print("BILINGUAL mapped",mapped,"new prices",added,flush=True)
 
-def enrich_shop(rows,catalog,restocks):
+def discover_shop_price_candidates(rows,catalog,restocks):
     lookup=defaultdict(list)
     def add(names,g,price,source,identity,extra):
         if not price or not source:return
@@ -239,3 +239,18 @@ def enrich_shop(rows,catalog,restocks):
             x.update(referencePriceCNY=round(x["officialPriceJPY"]*.04,2),priceMatchStatus="待定",priceMatchMethod="shared Zukan index",priceSource=p.get("priceSource") or "https://gunpla-zukan.com/kit/"+k+"/")
     print("SHARED INDEX",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
     jan_enrich(rows,catalog,restocks)
+
+# 2026-12-10: candidate methods above are retained for offline discovery only.
+# Published prices require evidence for the exact grade/scale/edition on Bandai.
+PRICE_FIELDS=("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","priceCheckedAt","priceVerifiedOfficial","officialProductName","referenceThumbnail")
+def enrich_shop(rows,catalog,restocks):
+    with open("data/shop-official-price-evidence.json",encoding="utf-8") as f:
+        evidence={(x["name"],x["grade"]):x for x in json.load(f)}
+    for x in rows:
+        v=evidence.get((x.get("name"),x.get("grade")))
+        if x.get("officialPriceJPY") and not x.get("priceVerifiedOfficial"):
+            x.setdefault("priceAuditPrevious",{k:x[k] for k in PRICE_FIELDS if k in x})
+        for k in PRICE_FIELDS:x.pop(k,None)
+        if v:
+            x.update(officialPriceJPY=v["jpy"],referencePriceCNY=round(v["jpy"]*.04,2),priceSource=v["source"],priceMatchStatus="确定",priceMatchMethod="exact product official Bandai evidence",priceNote=v["note"],priceCheckedAt=v["checkedAt"],priceVerifiedOfficial=True,officialProductName=v["officialName"])
+    print("OFFICIAL ONLY",sum(bool(x.get("priceVerifiedOfficial")) for x in rows),"/",len(rows),flush=True)
