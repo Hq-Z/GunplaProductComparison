@@ -337,6 +337,7 @@ def enrich_shop(rows,catalog,restocks,network=True):
             x.setdefault("priceMatchStatus","待定")
     owner_quotes(rows,catalog)
     apply_owner_identity(rows)
+    apply_researched_prices(rows)
     print("ALL SHOP PRICES",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
 
 def owner_quotes(rows,catalog):
@@ -366,3 +367,13 @@ def apply_owner_identity(rows):
     for x in rows:
         if x.get("grade")=="HG" and x.get("name")=="HG ZGMF-X10A Freedom Gundam 1/144":
             x.update(officialPriceJPY=2200,referencePriceCNY=88.0,priceSource="https://gunpla-zukan.com/",priceMatchStatus="确定",priceMatchMethod="owner confirmed HGCE 192 (2015)",priceVerifiedOfficial=False,officialProductName="HGCE 192 Freedom Gundam 1/144",priceNote="Owner confirmed product identity; JPY 2200 third-party reference",nameJpCandidate="HGCE 1/144 フリーダムガンダム")
+
+
+# Product-specific source-backed fallback, grade and merchant title preserved.
+def apply_researched_prices(rows):
+    evidence = json.loads("[{\"name\":\"HG Qubeley 1/144\",\"grade\":\"HG\",\"jpy\":2200,\"src\":\"https://gundam-exvs.online/hguc-qubeley-resale/\",\"model\":\"HGUC 195 Qubeley REVIVE 2015\"},{\"name\":\"HG MSN-00100 Hyaku-Shiki (Type 100) 1/144\",\"grade\":\"HG\",\"jpy\":2200,\"src\":\"https://shopping.ms-plus.com/smp/71638\",\"model\":\"HGUC 200 Hyaku Shiki REVIVE 2016\"},{\"name\":\"HG WD-M01 Turn A Gundam 1/144\",\"grade\":\"HG\",\"jpy\":1760,\"src\":\"https://notify.gunpla-info.net/p/4573102604019\",\"model\":\"HGCC 177 Turn A Gundam\"},{\"name\":\"HG MSN-04 Sazabi 1/144\",\"grade\":\"HG\",\"jpy\":3300,\"src\":\"https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112544995000\",\"model\":\"HGUC 88 Sazabi\"},{\"name\":\"HG FD-03 Gustav Karl Type-00 1/144\",\"grade\":\"HG\",\"jpy\":3850,\"src\":\"https://gunpla.blog/kit/4573102720191.html\",\"model\":\"HG Gustav Karl Type-00\"},{\"name\":\"HG Bocata's Gelgoog (GQ) - 1/144\",\"grade\":\"HG\",\"jpy\":2420,\"src\":\"https://www.suruga-ya.jp/product/detail/603211357\",\"model\":\"HG Gelgoog Bocata GQ\"},{\"name\":\"RG Oowashi Akatsuki Gundam 1/144\",\"grade\":\"RG\",\"jpy\":8800,\"src\":\"https://hobbyshop-sunny.co.jp/models/index.php?cPath=6&main_page=product_info&products_id=1743659992\",\"model\":\"RG 41 Akatsuki Oowashi\"},{\"name\":\"RG MS-06S Zaku II Char Aznable Custom Model 1/144\",\"grade\":\"RG\",\"jpy\":3080,\"src\":\"https://www.suruga-ya.jp/product/detail/603151182\",\"model\":\"RG 02 Char Zaku II\"},{\"name\":\"MG GNX-603T GN-X 1/100\",\"grade\":\"MG\",\"jpy\":4400,\"src\":\"https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112614179000\",\"model\":\"MG GN-X\"},{\"name\":\"MG OZ-00MS Tallgeese I EW 1/100\",\"grade\":\"MG\",\"jpy\":4620,\"src\":\"https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112807595000\",\"model\":\"MG Tallgeese EW\"}]")
+    idx={(v["name"],v["grade"]):v for v in evidence}
+    for x in rows:
+        v=idx.get((x.get("name"),x.get("grade")))
+        if not v or x.get("officialPriceJPY"):continue
+        x.update(officialPriceJPY=v["jpy"],referencePriceCNY=round(v["jpy"]*.04,2),priceSource=v["src"],priceMatchStatus="待定",priceMatchMethod="source-backed product name / latest standard edition",priceVerifiedOfficial="bandaispirits.co.jp/" in v["src"],officialProductName=v["model"])
