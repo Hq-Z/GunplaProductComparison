@@ -350,6 +350,11 @@ def owner_quotes(rows,catalog):
             if len(hits)!=1:continue
             m=next(iter(hits.values()))
             valid=[v for v in m.get("prices",[]) if v.get("currency")=="CNY" and isinstance(v.get("amount"),(int,float)) and v["amount"]>0 and (v.get("provenance") or {}).get("sourceType")=="user_screenshot"]
+            x["catalogId"]=m["id"]
+            ext=[v for v in m.get("externalReferenceQuotes",[]) if v.get("currency")=="CNY" and isinstance(v.get("amount"),(int,float)) and v["amount"]>0]
+            if ext:
+                q=min(ext,key=lambda v:v["amount"])
+                x.update(externalReferenceCNY=q["amount"],externalReferenceSource=q.get("platform"),externalReferenceDate=q.get("date"))
             if valid:
                 q=min(valid,key=lambda v:v["amount"])
                 x.update(catalogId=m["id"],ownerPriceCNY=q["amount"],ownerPriceSource=q.get("source"),ownerPriceDate=q.get("date"),ownerPricePlatform=q.get("platform"),ownerPriceTrust="最高 · 用户截图")
