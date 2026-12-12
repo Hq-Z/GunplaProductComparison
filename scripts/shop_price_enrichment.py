@@ -336,6 +336,7 @@ def enrich_shop(rows,catalog,restocks,network=True):
             x["referencePriceCNY"]=round(x["officialPriceJPY"]*.04,2)
             x.setdefault("priceMatchStatus","待定")
     owner_quotes(rows,catalog)
+    apply_owner_identity(rows)
     print("ALL SHOP PRICES",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
 
 def owner_quotes(rows,catalog):
@@ -359,3 +360,9 @@ def owner_quotes(rows,catalog):
                 q=min(valid,key=lambda v:v["amount"])
                 x.update(catalogId=m["id"],ownerPriceCNY=q["amount"],ownerPriceSource=q.get("source"),ownerPriceDate=q.get("date"),ownerPricePlatform=q.get("platform"),ownerPriceTrust="最高 · 用户截图")
             break
+
+
+def apply_owner_identity(rows):
+    for x in rows:
+        if x.get("grade")=="HG" and x.get("name")=="HG ZGMF-X10A Freedom Gundam 1/144":
+            x.update(officialPriceJPY=2200,referencePriceCNY=88.0,priceSource="https://gunpla-zukan.com/",priceMatchStatus="确定",priceMatchMethod="owner confirmed HGCE 192 (2015)",priceVerifiedOfficial=False,officialProductName="HGCE 192 Freedom Gundam 1/144",priceNote="Owner confirmed product identity; JPY 2200 third-party reference",nameJpCandidate="HGCE 1/144 フリーダムガンダム")
