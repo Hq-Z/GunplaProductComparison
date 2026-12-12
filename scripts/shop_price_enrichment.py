@@ -8,13 +8,18 @@ def grade_key(g):
 
 def keys(s,g):
     s=unicodedata.normalize("NFKC",str(s or "")).lower()
+    g=grade_key(g)
+    explicit=re.match(r"^(mgex|mgsd|mg|rg|pg|hg[a-z]*|sd|fm|full mechanics|re/100)(?=\s|$)",s)
+    if explicit and grade_key(explicit[1])!=g:return []
+    expected={"HG":"144","RG":"144","MG":"100","MGEX":"100","PG":"60","FM":"100","RE/100":"100"}.get(g)
+    if expected and any(v!=expected for v in re.findall(r"1\s*/\s*(48|60|100|144)\b",s)):return []
     s=re.sub(r"1\s*/\s*(144|100|60|48)\b","",s).strip()
     s=re.sub(r"^(?:hg[a-z]*(?::r)?|mg|rg|pg|sd|fm|full mechanics|re/100)\s+","",s)
     s=re.sub(r"\b(?:iron.blooded orphans|gundam build fighters|gundam seed destiny|gundam seed freedom|gundam seed|the witch from mercury|universal century)\b","",s)
     exact=re.sub(r"[^a-z0-9\u3040-\u30ff\u4e00-\u9fff]","",s)
     reduced=re.sub(r"\b[a-z]{1,6}-[a-z0-9]+(?:-[a-z0-9]+)*\b",lambda m:"" if any(c.isdigit() for c in m[0]) else m[0],s)
     reduced=re.sub(r"[^a-z0-9]","",reduced)
-    return [(grade_key(g),v) for v in dict.fromkeys((exact,reduced)) if len(v)>=4]
+    return [(grade_key(g),v) for v in dict.fromkeys((exact,) if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]",s) else (exact,reduced)) if len(v)>=4]
 
 
 import json,time,requests
@@ -240,10 +245,58 @@ def discover_shop_price_candidates(rows,catalog,restocks):
     print("SHARED INDEX",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
     jan_enrich(rows,catalog,restocks)
 
-# 2026-12-10: candidate methods above are retained for offline discovery only.
-# Published prices require evidence for the exact grade/scale/edition on Bandai.
+# 2026-12-12: official evidence is a priority, not a publication gate.
 PRICE_FIELDS=("officialPriceJPY","referencePriceCNY","priceSource","priceMatchStatus","priceMatchMethod","priceNote","priceYear","priceTaxIncluded","priceCheckedAt","priceVerifiedOfficial","officialProductName","referenceThumbnail")
-def enrich_shop(rows,catalog,restocks):
+def identity_keys(name, grade):
+    n=unicodedata.normalize("NFKC",str(name or "")).lower()
+    g=grade_key(grade)
+    if not g:return []
+    explicit=re.match(r"^(mgex|mgsd|mg|rg|pg|hg[a-z]*|sd|fm|full mechanics|re/100)(?=\s|$)",n)
+    if explicit and grade_key(explicit[1])!=g:return []
+    scales=re.findall(r"1\s*/\s*(48|60|100|144)\b",n)
+    expected={"HG":"144","RG":"144","MG":"100","MGEX":"100","PG":"60","FM":"100","RE/100":"100"}.get(g)
+    if expected and any(v!=expected for v in scales):return []
+    # Keep edition words and model codes in exact keys; the second key removes only model codes.
+    return keys(n,g)
+
+def safe_lookup(rows,catalog,restocks):
+    idx=defaultdict(list)
+    def add(names,g,p,src,ident):
+        if not isinstance(p,(int,float)) or not 200<=p<=100000 or not src:return
+        for n in names:
+            for k in identity_keys(n,g):idx[k].append((int(p),src,ident,n))
+    for m in catalog:
+        i=m.get("identity") or {}
+        add([m.get("en"),i.get("fullNameEN"),i.get("fullNameJA"),*(i.get("aliases") or [])],m.get("grade"),m.get("officialJPY"),m.get("officialSource") or i.get("sourceUrl"),m.get("id"))
+    for v in restocks:
+        src=v.get("priceSource") or v.get("url")
+        add([v.get("name"),v.get("nameEN"),v.get("en")],v.get("grade"),v.get("officialPriceJPY"),src,v.get("kitId") or v.get("jan") or kit_from_url(src or "") or v.get("name"))
+    for x in rows:
+        if x.get("priceVerifiedOfficial"):continue
+        for k in identity_keys(x.get("name"),x.get("grade")):
+            hits=idx.get(k,[])
+            if not hits or len({v[0] for v in hits})!=1:continue
+            if len({v[2] for v in hits})!=1:continue
+            p,src,_,n=hits[0]
+            x.update(officialPriceJPY=p,referencePriceCNY=round(p*.04,2),priceSource=src,priceMatchStatus="待定",priceMatchMethod="grade/scale unique shared cache",priceNote="Matched source name: "+str(n),priceVerifiedOfficial=False)
+            break
+
+def restore_history(rows):
+    for x in rows:
+        if x.get("officialPriceJPY"):continue
+        old=x.get("priceAuditPrevious") or {}
+        p=old.get("officialPriceJPY")
+        # Never blindly reinstate an old amount without a source or a source identity.
+        n=old.get("officialProductName") or ""
+        note=old.get("priceNote") or ""
+        if not n and "PlamoDesk listed Japan price" in note:n=note.split("; ",1)[-1]
+        if not n and "Matched source name: " in note:n=note.split("Matched source name: ",1)[-1]
+        if not n or not old.get("priceSource") or not isinstance(p,(int,float)):continue
+        if not set(identity_keys(n,x.get("grade")))&set(identity_keys(x.get("name"),x.get("grade"))):continue
+        x.update({k:v for k,v in old.items() if k in PRICE_FIELDS})
+        x.update(priceVerifiedOfficial=False,priceMatchStatus="待定",referencePriceCNY=round(p*.04,2))
+
+def apply_official(rows,catalog,restocks):
     with open("data/shop-official-price-evidence.json",encoding="utf-8") as f:
         evidence={}
         for v in json.load(f):
@@ -263,7 +316,23 @@ def enrich_shop(rows,catalog,restocks):
         v=evidence.get((x.get("name"),x.get("grade")))
         if x.get("officialPriceJPY") and not x.get("priceVerifiedOfficial"):
             x.setdefault("priceAuditPrevious",{k:x[k] for k in PRICE_FIELDS if k in x})
-        for k in PRICE_FIELDS:x.pop(k,None)
+        if not v and x.get("officialPriceJPY") and not x.get("priceSource"):
+            for k in PRICE_FIELDS:x.pop(k,None)
         if v:
             x.update(officialPriceJPY=v["jpy"],referencePriceCNY=round(v["jpy"]*.04,2),priceSource=v["source"],priceMatchStatus="确定",priceMatchMethod="exact product official Bandai evidence",priceNote=v["note"],priceCheckedAt=v["checkedAt"],priceVerifiedOfficial=True,officialProductName=v["officialName"])
-    print("OFFICIAL ONLY",sum(bool(x.get("priceVerifiedOfficial")) for x in rows),"/",len(rows),flush=True)
+    print("OFFICIAL PRIORITY",sum(bool(x.get("priceVerifiedOfficial")) for x in rows),"/",len(rows),flush=True)
+
+def enrich_shop(rows,catalog,restocks,network=True):
+    apply_official(rows,catalog,restocks)
+    safe_lookup(rows,catalog,restocks)
+    restore_history(rows)
+    if network and any(not x.get("officialPriceJPY") for x in rows):
+        # All missing products enter the bilingual/English source searches.
+        bilingual_bridge(rows,catalog,restocks)
+        apply_english(rows)
+        jan_enrich(rows,catalog,restocks)
+    for x in rows:
+        if x.get("officialPriceJPY"):
+            x["referencePriceCNY"]=round(x["officialPriceJPY"]*.04,2)
+            x.setdefault("priceMatchStatus","待定")
+    print("ALL SHOP PRICES",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
