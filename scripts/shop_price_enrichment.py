@@ -335,4 +335,22 @@ def enrich_shop(rows,catalog,restocks,network=True):
         if x.get("officialPriceJPY"):
             x["referencePriceCNY"]=round(x["officialPriceJPY"]*.04,2)
             x.setdefault("priceMatchStatus","待定")
+    owner_quotes(rows,catalog)
     print("ALL SHOP PRICES",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
+
+def owner_quotes(rows,catalog):
+    idx=defaultdict(dict)
+    for m in catalog:
+        i=m.get("identity") or {}
+        for n in [m.get("en"),i.get("fullNameEN"),*(i.get("aliases") or [])]:
+            for k in identity_keys(n,m.get("grade")):idx[k][m["id"]]=m
+    for x in rows:
+        for k in identity_keys(x.get("name"),x.get("grade")):
+            hits=idx.get(k,{})
+            if len(hits)!=1:continue
+            m=next(iter(hits.values()))
+            valid=[v for v in m.get("prices",[]) if v.get("currency")=="CNY" and isinstance(v.get("amount"),(int,float)) and v["amount"]>0 and (v.get("provenance") or {}).get("sourceType")=="user_screenshot"]
+            if valid:
+                q=min(valid,key=lambda v:v["amount"])
+                x.update(catalogId=m["id"],ownerPriceCNY=q["amount"],ownerPriceSource=q.get("source"),ownerPriceDate=q.get("date"),ownerPricePlatform=q.get("platform"),ownerPriceTrust="最高 · 用户截图")
+            break

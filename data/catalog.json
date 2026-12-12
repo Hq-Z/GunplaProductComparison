@@ -16217,5 +16217,133 @@
       "preview": "assets/models/hg/hg-build-gundam-mk-ii/public-9ccb79b0a5877aea.webp",
       "box": "assets/models/hg/hg-build-gundam-mk-ii/public-9ccb79b0a5877aea.webp"
     }
+  },
+  {
+    "id": "hg-heavyarms",
+    "catalogNumber": 106,
+    "grade": "HG",
+    "name": "重武装高达",
+    "en": "Gundam HeavyArms",
+    "scale": "1/144",
+    "year": 2020,
+    "score": null,
+    "officialJPY": 1870,
+    "officialStatus": "Gunpla Zukan 日本参考定价",
+    "officialSource": "https://gunpla-zukan.com/kit/k00396/",
+    "prices": [],
+    "identity": {
+      "stableId": "hg-heavyarms",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HG 1/144 Gundam HeavyArms",
+      "fullNameJA": "HG 1/144 ガンダムヘビーアームズ",
+      "fullNameZH": "HG 1/144 重武装高达",
+      "modelCode": "XXXG-01H",
+      "productLine": "HGAC",
+      "seriesNumber": 236,
+      "scale": "1/144",
+      "edition": "standard",
+      "aliases": [
+        "HG XXXG-01H Gundam HeavyArms 1/144"
+      ]
+    },
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W",
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-heavyarms/",
+    "officialPriceHistory": [
+      {
+        "amount": 1870,
+        "currency": "JPY",
+        "type": "third_party_reference",
+        "source": "https://gunpla-zukan.com/kit/k00396/",
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "externalReferenceQuotes": [
+      {
+        "amount": 68,
+        "currency": "CNY",
+        "platform": "淘宝聚合索引",
+        "sourceType": "external_search_previous_turn",
+        "status": "待核实实际结算",
+        "date": "2026-12-12"
+      }
+    ],
+    "imageStatus": "暂无用户截图"
+  },
+  {
+    "id": "hg-shenlong",
+    "catalogNumber": 107,
+    "grade": "HG",
+    "name": "神龙高达",
+    "en": "Shenlong Gundam",
+    "scale": "1/144",
+    "year": 2022,
+    "score": null,
+    "officialJPY": 1870,
+    "officialStatus": "Gunpla Zukan 日本参考定价",
+    "officialSource": "https://gunpla-zukan.com/kit/k02420/",
+    "prices": [
+      {
+        "date": "2026-12-13",
+        "submittedAt": "2026-12-12T23:02:28Z",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 74,
+        "condition": "拼单价",
+        "source": "IMG_8430.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-13",
+          "retrievedAt": "2026-12-13",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "identity": {
+      "stableId": "hg-shenlong",
+      "manufacturer": "Bandai",
+      "fullNameEN": "HG 1/144 Shenlong Gundam",
+      "fullNameJA": "HG 1/144 シェンロンガンダム",
+      "fullNameZH": "HG 1/144 神龙高达",
+      "modelCode": "XXXG-01S",
+      "productLine": "HGAC",
+      "seriesNumber": 242,
+      "scale": "1/144",
+      "edition": "standard",
+      "aliases": [
+        "HG XXXG-01S Shenlong Gundam 1/144"
+      ]
+    },
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达 W",
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-shenlong/",
+    "officialPriceHistory": [
+      {
+        "amount": 1870,
+        "currency": "JPY",
+        "type": "third_party_reference",
+        "source": "https://gunpla-zukan.com/kit/k02420/",
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-shenlong/public-0bb7d65aca97cb75.webp",
+      "hash": "0bb7d65aca97cb752645de734e3e40396457620fb6e300abe8774861f1e7fde8",
+      "blobSha": "326ea7a073ee6c509968ad81271307ea659aebba",
+      "publishedAt": "2026-12-12T23:02:28Z",
+      "sourceFile": "IMG_8430.webp",
+      "width": 512,
+      "height": 322
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-shenlong/public-0bb7d65aca97cb75.webp",
+      "preview": "assets/models/hg/hg-shenlong/public-0bb7d65aca97cb75.webp",
+      "box": "assets/models/hg/hg-shenlong/public-0bb7d65aca97cb75.webp"
+    },
+    "imageStatus": "用户截图已发布"
   }
 ]
