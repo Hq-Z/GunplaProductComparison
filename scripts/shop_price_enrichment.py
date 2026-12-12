@@ -330,6 +330,7 @@ def enrich_shop(rows,catalog,restocks,network=True):
         # All missing products enter the bilingual/English source searches.
         bilingual_bridge(rows,catalog,restocks)
         apply_english(rows)
+        full_price_index(rows)
         jan_enrich(rows,catalog,restocks)
     for x in rows:
         if x.get("officialPriceJPY"):
@@ -377,3 +378,79 @@ def apply_researched_prices(rows):
         v=idx.get((x.get("name"),x.get("grade")))
         if not v or x.get("officialPriceJPY"):continue
         x.update(officialPriceJPY=v["jpy"],referencePriceCNY=round(v["jpy"]*.04,2),priceSource=v["src"],priceMatchStatus="待定",priceMatchMethod="source-backed product name / latest standard edition",priceVerifiedOfficial="bandaispirits.co.jp/" in v["src"],officialProductName=v["model"])
+
+def full_price_index(rows):
+    # All catalogue pages, not only first page. Keep exact grade and edition.
+    from urllib.parse import urljoin
+    from test_restock_parser import parse_price
+    from enrich_restocks import retrieve
+    idx=defaultdict(list)
+    def add(name,g,price,src,year):
+        if not price or not name:return
+        for k in identity_keys(name,g):idx[k].append((year,int(price),src,name))
+    for g in sorted({grade_key(x.get("grade")) for x in rows if not x.get("officialPriceJPY")}):
+        slug={"RE/100":"re-100","FM":"full-mechanics"}.get(g,g.lower())
+        url="https://gunpla-zukan.com/grade/"+slug+"/list/"
+        try:
+            soup=BeautifulSoup(retrieve(url),"html.parser")
+            for el in soup.select("li.row"):
+                a=el.select_one('.name a[href*="/kit/k"]')
+                pl=el.select_one(".price-line")
+                if not a or not pl:continue
+                q=parse_price(str(pl))
+                if not q:continue
+                name=a.get_text(" ",strip=True)
+                im=el.select_one("img[alt]")
+                year=re.search(r"(19\d{2}|20\d{2})年",el.get_text(" ",strip=True))
+                y=int(year[1]) if year else 0
+                if y>datetime.date.today().year:continue
+                for n in [name,im.get("alt","") if im else ""]:
+                    add(n,el.get("data-grade") or g,q.get("officialPriceJPY"),urljoin(url,a["href"]),y)
+            print("FULL ZUKAN",g,len(idx),flush=True)
+        except Exception as e:print("FULL ZUKAN ERROR",g,str(e)[:150],flush=True)
+        url="https://www.plamodesk.com/grades/"+slug
+        seen=set()
+        for page in range(1,81):
+            u=url if page==1 else url+"?page="+str(page)
+            try:
+                res=requests.get(u,timeout=(8,20))
+                if res.status_code in (403,429):break
+                res.raise_for_status()
+                soup=BeautifulSoup(res.content,"html.parser")
+                new=0
+                for tr in soup.select("tr"):
+                    a=tr.select_one('a[href*="/kits/"]')
+                    if not a:continue
+                    src=urljoin(u,a["href"])
+                    if src in seen:continue
+                    seen.add(src);new+=1
+                    title=a.get_text(" ",strip=True)
+                    cells=tr.select("td")
+                    txt=" ".join(c.get_text(" ",strip=True) for c in cells)
+                    m=re.search(r"[¥￥]\s*([\d,]+)\s*(before tax|incl\.?\s*10%\s*tax|including\s*10%\s*tax)",txt,re.I)
+                    if not m:continue
+                    price=int(m[1].replace(",",""))
+                    if m[2].lower()=="before tax":price=(price*110+50)//100
+                    yr=re.search(r"\b(19\d{2}|20\d{2})\b",txt)
+                    y=int(yr[1]) if yr else 0
+                    if y>datetime.date.today().year:continue
+                    add(title,g,price,src,y)
+                if not new:break
+                time.sleep(.25)
+            except Exception as e:print("FULL ENGLISH ERROR",g,page,str(e)[:120],flush=True);break
+        print("FULL ENGLISH",g,len(seen),flush=True)
+    for x in rows:
+        if x.get("officialPriceJPY"):continue
+        for name in (x.get("name"),x.get("nameJpCandidate")):
+            for k in identity_keys(name,x.get("grade")):
+                hits=list(set(idx.get(k,[])))
+                if not hits:continue
+                latest=max(v[0] for v in hits)
+                best=[v for v in hits if v[0]==latest]
+                if len({v[1] for v in best})!=1:continue
+                y,p,src,n=best[0]
+                x.update(officialPriceJPY=p,referencePriceCNY=round(p*.04,2),priceSource=src,priceMatchStatus="待定",priceMatchMethod="full grade index / latest matching edition",priceNote="Matched source name: "+n,priceVerifiedOfficial=False)
+                break
+            if x.get("officialPriceJPY"):break
+        if not x.get("officialPriceJPY"):print("UNRESOLVED SHOP",x.get("grade"),x.get("name"),flush=True)
+    print("FULL INDEX COVERAGE",sum(bool(x.get("officialPriceJPY")) for x in rows),"/",len(rows),flush=True)
