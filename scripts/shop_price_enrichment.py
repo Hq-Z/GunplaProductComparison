@@ -352,7 +352,7 @@ def owner_quotes(rows,catalog):
             hits=idx.get(k,{})
             if len(hits)!=1:continue
             m=next(iter(hits.values()))
-            valid=[v for v in m.get("prices",[]) if v.get("currency")=="CNY" and isinstance(v.get("amount"),(int,float)) and v["amount"]>0 and (v.get("provenance") or {}).get("sourceType")=="user_screenshot"]
+            valid=[v for v in m.get("prices",[]) if v.get("currency")=="CNY" and isinstance(v.get("amount"),(int,float)) and v["amount"]>0 and (v.get("provenance") or {}).get("sourceType") in ("user_screenshot","owner_screenshot")]
             x["catalogId"]=m["id"]
             ext=[v for v in m.get("externalReferenceQuotes",[]) if v.get("currency")=="CNY" and isinstance(v.get("amount"),(int,float)) and v["amount"]>0]
             if ext:
