@@ -1920,6 +1920,21 @@
           "observedAt": "2026-12-02",
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-12-14",
+        "submittedAt": "2026-12-14T18:52:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 61.9,
+        "condition": "惊喜特价",
+        "source": "IMG_8456.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "trustLevel": "owner_highest",
+          "observedAt": "2026-12-14T18:52:00+01:00",
+          "retrievedAt": "2026-12-14T18:52:00+01:00"
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -2061,7 +2076,10 @@
     "universeCode": "CE",
     "universe": "Cosmic Era",
     "series": "机动战士高达 SEED Freedom",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "userScreenshotSources": [
+      "IMG_8456.webp"
+    ]
   },
   {
     "id": "hg-gelgoog-marine",
@@ -2800,6 +2818,21 @@
           "observedAt": "2026-12-10T09:09:00+01:00",
           "retrievedAt": "2026-12-10T09:09:00+01:00"
         }
+      },
+      {
+        "date": "2026-12-14",
+        "submittedAt": "2026-12-14T18:52:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 39,
+        "condition": "百亿补贴",
+        "source": "IMG_8455.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "trustLevel": "owner_highest",
+          "observedAt": "2026-12-14T18:52:00+01:00",
+          "retrievedAt": "2026-12-14T18:52:00+01:00"
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -2944,7 +2977,10 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "高达 0080 口袋里的战争",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "userScreenshotSources": [
+      "IMG_8455.webp"
+    ]
   },
   {
     "id": "hg-gm-sniper",
@@ -2971,6 +3007,21 @@
           "sourceUrl": null,
           "observedAt": "2026-12-02",
           "retrievedAt": null
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "submittedAt": "2026-12-14T18:52:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 71.8,
+        "condition": "惊喜特价",
+        "source": "IMG_8457.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "trustLevel": "owner_highest",
+          "observedAt": "2026-12-14T18:52:00+01:00",
+          "retrievedAt": "2026-12-14T18:52:00+01:00"
         }
       }
     ],
@@ -3122,7 +3173,10 @@
     "universeCode": "UC",
     "universe": "Universal Century",
     "series": "高达 0080 口袋里的战争",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "userScreenshotSources": [
+      "IMG_8457.webp"
+    ]
   },
   {
     "id": "hg-f91",
@@ -7896,6 +7950,21 @@
           "observedAt": "2026-12-02"
         },
         "dateStatus": "历史报价统一补录日期"
+      },
+      {
+        "date": "2026-12-14",
+        "submittedAt": "2026-12-14T18:52:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 130,
+        "condition": "拼单价",
+        "source": "IMG_8448.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "trustLevel": "owner_highest",
+          "observedAt": "2026-12-14T18:52:00+01:00",
+          "retrievedAt": "2026-12-14T18:52:00+01:00"
+        }
       }
     ],
     "assessment": "待核实",
@@ -8023,7 +8092,7 @@
       "productLine": "HGAW",
       "scale": "1/144",
       "edition": "2026 new tooling",
-      "seriesNumber": null,
+      "seriesNumber": 271,
       "jan": null,
       "janCandidate": null,
       "identityStatus": "compiled_from_existing_catalog_and_model_designations; not independently verified",
@@ -8041,7 +8110,10 @@
     "universeCode": "AW",
     "universe": "After War",
     "series": "机动新世纪高达 X",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "userScreenshotSources": [
+      "IMG_8448.webp"
+    ]
   },
   {
     "id": "hg-griepe-old",
@@ -16345,5 +16417,196 @@
       "box": "assets/models/hg/hg-shenlong/public-0bb7d65aca97cb75.webp"
     },
     "imageStatus": "用户截图已发布"
+  },
+  {
+    "id": "hg-gm-quel",
+    "catalogNumber": 108,
+    "grade": "HG",
+    "scale": "1/144",
+    "name": "吉姆镇暴型",
+    "en": "GM Quel",
+    "year": 2007,
+    "releaseDate": "2007-01",
+    "score": null,
+    "scoreStatus": "待评测",
+    "officialJPY": 1320,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112488312000",
+    "officialStatus": "万代商品目录含税标价",
+    "referencePricing": {
+      "amount": 1320,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112488312000",
+      "retrievedAt": "2026-12-14",
+      "type": "official_product_listing"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 1320,
+        "currency": "JPY",
+        "tax": "included",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112488312000",
+        "retrievedAt": "2026-12-14"
+      }
+    ],
+    "identity": {
+      "stableId": "hg-gm-quel",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 GM Quel",
+      "fullNameJA": "HGUC 1/144 ジムクゥエル",
+      "fullNameZH": "HGUC 1/144 吉姆镇暴型",
+      "modelCode": "RGM-79Q",
+      "productLine": "HGUC",
+      "seriesNumber": 74,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4543112488312",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112488312000",
+      "aliases": [
+        "HG RGM-79Q GM Quel 1/144"
+      ]
+    },
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "高达0083 / Advance of Zeta",
+    "prices": [
+      {
+        "date": "2026-12-14",
+        "submittedAt": "2026-12-14T18:52:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 75.04,
+        "condition": "大促拼单价",
+        "source": "IMG_8454.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "trustLevel": "owner_highest",
+          "observedAt": "2026-12-14T18:52:00+01:00",
+          "retrievedAt": "2026-12-14T18:52:00+01:00"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-gm-quel/",
+    "publicImage": {
+      "path": "assets/models/hg/hg-gm-quel/public-09a5a081e157aef0.webp",
+      "hash": "09a5a081e157aef0a4aeca8b2c4d9dc87b4ca1a4f80592d02ea5ac29c00c985c",
+      "gitBlobSha": "58b543cbb65cbbb2ebadb2bc4a6ee3fc1b25ced5",
+      "publishedAt": "2026-12-14T18:52:00+01:00",
+      "sourceFile": "IMG_8454.webp",
+      "sourceType": "user_screenshot_crop",
+      "width": 512,
+      "height": 328
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gm-quel/public-09a5a081e157aef0.webp",
+      "preview": "assets/models/hg/hg-gm-quel/public-09a5a081e157aef0.webp",
+      "box": "assets/models/hg/hg-gm-quel/public-09a5a081e157aef0.webp"
+    },
+    "imageStatus": "用户截图裁剪已归档",
+    "reissues": [],
+    "reviews": [],
+    "userScreenshotSources": [
+      "IMG_8454.webp"
+    ]
+  },
+  {
+    "id": "hg-gundam-x",
+    "catalogNumber": 109,
+    "grade": "HG",
+    "scale": "1/144",
+    "name": "高达X（月光高达）",
+    "en": "Gundam X",
+    "year": 2010,
+    "releaseDate": "2010-04-15",
+    "score": null,
+    "scoreStatus": "待评测",
+    "officialJPY": 2200,
+    "officialTax": "included",
+    "officialSource": "https://www.suruga-ya.jp/product/detail/603154342",
+    "officialStatus": "日本零售商再版参考定价",
+    "referencePricing": {
+      "amount": 2200,
+      "tax": "included",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/603154342",
+      "retrievedAt": "2026-12-14",
+      "type": "retailer_reference"
+    },
+    "officialPriceHistory": [
+      {
+        "amount": 2200,
+        "currency": "JPY",
+        "tax": "included",
+        "source": "https://www.suruga-ya.jp/product/detail/603154342",
+        "retrievedAt": "2026-12-14"
+      }
+    ],
+    "identity": {
+      "stableId": "hg-gundam-x",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGAW 1/144 Gundam X",
+      "fullNameJA": "HGAW 1/144 ガンダムX(エックス)",
+      "fullNameZH": "HGAW 1/144 高达X（月光高达）",
+      "modelCode": "GX-9900",
+      "productLine": "HGAW",
+      "seriesNumber": 109,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4543112623539",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112623539000",
+      "aliases": [
+        "HG GX-9900 Gundam X 1/144"
+      ]
+    },
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达X",
+    "prices": [
+      {
+        "date": "2026-12-14",
+        "submittedAt": "2026-12-14T18:52:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 73,
+        "condition": "拼单价",
+        "source": "IMG_8451.png",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "trustLevel": "owner_highest",
+          "observedAt": "2026-12-14T18:52:00+01:00",
+          "retrievedAt": "2026-12-14T18:52:00+01:00"
+        }
+      }
+    ],
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-gundam-x/",
+    "publicImage": {
+      "path": "assets/models/hg/hg-gundam-x/public-7492e5001226bbc5.webp",
+      "hash": "7492e5001226bbc5d2dfb5481e4e23b93a4e54f41cd5608b51e71129207ba177",
+      "gitBlobSha": "76eb97c2801b683cf01aa0545c79f7f76a458a22",
+      "publishedAt": "2026-12-14T18:52:00+01:00",
+      "sourceFile": "IMG_8451.png",
+      "sourceType": "user_screenshot_crop",
+      "width": 512,
+      "height": 512
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-gundam-x/public-7492e5001226bbc5.webp",
+      "preview": "assets/models/hg/hg-gundam-x/public-7492e5001226bbc5.webp",
+      "box": "assets/models/hg/hg-gundam-x/public-7492e5001226bbc5.webp"
+    },
+    "imageStatus": "用户截图裁剪已归档",
+    "reissues": [
+      {
+        "period": "2027-04",
+        "status": "tentative",
+        "sourceUrl": "https://gunpla-zukan.com/mecha/gundam-x/",
+        "retrievedAt": "2026-12-14"
+      }
+    ],
+    "reviews": [],
+    "userScreenshotSources": [
+      "IMG_8451.png"
+    ]
   }
 ]
