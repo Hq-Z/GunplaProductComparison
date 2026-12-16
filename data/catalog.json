@@ -16608,5 +16608,383 @@
     "userScreenshotSources": [
       "IMG_8451.png"
     ]
+  },
+  {
+    "id": "hg-sandrock-custom",
+    "catalogNumber": 110,
+    "grade": "HG",
+    "name": "沙漠高达改",
+    "en": "Gundam Sandrock Custom",
+    "scale": "1/144",
+    "year": 2021,
+    "releaseDate": "2021-01",
+    "score": null,
+    "scoreStatus": "暂无实测评分",
+    "officialJPY": 1650,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102610362000",
+    "officialStatus": "万代官方目录含税标价",
+    "referencePricing": {
+      "amount": 1650,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102610362000",
+      "retrievedAt": "2026-12-16",
+      "type": "official_product_listing"
+    },
+    "identity": {
+      "stableId": "hg-sandrock-custom",
+      "manufacturer": "Bandai Spirits",
+      "fullNameEN": "HG 1/144 Gundam Sandrock Custom",
+      "fullNameJA": "HG 1/144 ガンダムサンドロック改",
+      "fullNameZH": "HG 1/144 沙漠高达改",
+      "modelCode": "XXXG-01SR2",
+      "productLine": "HGAC",
+      "seriesNumber": null,
+      "scale": "1/144",
+      "edition": "Premium Bandai TV",
+      "jan": "4573102610362",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102610362000"
+    },
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达W",
+    "prices": [
+      {
+        "date": "2026-12-16",
+        "submittedAt": "2026-12-16T01:35:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 328,
+        "condition": "拼单价",
+        "source": "IMG_8508.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "officialPriceHistory": [
+      {
+        "amount": 1650,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102610362000",
+        "retrievedAt": "2026-12-16"
+      }
+    ],
+    "assessment": "改型背包、推进器和光束机枪，保留双热能弯刀及盾牌。 相较普通版主要为局部改型；328元相对四算66元溢价397%，建议等待再版。",
+    "assessmentStatus": "官方资料基础上的编辑评价，非实测",
+    "reviewDigest": {
+      "pros": "改型背包、推进器和光束机枪，保留双热能弯刀及盾牌。",
+      "cons": null,
+      "verdict": "相较普通版主要为局部改型；328元相对四算66元溢价397%，建议等待再版。",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102610362000",
+      "retrievedAt": "2026-12-16",
+      "evidence": "官方产品资料与编辑价格分析"
+    },
+    "reviews": [],
+    "detailResearch": {
+      "status": "editorial_assessment"
+    },
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-sandrock-custom/",
+    "imageStatus": "用户截图待归档",
+    "userScreenshotSources": [
+      "IMG_8508.webp"
+    ],
+    "futureRestocks": []
+  },
+  {
+    "id": "hg-deathscythe-hell",
+    "catalogNumber": 111,
+    "grade": "HG",
+    "name": "地狱死神高达",
+    "en": "Gundam Deathscythe Hell",
+    "scale": "1/144",
+    "year": 2023,
+    "releaseDate": "2023-05",
+    "score": null,
+    "scoreStatus": "暂无实测评分",
+    "officialJPY": 2420,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102632784000",
+    "officialStatus": "万代官方目录含税标价",
+    "referencePricing": {
+      "amount": 2420,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102632784000",
+      "retrievedAt": "2026-12-16",
+      "type": "official_product_listing"
+    },
+    "identity": {
+      "stableId": "hg-deathscythe-hell",
+      "manufacturer": "Bandai Spirits",
+      "fullNameEN": "HG 1/144 Gundam Deathscythe Hell",
+      "fullNameJA": "HG 1/144 ガンダムデスサイズヘル",
+      "fullNameZH": "HG 1/144 地狱死神高达",
+      "modelCode": "XXXG-01D2",
+      "productLine": "HGAC",
+      "seriesNumber": null,
+      "scale": "1/144",
+      "edition": "Premium Bandai TV",
+      "jan": "4573102632784",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102632784000"
+    },
+    "universeCode": "AC",
+    "universe": "After Colony",
+    "series": "高达W",
+    "prices": [
+      {
+        "date": "2026-12-16",
+        "submittedAt": "2026-12-16T01:35:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 266.31,
+        "condition": "大促拼单价",
+        "source": "IMG_8507.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "officialPriceHistory": [
+      {
+        "amount": 2420,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102632784000",
+        "retrievedAt": "2026-12-16"
+      }
+    ],
+    "assessment": "六片独立可开合主动披风、多轴支架及双光束镰刀，改型幅度较大。 披风增加摆姿和空间要求；266.31元相对四算96.8元溢价175%，建议等待。",
+    "assessmentStatus": "官方资料基础上的编辑评价，非实测",
+    "reviewDigest": {
+      "pros": "六片独立可开合主动披风、多轴支架及双光束镰刀，改型幅度较大。",
+      "cons": null,
+      "verdict": "披风增加摆姿和空间要求；266.31元相对四算96.8元溢价175%，建议等待。",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4573102632784000",
+      "retrievedAt": "2026-12-16",
+      "evidence": "官方产品资料与编辑价格分析"
+    },
+    "reviews": [],
+    "detailResearch": {
+      "status": "editorial_assessment"
+    },
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-deathscythe-hell/",
+    "imageStatus": "用户截图待归档",
+    "userScreenshotSources": [
+      "IMG_8507.webp"
+    ],
+    "futureRestocks": []
+  },
+  {
+    "id": "hg-ashtaron",
+    "catalogNumber": 112,
+    "grade": "HG",
+    "name": "阿斯塔隆高达",
+    "en": "Gundam Ashtaron",
+    "scale": "1/144",
+    "year": 2026,
+    "releaseDate": "2026-11-28",
+    "score": null,
+    "scoreStatus": "暂无实测评分",
+    "officialJPY": 3960,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4580886844555000",
+    "officialStatus": "万代官方目录含税标价",
+    "referencePricing": {
+      "amount": 3960,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4580886844555000",
+      "retrievedAt": "2026-12-16",
+      "type": "official_product_listing"
+    },
+    "identity": {
+      "stableId": "hg-ashtaron",
+      "manufacturer": "Bandai Spirits",
+      "fullNameEN": "HG 1/144 Gundam Ashtaron",
+      "fullNameJA": "HG 1/144 ガンダムアシュタロン",
+      "fullNameZH": "HG 1/144 阿斯塔隆高达",
+      "modelCode": "NRX-0015",
+      "productLine": "HGAW",
+      "seriesNumber": 272,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4580886844555",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4580886844555000"
+    },
+    "universeCode": "AW",
+    "universe": "After War",
+    "series": "机动新世纪高达X",
+    "prices": [
+      {
+        "date": "2026-12-16",
+        "submittedAt": "2026-12-16T01:35:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 194.9,
+        "condition": "拼单价",
+        "source": "IMG_8506.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16",
+          "trustLevel": "owner_highest"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "submittedAt": "2026-12-16T01:35:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 320,
+        "condition": "券后价",
+        "source": "IMG_8504.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "officialPriceHistory": [
+      {
+        "amount": 3960,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4580886844555000",
+        "retrievedAt": "2026-12-16"
+      }
+    ],
+    "assessment": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。 新发售款，最低报价溢价23%，320元报价不划算。",
+    "assessmentStatus": "官方资料基础上的编辑评价，非实测",
+    "reviewDigest": {
+      "pros": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。",
+      "cons": null,
+      "verdict": "新发售款，最低报价溢价23%，320元报价不划算。",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4580886844555000",
+      "retrievedAt": "2026-12-16",
+      "evidence": "官方产品资料与编辑价格分析"
+    },
+    "reviews": [],
+    "detailResearch": {
+      "status": "editorial_assessment"
+    },
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-ashtaron/",
+    "imageStatus": "用户截图待归档",
+    "userScreenshotSources": [
+      "IMG_8506.webp",
+      "IMG_8504.webp"
+    ],
+    "futureRestocks": []
+  },
+  {
+    "id": "hg-duel-blitz",
+    "catalogNumber": 113,
+    "grade": "HG",
+    "name": "迅雷决斗高达",
+    "en": "Duel Blitz Gundam",
+    "scale": "1/144",
+    "year": 2024,
+    "releaseDate": "2024-07",
+    "score": null,
+    "scoreStatus": "暂无实测评分",
+    "officialJPY": 2970,
+    "officialTax": "included",
+    "officialSource": "https://online.bandai-hobby.net/products/search/?page=34&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+    "officialStatus": "万代官方目录含税标价",
+    "referencePricing": {
+      "amount": 2970,
+      "tax": "included",
+      "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=34&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+      "retrievedAt": "2026-12-16",
+      "type": "official_product_listing"
+    },
+    "identity": {
+      "stableId": "hg-duel-blitz",
+      "manufacturer": "Bandai Spirits",
+      "fullNameEN": "HG 1/144 Duel Blitz Gundam",
+      "fullNameJA": "HG 1/144 デュエルブリッツガンダム",
+      "fullNameZH": "HG 1/144 迅雷决斗高达",
+      "modelCode": "ZGMF-1027M",
+      "productLine": "HGCE",
+      "seriesNumber": 252,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4573102667007",
+      "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=34&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075"
+    },
+    "universeCode": "CE",
+    "universe": "Cosmic Era",
+    "series": "高达SEED FREEDOM",
+    "prices": [
+      {
+        "date": "2026-12-16",
+        "submittedAt": "2026-12-16T01:35:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 77,
+        "condition": "拼单价",
+        "source": "IMG_8505.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "officialPriceHistory": [
+      {
+        "amount": 2970,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://online.bandai-hobby.net/products/search/?page=34&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+        "retrievedAt": "2026-12-16"
+      }
+    ],
+    "assessment": "决斗与迅雷装备融合，外甲与武装提供较丰富展示选择。 77元较四算118.8元低35.2%，本批性价比最佳。",
+    "assessmentStatus": "官方资料基础上的编辑评价，非实测",
+    "reviewDigest": {
+      "pros": "决斗与迅雷装备融合，外甲与武装提供较丰富展示选择。",
+      "cons": null,
+      "verdict": "77元较四算118.8元低35.2%，本批性价比最佳。",
+      "sourceUrl": "https://online.bandai-hobby.net/products/search/?page=34&shop_code%5B0%5D=S0004&shop_code%5B1%5D=S0075",
+      "retrievedAt": "2026-12-16",
+      "evidence": "官方产品资料与编辑价格分析"
+    },
+    "reviews": [],
+    "detailResearch": {
+      "status": "editorial_assessment"
+    },
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-duel-blitz/",
+    "imageStatus": "用户截图待归档",
+    "userScreenshotSources": [
+      "IMG_8505.webp"
+    ],
+    "futureRestocks": [
+      {
+        "date": "2027-03",
+        "status": "tentative",
+        "sourceClassification": "非官方",
+        "label": "2027年3月非官方再版计划",
+        "sourceUrl": "https://notify.gunpla-info.net/p/4573102667007",
+        "checkedAt": "2026-12-16",
+        "kind": "restock"
+      }
+    ]
   }
 ]
