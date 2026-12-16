@@ -16691,11 +16691,27 @@
     },
     "images": [],
     "assetFolder": "assets/models/hg/hg-sandrock-custom/",
-    "imageStatus": "用户截图待归档",
+    "imageStatus": "用户截图已发布",
     "userScreenshotSources": [
       "IMG_8508.webp"
     ],
-    "futureRestocks": []
+    "futureRestocks": [],
+    "publicImage": {
+      "path": "assets/models/hg/hg-sandrock-custom/public-5eeb5f880e47dbaf.webp",
+      "hash": "5eeb5f880e47dbafb90843df708557f89f574cfe1de8768436d88ca93a1a5fa7",
+      "sourceFile": "IMG_8508.webp",
+      "width": 700,
+      "height": 699,
+      "bytes": 74728,
+      "gitBlobSha": "c1b0ff99020bd314e10466f980e3ff1d48bbd55a",
+      "publishedAt": "2026-12-16",
+      "sourceType": "user_screenshot_crop"
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-sandrock-custom/public-5eeb5f880e47dbaf.webp",
+      "preview": "assets/models/hg/hg-sandrock-custom/public-5eeb5f880e47dbaf.webp",
+      "box": "assets/models/hg/hg-sandrock-custom/public-5eeb5f880e47dbaf.webp"
+    }
   },
   {
     "id": "hg-deathscythe-hell",
@@ -16779,11 +16795,27 @@
     },
     "images": [],
     "assetFolder": "assets/models/hg/hg-deathscythe-hell/",
-    "imageStatus": "用户截图待归档",
+    "imageStatus": "用户截图已发布",
     "userScreenshotSources": [
       "IMG_8507.webp"
     ],
-    "futureRestocks": []
+    "futureRestocks": [],
+    "publicImage": {
+      "path": "assets/models/hg/hg-deathscythe-hell/public-b2851d17ed0e05e6.webp",
+      "hash": "b2851d17ed0e05e62257ad3de8d6116f8af7091703dabdd304855abb2c690777",
+      "sourceFile": "IMG_8507.webp",
+      "width": 670,
+      "height": 447,
+      "bytes": 48394,
+      "gitBlobSha": "62b944e63624dfef035cffcf3a7b5d7743d95a7c",
+      "publishedAt": "2026-12-16",
+      "sourceType": "user_screenshot_crop"
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-deathscythe-hell/public-b2851d17ed0e05e6.webp",
+      "preview": "assets/models/hg/hg-deathscythe-hell/public-b2851d17ed0e05e6.webp",
+      "box": "assets/models/hg/hg-deathscythe-hell/public-b2851d17ed0e05e6.webp"
+    }
   },
   {
     "id": "hg-ashtaron",
@@ -16882,12 +16914,28 @@
     },
     "images": [],
     "assetFolder": "assets/models/hg/hg-ashtaron/",
-    "imageStatus": "用户截图待归档",
+    "imageStatus": "用户截图已发布",
     "userScreenshotSources": [
       "IMG_8506.webp",
       "IMG_8504.webp"
     ],
-    "futureRestocks": []
+    "futureRestocks": [],
+    "publicImage": {
+      "path": "assets/models/hg/hg-ashtaron/public-d74df6a8a6cb299b.webp",
+      "hash": "d74df6a8a6cb299b1831845ff9b6dc4c0ae0ea5b520142f46634f0fbbf4f1dd2",
+      "sourceFile": "IMG_8506.webp",
+      "width": 700,
+      "height": 452,
+      "bytes": 58058,
+      "gitBlobSha": "3440ed8aae09280d010e0184421a5760ea17834f",
+      "publishedAt": "2026-12-16",
+      "sourceType": "user_screenshot_crop"
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-ashtaron/public-d74df6a8a6cb299b.webp",
+      "preview": "assets/models/hg/hg-ashtaron/public-d74df6a8a6cb299b.webp",
+      "box": "assets/models/hg/hg-ashtaron/public-d74df6a8a6cb299b.webp"
+    }
   },
   {
     "id": "hg-duel-blitz",
@@ -16971,7 +17019,7 @@
     },
     "images": [],
     "assetFolder": "assets/models/hg/hg-duel-blitz/",
-    "imageStatus": "用户截图待归档",
+    "imageStatus": "用户截图已发布",
     "userScreenshotSources": [
       "IMG_8505.webp"
     ],
@@ -16985,6 +17033,22 @@
         "checkedAt": "2026-12-16",
         "kind": "restock"
       }
-    ]
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-duel-blitz/public-c6128f9d7c16e125.webp",
+      "hash": "c6128f9d7c16e12551a4d982c45e114e772efb3d6eab4bc6f5da1a1592b97885",
+      "sourceFile": "IMG_8505.webp",
+      "width": 700,
+      "height": 443,
+      "bytes": 64942,
+      "gitBlobSha": "b8d113b188f574e3eaa30e122ee90ebbca53daed",
+      "publishedAt": "2026-12-16",
+      "sourceType": "user_screenshot_crop"
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-duel-blitz/public-c6128f9d7c16e125.webp",
+      "preview": "assets/models/hg/hg-duel-blitz/public-c6128f9d7c16e125.webp",
+      "box": "assets/models/hg/hg-duel-blitz/public-c6128f9d7c16e125.webp"
+    }
   }
 ]
