@@ -17050,5 +17050,129 @@
       "preview": "assets/models/hg/hg-duel-blitz/public-c6128f9d7c16e125.webp",
       "box": "assets/models/hg/hg-duel-blitz/public-c6128f9d7c16e125.webp"
     }
+  },
+  {
+    "id": "hg-jesta",
+    "catalogNumber": 114,
+    "grade": "HG",
+    "name": "杰斯塔",
+    "en": "Jesta",
+    "scale": "1/144",
+    "year": 2011,
+    "releaseDate": "2011-09",
+    "score": null,
+    "scoreStatus": "暂无实测评分",
+    "officialJPY": 2200,
+    "officialTax": "included",
+    "officialSource": "https://www.plamodesk.com/price-changes",
+    "officialStatus": "2026年10–12月再版调价，PlamoDesk 转录万代价格公告",
+    "referencePricing": {
+      "amount": 2200,
+      "tax": "included",
+      "sourceUrl": "https://www.plamodesk.com/price-changes",
+      "retrievedAt": "2026-12-16",
+      "type": "manufacturer_price_revision_transcribed",
+      "period": "2026-10"
+    },
+    "identity": {
+      "stableId": "hg-jesta",
+      "manufacturer": "Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Jesta",
+      "fullNameJA": "HGUC 1/144 ジェスタ",
+      "fullNameZH": "HGUC 1/144 杰斯塔",
+      "modelCode": "RGM-96X",
+      "productLine": "HGUC",
+      "seriesNumber": 130,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4573102575920",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112710772000"
+    },
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达UC",
+    "prices": [
+      {
+        "date": "2026-12-16",
+        "submittedAt": "2026-12-16T17:51:00+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 113.28,
+        "condition": "大促拼单价；页面显示直降4.72元，不作为历史报价",
+        "source": "IMG_8515.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "officialPriceHistory": [
+      {
+        "amount": 1760,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "historical_manufacturer_price",
+        "source": "https://thewonder.it/bukatsu/gundam/product_detail/4543112710772000/",
+        "retrievedAt": "2026-12-16"
+      },
+      {
+        "amount": 2200,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "manufacturer_price_revision_transcribed",
+        "source": "https://www.plamodesk.com/price-changes",
+        "period": "2026-10",
+        "retrievedAt": "2026-12-16"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2026-10",
+        "amount": 2200,
+        "currency": "JPY",
+        "status": "secondary_schedule_reported",
+        "sourceUrl": "https://notify.gunpla-info.net/p/4573102575920",
+        "retrievedAt": "2026-12-16"
+      }
+    ],
+    "futureRestocks": [],
+    "assessment": "军用量产机造型，盾牌支架可动，适合重工业风格涂装及小队场景。 截图价113.28元，较最新再版四算88元溢价28.7%；非限定款，若不急于入手可等待补货，约88–100元更有吸引力。",
+    "assessmentStatus": "编辑评价，非实测",
+    "reviewDigest": {
+      "pros": "军用量产机造型，盾牌支架可动，适合重工业风格涂装及小队场景。",
+      "cons": null,
+      "verdict": "截图价113.28元，较最新再版四算88元溢价28.7%；非限定款，若不急于入手可等待补货，约88–100元更有吸引力。",
+      "sourceUrl": "https://manual.bandai-hobby.net/menus/detail/936",
+      "retrievedAt": "2026-12-16",
+      "evidence": "官方说明书及编辑价格分析"
+    },
+    "reviews": [],
+    "detailResearch": {
+      "status": "editorial_assessment"
+    },
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-jesta/",
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-jesta/public-cb84164d523ccd3f.webp",
+      "preview": "assets/models/hg/hg-jesta/public-cb84164d523ccd3f.webp",
+      "box": "assets/models/hg/hg-jesta/public-cb84164d523ccd3f.webp"
+    },
+    "publicImage": {
+      "path": "assets/models/hg/hg-jesta/public-cb84164d523ccd3f.webp",
+      "hash": "cb84164d523ccd3f9075231f65bf8052f03f1c10ba2d7188325074e76501a0dd",
+      "sourceFile": "IMG_8515.webp",
+      "width": 700,
+      "height": 352,
+      "bytes": 65212,
+      "gitBlobSha": "be2f5ea6848fb0e7dcc8a3af43945bc95c7e7c16",
+      "publishedAt": "2026-12-16",
+      "sourceType": "user_screenshot_crop"
+    },
+    "imageStatus": "用户截图已发布；裁去悬浮视频遮挡区域",
+    "userScreenshotSources": [
+      "IMG_8515.webp"
+    ]
   }
 ]
