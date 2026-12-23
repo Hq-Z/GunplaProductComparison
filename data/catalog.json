@@ -5618,6 +5618,21 @@
           "retrievedAt": null
         },
         "dateStatus": "历史报价统一补录日期"
+      },
+      {
+        "date": "2026-12-23",
+        "submittedAt": "2026-12-23T14:02:28+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 253,
+        "condition": "券后拼单价，优惠5元（非历史比较价）",
+        "source": "IMG_8580.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23",
+          "trustLevel": "owner_highest"
+        }
       }
     ],
     "reference": "https://manual.bandai-hobby.net/",
@@ -11202,6 +11217,21 @@
           "observedAt": "2026-12-02",
           "retrievedAt": null
         }
+      },
+      {
+        "date": "2026-12-23",
+        "submittedAt": "2026-12-23T14:02:28+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 280,
+        "condition": "拼单价",
+        "source": "IMG_8578.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23",
+          "trustLevel": "owner_highest"
+        }
       }
     ],
     "assessment": "待核实",
@@ -11335,7 +11365,20 @@
     "universeCode": "AC",
     "universe": "After Colony",
     "series": "高达 W G-UNIT",
-    "classificationStatus": "editorial_based_on_catalog_identity"
+    "classificationStatus": "editorial_based_on_catalog_identity",
+    "futureRestocks": [
+      {
+        "date": "2027-05",
+        "status": "confirmed",
+        "sourceClassification": "官方",
+        "label": "2027年5月官方第二批发货",
+        "sourceUrl": "https://gundam-official.com/news/neaigp8c4wct8wdjfwubc98m",
+        "sourceType": "official_bandai_shipping",
+        "checkedAt": "2026-12-23",
+        "kind": "additional_shipping",
+        "note": "11月18日官方追加预约第二批；不是一般零售再版。"
+      }
+    ]
   },
   {
     "id": "mg-dynames",
@@ -13479,6 +13522,21 @@
           "sourceType": "user_screenshot",
           "observedAt": "2026-11-29",
           "retrievedAt": "2026-11-29"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "submittedAt": "2026-12-23T14:02:28+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 71,
+        "condition": "拼单价（单买95元，不录作历史报价）",
+        "source": "IMG_8579.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23",
+          "trustLevel": "owner_highest"
         }
       }
     ],
@@ -16886,6 +16944,21 @@
           "retrievedAt": "2026-12-16",
           "trustLevel": "owner_highest"
         }
+      },
+      {
+        "date": "2026-12-23",
+        "submittedAt": "2026-12-23T14:02:28+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 214,
+        "condition": "拼单价",
+        "source": "IMG_8577.png",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23",
+          "trustLevel": "owner_highest"
+        }
       }
     ],
     "officialPriceHistory": [
@@ -16919,7 +16992,30 @@
       "IMG_8506.webp",
       "IMG_8504.webp"
     ],
-    "futureRestocks": [],
+    "futureRestocks": [
+      {
+        "date": "2027-01",
+        "status": "confirmed",
+        "sourceClassification": "官方",
+        "label": "2027年1月官方抽选发货",
+        "sourceUrl": "https://gundam-official.com/news/nkwe5jlxrpdahwufo8p41hyg",
+        "sourceType": "official_bandai_shipping",
+        "checkedAt": "2026-12-23",
+        "kind": "lottery_shipping",
+        "note": "官方抽选销售，申込已结束；不代表零售再版。"
+      },
+      {
+        "date": "2027-02",
+        "status": "tentative",
+        "sourceClassification": "非官方",
+        "label": "2027年2月非官方再版计划",
+        "sourceUrl": "https://gunpla-info.net/entry/gunpla-resale-2027-02",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-23",
+        "kind": "restock",
+        "note": "ガンプラクエスト月度目录列出同款HG 1/144。"
+      }
+    ],
     "publicImage": {
       "path": "assets/models/hg/hg-ashtaron/public-d74df6a8a6cb299b.webp",
       "hash": "d74df6a8a6cb299b1831845ff9b6dc4c0ae0ea5b520142f46634f0fbbf4f1dd2",
@@ -17174,5 +17270,131 @@
     "userScreenshotSources": [
       "IMG_8515.webp"
     ]
+  },
+  {
+    "id": "hg-victory-gundam",
+    "catalogNumber": 115,
+    "grade": "HG",
+    "name": "胜利高达",
+    "en": "Victory Gundam",
+    "scale": "1/144",
+    "year": 2013,
+    "releaseDate": "2013-11-21",
+    "score": null,
+    "scoreStatus": "暂无实测评分",
+    "officialJPY": 1540,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851413000",
+    "officialStatus": "万代官方目录含税标价",
+    "referencePricing": {
+      "amount": 1540,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851413000",
+      "retrievedAt": "2026-12-23",
+      "type": "official_product_listing"
+    },
+    "identity": {
+      "stableId": "hg-victory-gundam",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Victory Gundam",
+      "fullNameJA": "HGUC 1/144 ヴィクトリーガンダム",
+      "fullNameZH": "HGUC 1/144 胜利高达",
+      "modelCode": "LM312V04",
+      "productLine": "HGUC",
+      "seriesNumber": 165,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4573102630384",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851413000"
+    },
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士V高达",
+    "prices": [
+      {
+        "date": "2026-12-23",
+        "submittedAt": "2026-12-23T14:02:28+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 47.9,
+        "condition": "惊喜特价拼单",
+        "source": "IMG_8532(1).webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "officialPriceHistory": [
+      {
+        "amount": 1540,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851413000",
+        "retrievedAt": "2026-12-23"
+      }
+    ],
+    "assessment": "小型机体，附同尺度核心战机、透明光束盾与光束军刀。47.9元比四算61.60元低22.2%，适合低价入手。",
+    "assessmentStatus": "官方资料基础上的编辑评价，非实测",
+    "reviewDigest": {
+      "pros": "小型机体细节丰富，配透明光束武装与核心战机。",
+      "cons": null,
+      "verdict": "截图特价47.9元，较四算61.60元低22.2%，值得关注。",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112851413000",
+      "retrievedAt": "2026-12-23",
+      "evidence": "官方产品资料与编辑价格分析"
+    },
+    "reviews": [],
+    "detailResearch": {
+      "status": "editorial_assessment"
+    },
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-victory-gundam/",
+    "imageStatus": "用户截图裁剪已发布",
+    "userScreenshotSources": [
+      "IMG_8532(1).webp"
+    ],
+    "futureRestocks": [
+      {
+        "date": "2027-02",
+        "status": "tentative",
+        "sourceClassification": "非官方",
+        "label": "2027年2月非官方再版计划",
+        "sourceUrl": "https://gunpla-info.net/entry/gunpla-resale-2027-02",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-23",
+        "kind": "restock",
+        "note": "月度目录列出HGUC 165，定价1540日元。"
+      },
+      {
+        "date": "2027-05",
+        "status": "tentative",
+        "sourceClassification": "非官方",
+        "label": "2027年5月非官方再版计划",
+        "sourceUrl": "https://gunpla-info.net/entry/gunpla-resale-2027-04-06",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-23",
+        "kind": "restock",
+        "note": "月度目录明确列出HGUC 165，定价1540日元。"
+      }
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-victory-gundam/public-35d0a080eeb4c51b.webp",
+      "hash": "35d0a080eeb4c51b73248760ae5205ba05696e4210571a04600b216b371f4d44",
+      "sourceFile": "IMG_8532(1).webp",
+      "width": 700,
+      "height": 699,
+      "bytes": 25410,
+      "gitBlobSha": "911ae674bc0758ca372eda221db1dc38ae530f66",
+      "publishedAt": "2026-12-23",
+      "sourceType": "user_screenshot_crop"
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-victory-gundam/public-35d0a080eeb4c51b.webp",
+      "preview": "assets/models/hg/hg-victory-gundam/public-35d0a080eeb4c51b.webp"
+    }
   }
 ]
