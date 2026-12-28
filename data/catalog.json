@@ -16959,6 +16959,21 @@
           "retrievedAt": "2026-12-23",
           "trustLevel": "owner_highest"
         }
+      },
+      {
+        "date": "2026-12-28",
+        "submittedAt": "2026-12-28T16:07:26+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 175.8,
+        "condition": "拼单价",
+        "source": "IMG_9079.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-28",
+          "retrievedAt": "2026-12-28",
+          "trustLevel": "owner_highest"
+        }
       }
     ],
     "officialPriceHistory": [
@@ -16971,15 +16986,16 @@
         "retrievedAt": "2026-12-16"
       }
     ],
-    "assessment": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。 新发售款，最低报价溢价23%，320元报价不划算。",
+    "assessment": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。 最新最低截图报价175.80元，较四算158.40元溢价11.0%，比上一次214元下降17.9%。",
     "assessmentStatus": "官方资料基础上的编辑评价，非实测",
     "reviewDigest": {
       "pros": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。",
       "cons": null,
-      "verdict": "新发售款，最低报价溢价23%，320元报价不划算。",
+      "verdict": "最新最低截图报价175.80元，较四算158.40元溢价11.0%，较上一次214元下降17.9%。",
       "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4580886844555000",
       "retrievedAt": "2026-12-16",
-      "evidence": "官方产品资料与编辑价格分析"
+      "evidence": "官方产品资料与编辑价格分析",
+      "priceAnalysisAt": "2026-12-28"
     },
     "reviews": [],
     "detailResearch": {
@@ -17014,6 +17030,17 @@
         "checkedAt": "2026-12-23",
         "kind": "restock",
         "note": "ガンプラクエスト月度目录列出同款HG 1/144。"
+      },
+      {
+        "date": "2027-05",
+        "status": "tentative",
+        "sourceClassification": "非官方",
+        "label": "2027年5月非官方再版计划",
+        "sourceUrl": "https://gunpla-info.net/entry/gunpla-resale-2027-05",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-28",
+        "kind": "restock",
+        "note": "月度目录列出同款HG 1/144，DMM抽选销售对象；非官方确认。"
       }
     ],
     "publicImage": {
@@ -17395,6 +17422,132 @@
     "imageSlots": {
       "thumbnail": "assets/models/hg/hg-victory-gundam/public-35d0a080eeb4c51b.webp",
       "preview": "assets/models/hg/hg-victory-gundam/public-35d0a080eeb4c51b.webp"
+    }
+  },
+  {
+    "id": "hg-jesta-cannon",
+    "catalogNumber": 116,
+    "grade": "HG",
+    "name": "杰斯塔加农",
+    "en": "Jesta Cannon",
+    "scale": "1/144",
+    "year": 2013,
+    "releaseDate": "2013-02-23",
+    "score": null,
+    "scoreStatus": "暂无实测评分",
+    "officialJPY": 2200,
+    "officialTax": "included",
+    "officialSource": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112813299000",
+    "officialStatus": "万代官方目录含税标价；2027年1–3月再版调价拟为2640日元（第三方转录，具体再版月未公布）",
+    "referencePricing": {
+      "amount": 2200,
+      "tax": "included",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112813299000",
+      "retrievedAt": "2026-12-28",
+      "type": "official_product_listing",
+      "note": "2027年1–3月再版计划调价2640日元，尚未生效，不覆盖当前参考价。"
+    },
+    "identity": {
+      "stableId": "hg-jesta-cannon",
+      "manufacturer": "Bandai / Bandai Spirits",
+      "fullNameEN": "HGUC 1/144 Jesta Cannon",
+      "fullNameJA": "HGUC 1/144 ジェスタ・キャノン",
+      "fullNameZH": "HGUC 1/144 杰斯塔加农",
+      "modelCode": "RGM-96X",
+      "productLine": "HGUC",
+      "seriesNumber": 152,
+      "scale": "1/144",
+      "edition": "standard",
+      "jan": "4573102557513",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112813299000"
+    },
+    "universeCode": "UC",
+    "universe": "Universal Century",
+    "series": "机动战士高达UC",
+    "prices": [
+      {
+        "date": "2026-12-28",
+        "submittedAt": "2026-12-28T16:07:26+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 75,
+        "condition": "拼单价；满199减1未计入",
+        "source": "IMG_9070.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-28",
+          "retrievedAt": "2026-12-28",
+          "trustLevel": "owner_highest"
+        }
+      }
+    ],
+    "officialPriceHistory": [
+      {
+        "amount": 2200,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "official_product_listing",
+        "source": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112813299000",
+        "retrievedAt": "2026-12-28"
+      },
+      {
+        "amount": 2640,
+        "currency": "JPY",
+        "tax": "included",
+        "type": "future_manufacturer_price_revision_transcribed",
+        "source": "https://www.plamodesk.com/price-changes",
+        "period": "2027-01–2027-03",
+        "status": "planned",
+        "retrievedAt": "2026-12-28"
+      }
+    ],
+    "reissues": [
+      {
+        "period": "2027-01–2027-03",
+        "amount": 2640,
+        "currency": "JPY",
+        "tax": "included",
+        "status": "price_revision_notice_transcribed",
+        "sourceUrl": "https://www.plamodesk.com/price-changes",
+        "retrievedAt": "2026-12-28",
+        "note": "仅为再版调价窗口，未找到确切实际再版月或发货日。"
+      }
+    ],
+    "futureRestocks": [],
+    "assessment": "杰斯塔重装型，肩部光束炮及四联发射器可上下调整，支持普通杰斯塔换装。截图75元，较当前四算88元低14.8%；相对预计调价后四算105.60元低29.0%。",
+    "assessmentStatus": "官方资料基础上的编辑评价，非实测",
+    "reviewDigest": {
+      "pros": "重装甲与双肩武装，配件支持普通杰斯塔换装，适合军用量产机风格。",
+      "cons": null,
+      "verdict": "75元低于当前四算88元，价格有吸引力；未来参考价若按2640日元生效，四算105.60元。",
+      "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4543112813299000",
+      "retrievedAt": "2026-12-28",
+      "evidence": "官方产品资料与编辑价格分析"
+    },
+    "reviews": [],
+    "detailResearch": {
+      "status": "editorial_assessment"
+    },
+    "images": [],
+    "assetFolder": "assets/models/hg/hg-jesta-cannon/",
+    "imageStatus": "用户截图裁剪已发布；裁去底部悬浮视频区域",
+    "userScreenshotSources": [
+      "IMG_9070.webp"
+    ],
+    "publicImage": {
+      "path": "assets/models/hg/hg-jesta-cannon/public-4586b95014f28e02.webp",
+      "hash": "4586b95014f28e026b1dd3902357c00d21440a27dc26795382c8443c42833d8c",
+      "sourceFile": "IMG_9070.webp",
+      "width": 700,
+      "height": 682,
+      "bytes": 27978,
+      "gitBlobSha": "30dd2d83233d97ae90aaa50bd910e9a5837df2c6",
+      "publishedAt": "2026-12-28",
+      "sourceType": "user_screenshot_crop"
+    },
+    "imageSlots": {
+      "thumbnail": "assets/models/hg/hg-jesta-cannon/public-4586b95014f28e02.webp",
+      "preview": "assets/models/hg/hg-jesta-cannon/public-4586b95014f28e02.webp"
     }
   }
 ]
