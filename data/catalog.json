@@ -16974,6 +16974,21 @@
           "retrievedAt": "2026-12-28",
           "trustLevel": "owner_highest"
         }
+      },
+      {
+        "date": "2026-12-30",
+        "submittedAt": "2026-12-30T13:17:29+01:00",
+        "platform": "拼多多",
+        "currency": "CNY",
+        "amount": 172.43,
+        "condition": "券后拼单价；已优惠16元",
+        "source": "IMG_9174.webp",
+        "provenance": {
+          "sourceType": "user_screenshot",
+          "observedAt": "2026-12-30",
+          "retrievedAt": "2026-12-30",
+          "trustLevel": "owner_highest"
+        }
       }
     ],
     "officialPriceHistory": [
@@ -16986,16 +17001,16 @@
         "retrievedAt": "2026-12-16"
       }
     ],
-    "assessment": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。 最新最低截图报价175.80元，较四算158.40元溢价11.0%，比上一次214元下降17.9%。",
+    "assessment": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。 最新最低截图报价172.43元，较四算158.40元溢价8.9%，比上一次175.80元下降1.9%。",
     "assessmentStatus": "官方资料基础上的编辑评价，非实测",
     "reviewDigest": {
       "pros": "巨型剪钳可直接展开收纳，部分替换实现MA变形，长枪可转为弩形。",
       "cons": null,
-      "verdict": "最新最低截图报价175.80元，较四算158.40元溢价11.0%，较上一次214元下降17.9%。",
+      "verdict": "最新最低截图报价172.43元，较四算158.40元溢价8.9%，较上一次175.80元下降1.9%。",
       "sourceUrl": "https://www.bandaispirits.co.jp/products/search/detail.php?grp_id=5325&prd_id=4580886844555000",
       "retrievedAt": "2026-12-16",
       "evidence": "官方产品资料与编辑价格分析",
-      "priceAnalysisAt": "2026-12-28"
+      "priceAnalysisAt": "2026-12-30"
     },
     "reviews": [],
     "detailResearch": {
@@ -17019,6 +17034,17 @@
         "checkedAt": "2026-12-23",
         "kind": "lottery_shipping",
         "note": "官方抽选销售，申込已结束；不代表零售再版。"
+      },
+      {
+        "date": "2027-01-21",
+        "status": "tentative",
+        "sourceClassification": "非官方",
+        "label": "2027年1月21日非官方再版计划",
+        "sourceUrl": "https://blog.toyget.com/entry/2026/12/28/155251",
+        "sourceType": "secondary_schedule",
+        "checkedAt": "2026-12-30",
+        "kind": "restock",
+        "note": "第三方预约资讯标题列出1月21日再版；非官方确认，与1月官方抽选发货分开记录。"
       },
       {
         "date": "2027-02",
